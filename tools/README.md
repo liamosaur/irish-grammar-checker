@@ -58,7 +58,8 @@ applied when the checker loads, after the BuNaMo overlay and kept separate from 
 (`src/lexicon.ts`). The parity tests use the 0.70 rules in `data/legacy-0.70/`,
 so they are unaffected. `data/lexicon.json` is the 0.70
 word list, unchanged. `data/bunamo-overlay.json` holds what BuNaMo adds to it,
-merged in memory when the checker loads (`src/lexicon.ts`); the safeguards that
+merged in memory when the checker loads in Node, and in advance by the site build
+(`src/lexicon.ts`, `packWordList`, written to `web/generated/` by `vite.config.ts`); the safeguards that
 keep it from making the checker worse are listed at the top of
 `overlay-bunamo.mjs`. `data/overlay-decisions.tsv` records the manual review of
 the cases the tool cannot decide (genders checked against teanglann.ie,

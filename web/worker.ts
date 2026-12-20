@@ -2,19 +2,17 @@
 // so repeat visits skip the network), then checks text one chunk at a time so
 // it can report progress, be cancelled, and reuse results for unchanged text.
 import { Gramadoir } from '../src/engine.ts';
-import { applyLexiconCorrections, applyOverlay, type LexiconOverlay } from '../src/lexicon.ts';
+import type { PackedWordList } from '../src/lexicon.ts';
 import type { GramadoirData, GrammarError } from '../src/types.ts';
 import type { CheckedError } from './annotate.ts';
 import { chunkText } from './chunk.ts';
 import { foldForEngine } from './fold.ts';
 import { addFixes, Forms, type FormsData } from './forms.ts';
 
-import lexiconUrl from '../data/lexicon.json?url';
-import overlayUrl from '../data/bunamo-overlay.json?url';
-import lexiconCorrectionsUrl from '../data/lexicon-corrections.json?url';
+// The word list with the BuNaMo overlay and our corrections merged in, and eile, written by vite.config.ts.
+import wordListUrl from './generated/wordlist.json?url';
 import verbalNounsUrl from '../data/verbal-nouns.json?url';
 import verbalNounsExtraUrl from '../data/verbal-nouns-extra.json?url';
-import eileUrl from '../data/eile.json?url';
 import earraidiUrl from '../data/earraidi.json?url';
 import posUrl from '../data/pos.json?url';
 import tokenUrl from '../data/token.json?url';
@@ -45,8 +43,8 @@ const CACHE_NAME = 'gramadoir-data-v1';
 // ------------------------------------------------------------------ loading
 
 const URLS = [
-  lexiconUrl, eileUrl, earraidiUrl, posUrl, tokenUrl, morphUrl, gramsUrl, nocomboUrl, messagesUrl,
-  aonchiallUrl, comhshuiteUrl, giorrUrl, rialachaUrl, unigramUrl, formsUrl, overlayUrl, lexiconCorrectionsUrl,
+  wordListUrl, earraidiUrl, posUrl, tokenUrl, morphUrl, gramsUrl, nocomboUrl, messagesUrl,
+  aonchiallUrl, comhshuiteUrl, giorrUrl, rialachaUrl, unigramUrl, formsUrl,
   verbalNounsUrl, verbalNounsExtraUrl,
 ].map((u) => new URL(u, self.location.href).href);
 
@@ -183,19 +181,17 @@ self.onmessage = (ev: MessageEvent<WorkerRequest>) => {
     const data = await loadAll();
     post({ type: 'progress', phase: 'prepare', loaded: 1, total: 1 });
     await yieldToEvents();
-    const [lexicon, eile, earraidi, pos, token, morph, grams, nocombo, messages, aonchiall, comhshuite, giorr, rialacha, unigram, formsData, overlay, lexiconCorrections, verbalNouns, verbalNounsExtra] =
+    const [wordList, earraidi, pos, token, morph, grams, nocombo, messages, aonchiall, comhshuite, giorr, rialacha, unigram, formsData, verbalNouns, verbalNounsExtra] =
       data as [
-        GramadoirData['lexicon'], GramadoirData['eile'], GramadoirData['earraidi'], GramadoirData['pos'],
+        PackedWordList, GramadoirData['earraidi'], GramadoirData['pos'],
         GramadoirData['token'], GramadoirData['morph'], GramadoirData['grams'], GramadoirData['nocombo'],
         GramadoirData['messages'], GramadoirData['rules']['aonchiall'], GramadoirData['rules']['comhshuite'],
         GramadoirData['rules']['giorr'], GramadoirData['rules']['rialacha'], GramadoirData['rules']['unigram'],
-        FormsData, LexiconOverlay, Record<string, string>, string[], string[],
+        FormsData, string[], string[],
       ];
-    applyOverlay(lexicon, overlay); // the BuNaMo additions (ODbL) are a separate file, merged here
-    applyLexiconCorrections(lexicon, lexiconCorrections); // our own corrections (grammar/lexicon-corrections.tsv)
     forms = new Forms(formsData);
     engine = new Gramadoir({
-      lexicon, eile, earraidi, pos, token, morph, grams, nocombo, messages,
+      lexicon: wordList.lexicon, eile: wordList.eile, earraidi, pos, token, morph, grams, nocombo, messages,
       verbalNouns: [...verbalNouns, ...verbalNounsExtra], // BuNaMo's (ODbL, a separate file) and ours
       nouns: formsData.n, // BuNaMo's noun forms, for the plural hint
       rules: { aonchiall, comhshuite, giorr, rialacha, unigram },

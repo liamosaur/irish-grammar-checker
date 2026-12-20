@@ -25,6 +25,21 @@ const RE_ASCII_UPPER = /[A-Z]/g;
  */
 const foldAscii = (s: string): string => s.replace(RE_ASCII_UPPER, (c) => String.fromCharCode(c.charCodeAt(0) + 32));
 
+const FADA_CODES = [...'áéíóú'].map((c) => c.charCodeAt(0));
+/**
+ * Lower case without fadas (fadaNearMisses). A character loop: it runs over every word of the word list
+ * when the fada index is built, and is about four times faster than a replace with a callback.
+ */
+const foldFada = (s: string): string => {
+  const l = s.toLowerCase();
+  let out = '', last = 0;
+  for (let i = 0; i < l.length; i++) {
+    const v = FADA_CODES.indexOf(l.charCodeAt(i));
+    if (v >= 0) { out += l.slice(last, i) + 'aeiou'[v]; last = i + 1; }
+  }
+  return last ? out + l.slice(last) : l;
+};
+
 const mylc = (s: string): string => {
   let out = '';
   for (const ch of s) {
@@ -147,8 +162,12 @@ export interface GramadoirOptions {
   pluralHint?: boolean;
 }
 
-function toMap(o: Record<string, string>): Map<string, string> {
-  return new Map(Object.entries(o));
+/** A table as an object (src/node-data.ts) or as flat [key, value, …] pairs (the site's word list, src/lexicon.ts). */
+function toMap(o: Record<string, string> | string[]): Map<string, string> {
+  if (!Array.isArray(o)) return new Map(Object.entries(o));
+  const m = new Map<string, string>();
+  for (let i = 0; i < o.length; i += 2) m.set(o[i], o[i + 1]);
+  return m;
 }
 
 export class Gramadoir {
@@ -592,9 +611,14 @@ export class Gramadoir {
 
   private alphabet(): string[] {
     if (!this.alphabetCache) {
-      const set = new Set<string>();
-      for (const tier of this.focail) for (const w of tier.keys()) for (const ch of w) set.add(ch);
-      this.alphabetCache = [...set].sort();
+      // Every character of every word (UTF-16 code units, then joined back into characters below).
+      const seen = new Set<number>();
+      for (const tier of this.focail) for (const w of tier.keys()) for (let i = 0; i < w.length; i++) seen.add(w.charCodeAt(i));
+      const astral = [...seen].some((c) => c >= 0xd800 && c <= 0xdfff); // a surrogate pair: read whole characters
+      const chars = new Set<string>();
+      if (astral) for (const tier of this.focail) for (const w of tier.keys()) for (const ch of w) chars.add(ch);
+      else for (const c of seen) chars.add(String.fromCharCode(c));
+      this.alphabetCache = [...chars].sort();
     }
     return this.alphabetCache;
   }
@@ -628,24 +652,29 @@ export class Gramadoir {
    */
   fadaNearMisses(word: string): string[] {
     if (Array.from(word).length < 4 || !/[a-záéíóú]/.test(word)) return [];
-    const fold = (s: string) => s.toLowerCase().replace(/[áéíóú]/g, (c) => 'aeiou'['áéíóú'.indexOf(c)]);
+    // Per tier: folded form -> the words with a fada or a capital that fold to it. A word that folds to
+    // itself is not listed: the lookup finds it in the tier.
     if (!this.fadaIndex) {
       this.fadaIndex = this.focail.map((tier) => {
         const m = new Map<string, string[]>();
         for (const w of tier.keys()) {
-          const f = fold(w);
+          const f = foldFada(w);
+          if (f === w) continue;
           const list = m.get(f);
           if (list) list.push(w); else m.set(f, [w]);
         }
         return m;
       });
     }
-    const b = fold(word);
+    const b = foldFada(word);
     const letters = 'abcdefghijklmnopqrstuvwxyz';
-    for (const index of this.fadaIndex) {
+    for (let t = 0; t < this.fadaIndex.length; t++) {
+      const index = this.fadaIndex[t], tier = this.focail[t];
       const rank = new Map<string, number>();
+      const consider = (w: string, r: number) => { if (w !== word && (!rank.has(w) || rank.get(w)! > r)) rank.set(w, r); };
       const look = (e: string, r: number) => {
-        for (const w of index.get(e) ?? []) if (w !== word && (!rank.has(w) || rank.get(w)! > r)) rank.set(w, r);
+        if (tier.has(e)) consider(e, r);
+        for (const w of index.get(e) ?? []) consider(w, r);
       };
       look(b, 0);
       for (let i = 0; i < b.length - 1; i++) look(b.slice(0, i) + b[i + 1] + b[i] + b.slice(i + 2), 1);

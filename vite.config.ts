@@ -2,6 +2,7 @@ import { createHash } from 'node:crypto';
 import fs from 'node:fs';
 import path from 'node:path';
 import { defineConfig, type Plugin } from 'vite';
+import { packWordList } from './src/lexicon.ts';
 import { APP_NAME } from './web/config.ts';
 
 // Nothing may be fetched from anywhere but our own origin, except Cloudflare Web
@@ -82,11 +83,28 @@ function site(): Plugin {
   };
 }
 
+// The word list as the worker loads it (web/generated/wordlist.json, git-ignored): data/lexicon.json
+// with data/bunamo-overlay.json and data/lexicon-corrections.json merged in, plus data/eile.json, as
+// flat pairs (src/lexicon.ts, packWordList). Merging here rather than in the browser saves the work on
+// every load. Written when the build or the dev server starts; restart the dev server after
+// tools/build-data.mjs.
+function wordList(): Plugin {
+  return {
+    name: 'gramadoir-wordlist',
+    buildStart() {
+      const j = (f: string) => JSON.parse(fs.readFileSync(path.resolve('data', f), 'utf8'));
+      const packed = packWordList(j('lexicon.json'), j('bunamo-overlay.json'), j('lexicon-corrections.json'), j('eile.json'));
+      fs.mkdirSync(path.resolve('web/generated'), { recursive: true });
+      fs.writeFileSync(path.resolve('web/generated/wordlist.json'), JSON.stringify(packed));
+    },
+  };
+}
+
 // Static site: everything (engine + data) is bundled and runs in the browser.
 export default defineConfig({
   root: 'web',
   base: './', // works from any sub-path (GitHub Pages, Cloudflare Pages, ...)
-  plugins: [site()],
+  plugins: [wordList(), site()],
   build: {
     outDir: '../dist',
     emptyOutDir: true,
