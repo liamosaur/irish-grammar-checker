@@ -1,7 +1,7 @@
 // Merges the BuNaMo overlay (data/bunamo-overlay.json, ODbL) into the An Gramadóir 0.70 lexicon
-// (data/lexicon.json, GPL). The two are kept in separate files and only combined in memory, when the
-// checker loads. No Node dependencies: used by src/node-data.ts and by the web worker.
-// The overlay is written by tools/overlay-bunamo.mjs.
+// (data/lexicon.json, GPL). In the repository the two are separate files; src/node-data.ts merges them
+// when it loads, and the site build merges them into one word-list file (packWordList, written by
+// vite.config.ts). No Node dependencies. The overlay is written by tools/overlay-bunamo.mjs.
 
 /** 7 frequency tiers: word -> grammar code chars (see GramadoirData.lexicon). */
 export type Lexicon = Record<string, string>[];
@@ -35,4 +35,23 @@ export function applyOverlay(lexicon: Lexicon, overlay: LexiconOverlay): Lexicon
     }
   });
   return lexicon;
+}
+
+/**
+ * The word list as the site loads it: the lexicon with the overlay already applied, and the
+ * non-standard forms (eile). Each table is flattened to [word, codes, word, codes, …] in
+ * Object.entries order, so the engine's Maps come out exactly as from the objects; building a Map
+ * from pairs is about four times faster than from a parsed object (src/engine.ts, toMap).
+ */
+export interface PackedWordList {
+  lexicon: string[][];
+  eile: string[];
+}
+
+export const flattenTable = (table: Record<string, string>): string[] => Object.entries(table).flat();
+
+/** Merges `overlay` into `lexicon` (in place) and flattens it with `eile`. */
+export function packWordList(lexicon: Lexicon, overlay: LexiconOverlay, eile: Record<string, string>): PackedWordList {
+  applyOverlay(lexicon, overlay);
+  return { lexicon: lexicon.map(flattenTable), eile: flattenTable(eile) };
 }

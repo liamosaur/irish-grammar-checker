@@ -25,7 +25,8 @@ node tools/build-forms.mjs .sources/bunamo/repo data
 
 This reproduces the committed files exactly. `data/lexicon.json` is the 0.70
 word list, unchanged. `data/bunamo-overlay.json` holds what BuNaMo adds to it,
-merged in memory when the checker loads (`src/lexicon.ts`); the safeguards that
+merged in memory when the checker loads in Node, and in advance by the site build
+(`src/lexicon.ts`, `packWordList`, written to `web/generated/` by `vite.config.ts`); the safeguards that
 keep it from making the checker worse are listed at the top of
 `overlay-bunamo.mjs`. `data/overlay-decisions.tsv` records the manual review of
 the cases the tool cannot decide (genders checked against teanglann.ie,

@@ -4,11 +4,12 @@
 // leave Kevin's behaviour alone.
 import assert from 'node:assert/strict';
 import { createHash } from 'node:crypto';
+import fs from 'node:fs';
 import path from 'node:path';
 import { before, describe, it } from 'node:test';
 import { fileURLToPath } from 'node:url';
 import { Gramadoir } from '../src/engine.ts';
-import { applyOverlay } from '../src/lexicon.ts';
+import { applyOverlay, flattenTable, packWordList } from '../src/lexicon.ts';
 import { loadData } from '../src/node-data.ts';
 
 const root = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -56,6 +57,30 @@ describe('merging the overlay', () => {
 
   it('the base lexicon is the untouched 0.70 one', () => {
     assert.deepEqual(legacyLex.map((t) => Object.keys(t).length), [12660, 13794, 14080, 14479, 14996, 20159, 269542]);
+  });
+});
+
+describe('the site word list (packWordList, written by vite.config.ts)', () => {
+  const raw = (f: string) => JSON.parse(fs.readFileSync(path.join(dataDir, f), 'utf8'));
+  const packed = () => packWordList(raw('lexicon.json'), raw('bunamo-overlay.json'), raw('eile.json'));
+
+  it('holds the same entries, in the same order, as the Node loader', () => {
+    const full = loadData(dataDir);
+    const p = packed();
+    assert.deepEqual(p.lexicon, (full.lexicon as Tiers).map(flattenTable));
+    assert.deepEqual(p.eile, flattenTable(full.eile as Record<string, string>));
+  });
+
+  it('gives an engine that flags the golden corpus as the Node data does', () => {
+    const full = loadData(dataDir);
+    const p = packed();
+    const fromObjects = new Gramadoir(full, { fixSpelling: true });
+    const fromPacked = new Gramadoir({ ...full, lexicon: p.lexicon, eile: p.eile }, { fixSpelling: true });
+    const corpus = JSON.parse(fs.readFileSync(path.join(root, 'test', 'golden', 'corpas.json'), 'utf8')) as { text: string };
+    const texts = corpus.text.split('\n').filter((_, i) => i % 10 === 0); // the tables are compared above; this checks the engine reads pairs as it reads objects
+    assert.ok(texts.length > 50);
+    const all = (gr: Gramadoir) => texts.map((t) => gr.grammaticalErrors(t).map((e) => `${e.ruleId}|${e.contextoffset}|${e.errorlength}|${e.msg}`).join(';'));
+    assert.deepEqual(all(fromPacked), all(fromObjects));
   });
 });
 

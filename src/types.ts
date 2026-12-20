@@ -25,8 +25,10 @@ export interface TokenRuleJson {
 }
 
 export interface GramadoirData {
-  lexicon: Record<string, string>[]; // 7 frequency tiers: word -> grammar code chars
-  eile: Record<string, string>;
+  // 7 frequency tiers: word -> grammar code chars. As objects, or in the site as flat
+  // [word, codes, …] pairs (PackedWordList in src/lexicon.ts).
+  lexicon: (Record<string, string> | string[])[];
+  eile: Record<string, string> | string[];
   earraidi: Record<string, string>;
   pos: Record<string, string>; // code char -> tag like "<N pl=\"n\">"
   token: TokenRuleJson[];

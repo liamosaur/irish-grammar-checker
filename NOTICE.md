@@ -7,13 +7,17 @@
 | `data/bunamo-overlay.json`, `data/forms.json` (derived from BuNaMo) | Open Database License (ODbL) 1.0, see [LICENSE-ODbL.txt](LICENSE-ODbL.txt); individual contents under the Database Contents License (DbCL) 1.0 |
 | everything else: the code, `data/lexicon.json` (the An Gramadóir 0.70 lexicon), the other files in `data/` (including `data/legacy-0.70/` and `data/overlay-decisions.tsv`), the tests and the tools | GNU General Public License, version 2 or (at your option) any later version, see [COPYING](COPYING) |
 
-The BuNaMo-derived data is kept in its own files and is not merged into any
-GPL-licensed file in the repository or in the built site. It is only combined
-with the 0.70 lexicon in memory, when the checker loads its data:
-`src/lexicon.ts` (`applyOverlay`) merges `data/bunamo-overlay.json` into the
-lexicon, both in Node (`src/node-data.ts`) and in the browser (`web/worker.ts`),
-which downloads the two files separately. The page reads `data/forms.json`
-directly.
+In the repository, the BuNaMo-derived data is kept in its own files. In Node
+(`src/node-data.ts`), `src/lexicon.ts` (`applyOverlay`) merges
+`data/bunamo-overlay.json` into the 0.70 lexicon in memory when the checker
+loads. The site build merges them in advance: `vite.config.ts` writes one word-list
+file (`wordlist-*.json` in the built site's `assets/`), which holds the 0.70
+lexicon with the BuNaMo-derived forms and tags merged in, and
+`data/eile.json`. That file contains data under both
+licences and is distributed under both: the GPL for the 0.70 lexicon and the
+project's data, and the ODbL (contents: DbCL) for the BuNaMo-derived data, as the
+project licence `GPL-2.0-or-later AND ODbL-1.0` states. The page reads
+`data/forms.json` directly.
 
 ## Irish National Morphology Database (BuNaMo)
 
@@ -58,15 +62,13 @@ is derived entirely from BuNaMo, and is kept in its own file.
 ### Why the separate files
 
 The ODbL requires a *Derivative Database* that is publicly used to be offered
-under the ODbL (or a compatible licence), and the GPL is not one. Before this
-layout, the BuNaMo-derived forms and tags were merged into `data/lexicon.json`
-together with the GPL-licensed 0.70 lexicon, and it was unclear under which
-terms that single file could be distributed. Keeping the BuNaMo-derived data in
-`data/bunamo-overlay.json` and `data/forms.json`, offered under the ODbL, and
-combining it with the GPL data only in memory at load time, is meant to keep the
-two sets of terms apart. This is the project's reading of the licences, not
-legal advice, and has not been confirmed by Foras na Gaeilge or the original
-author.
+under the ODbL (or a compatible licence). Keeping the BuNaMo-derived data in
+`data/bunamo-overlay.json` and `data/forms.json` in the repository shows exactly
+which data comes from BuNaMo, and lets anyone take the ODbL data alone. The site's
+merged word-list file is offered under the ODbL for its BuNaMo-derived content,
+together with the GPL for the rest; the repository holds the sources it is built
+from. This is the project's reading of the licences, not legal advice, and has
+not been confirmed by Foras na Gaeilge or the original author.
 
 ## Sources consulted but not included
 

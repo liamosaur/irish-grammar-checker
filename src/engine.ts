@@ -24,6 +24,7 @@ const RE_ASCII_UPPER = /[A-Z]/g;
  */
 const foldAscii = (s: string): string => s.replace(RE_ASCII_UPPER, (c) => String.fromCharCode(c.charCodeAt(0) + 32));
 
+
 const mylc = (s: string): string => {
   let out = '';
   for (const ch of s) {
@@ -64,8 +65,12 @@ export interface GramadoirOptions {
   fixSpelling?: boolean;
 }
 
-function toMap(o: Record<string, string>): Map<string, string> {
-  return new Map(Object.entries(o));
+/** A table as an object (src/node-data.ts) or as flat [key, value, …] pairs (the site's word list, src/lexicon.ts). */
+function toMap(o: Record<string, string> | string[]): Map<string, string> {
+  if (!Array.isArray(o)) return new Map(Object.entries(o));
+  const m = new Map<string, string>();
+  for (let i = 0; i < o.length; i += 2) m.set(o[i], o[i + 1]);
+  return m;
 }
 
 export class Gramadoir {
@@ -362,9 +367,14 @@ export class Gramadoir {
 
   private alphabet(): string[] {
     if (!this.alphabetCache) {
-      const set = new Set<string>();
-      for (const tier of this.focail) for (const w of tier.keys()) for (const ch of w) set.add(ch);
-      this.alphabetCache = [...set].sort();
+      // Every character of every word (UTF-16 code units, then joined back into characters below).
+      const seen = new Set<number>();
+      for (const tier of this.focail) for (const w of tier.keys()) for (let i = 0; i < w.length; i++) seen.add(w.charCodeAt(i));
+      const astral = [...seen].some((c) => c >= 0xd800 && c <= 0xdfff); // a surrogate pair: read whole characters
+      const chars = new Set<string>();
+      if (astral) for (const tier of this.focail) for (const w of tier.keys()) for (const ch of w) chars.add(ch);
+      else for (const c of seen) chars.add(String.fromCharCode(c));
+      this.alphabetCache = [...chars].sort();
     }
     return this.alphabetCache;
   }
