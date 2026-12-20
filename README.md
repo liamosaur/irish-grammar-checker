@@ -5,13 +5,16 @@ leaves your device. It marks words and phrases that look wrong, such as a missin
 or unnecessary mutation, a noun that should be in the genitive, a repeated word or
 a non-standard spelling, says why, and where it can, offers a one-click fix.
 
-It is a TypeScript port of [An Gramadóir](https://cadhan.com/gramadoir/), the
-Irish grammar checker by Kevin P. Scannell. The grammar rules and most of the
-word list are his work. The word list is extended with the
+It is based on a TypeScript port of [An Gramadóir](https://cadhan.com/gramadoir/),
+the Irish grammar checker by Kevin P. Scannell, and most of the word list is his
+work. An Gramadóir's grammar rules follow New Irish Grammar (the Christian
+Brothers, 1994); the rules here have been revised to follow An Caighdeán
+Oifigiúil (2017), and each note explains its rule. The word list is extended with the
 [Irish National Morphology Database](https://github.com/michmech/BuNaMo)
 (BuNaMo, © Foras na Gaeilge).
 
-Not affiliated with or endorsed by Kevin P. Scannell or Foras na Gaeilge.
+Not affiliated with or endorsed by Kevin P. Scannell, Foras na Gaeilge or the
+Houses of the Oireachtas.
 
 ## Feedback
 
@@ -33,6 +36,15 @@ The built site is plain static files, so it can be hosted anywhere. It is
 deployed on Cloudflare Workers as static assets (build command `npm run build`,
 deploy command `npx wrangler deploy`, configured in `wrangler.jsonc`), with
 Cloudflare Web Analytics for a cookieless visit count.
+
+| Branch | Site |
+|---|---|
+| `main` | [grammar.irish](https://grammar.irish) (production) |
+| `caighdean-rules` | caighdean-rules.grammar.irish: work in progress, merged into `main` to publish |
+| `gramadoir` | [gramadoir.grammar.irish](https://gramadoir.grammar.irish): the plain port, with An Gramadóir's own rules |
+
+Branches other than `main` are Cloudflare Worker Previews (`npx wrangler preview`),
+each served at `<branch>.grammar.irish`.
 
 ## Layout
 
