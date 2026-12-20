@@ -16,6 +16,12 @@ class SheetBridge {
 
     @JavascriptInterface fun isReadOnly(): Boolean = selectionReadOnly
 
+    /** How tall the page's content is (CSS pixels), so that the sheet can take only that room. */
+    @JavascriptInterface fun setContentHeight(cssPx: Float) {
+        val h = host ?: return
+        h.runOnUiThread { h.contentHeight(cssPx) }
+    }
+
     /** The Replace button: called on a WebView thread. */
     @JavascriptInterface fun replace(newText: String) {
         val h = host ?: return

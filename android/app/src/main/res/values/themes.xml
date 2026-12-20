@@ -4,6 +4,8 @@
     <color name="background">#11150F</color>
     <!-- Behind the sheet: the other app, dimmed. -->
     <color name="scrim">#99000000</color>
+    <!-- The sheet's edge: lighter than web/style.css - -line, to show over a dark app. -->
+    <color name="sheet_edge">#5A6E54</color>
     <color name="icon_background">#1D6B47</color>
 
     <style name="Theme.Checker" parent="android:Theme.Material.NoActionBar">

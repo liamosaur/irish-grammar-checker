@@ -8,31 +8,34 @@ Irish listing is Liam's to write. Graphics: `icon-512.png`, `feature-1024x500.pn
 
 **App name** (30 characters at most): Irish Grammar Checker
 
-**Short description** (80 at most):
-Check Irish text for grammar mistakes, from the text you select in other apps.
+**Short description** (80 at most; this is 73):
+Check Irish text for grammar mistakes, and see the rule behind each note.
 
-**Full description** (4,000 at most):
+**Full description** (4,000 at most; this is 1737):
 
-> Irish Grammar Checker checks Irish text against the grammar of An Caighdeán Oifigiúil (2017) and
-> explains its notes, citing the section of the standard where one applies.
+> Irish Grammar Checker finds grammar mistakes in Irish text and explains them. It follows An Caighdeán Oifigiúil (2017), the official standard, and cites the section of the standard behind a note where one applies.
 >
-> Select Irish text in another app and choose Irish Grammar from the menu. The checker opens over
-> the app with your text already checked. Tap a suggestion to apply it, and press Replace to put the
-> corrected text back where it came from. You can also share text with the app, open a text file
-> with it, or paste text into the app itself.
+> Check text where you write it
+> Select Irish text in another app and choose Irish Grammar from the menu. The checker opens over that app with your text already checked. Tap a suggestion to apply it, then press Replace to put the corrected text back where it came from. You can also share text with the app, open a text file with it, or type and paste into the app itself.
 >
-> - Notes on mutations (lenition and eclipsis), the article, the genitive, numbers, verbs and more
-> - Spelling suggestions from the app's dictionary
-> - Notes explain why, with the section of An Caighdeán Oifigiúil where one applies
-> - Works offline: your text never leaves your phone
-> - No account, no ads, no tracking
+> What it checks
+> • Initial mutations: lenition (séimhiú) and eclipsis (urú) after the article, prepositions, possessives, numbers and more
+> • The article, gender and the genitive case
+> • Numbers and the nouns that follow them
+> • Verb forms and the particles before them
+> • Spelling, with suggestions from the app's dictionary
 >
-> The checker follows a long list of written grammar rules, so it can miss mistakes and sometimes
-> notes text that is correct. It does not use generative AI. It is based on An Gramadóir by
-> Kevin P. Scannell, and its word list includes data from the Irish National Morphology Database
-> (BuNaMo, © Foras na Gaeilge).
+> Learn as you go
+> Each fix applies one rule at a time, so you can see what changed and why. The notes explain the grammar behind them rather than only correcting the text.
 >
-> Free and open source (GNU GPL): github.com/liamosaur/irish-grammar-checker
+> Private and offline
+> Your text never leaves your phone. The app works offline and has no permission to use the internet. No account, no ads, no tracking.
+>
+> Good to know
+> The checker follows a long list of written grammar rules. It can miss mistakes and sometimes flags text that is correct, so treat its notes as suggestions. It does not use generative AI.
+>
+> Free and open source
+> Irish Grammar Checker is based on An Gramadóir by Kevin P. Scannell. Its word list includes information from the Irish National Morphology Database (BuNaMo), © Foras na Gaeilge. The app is free software under the GNU General Public License: github.com/liamosaur/irish-grammar-checker
 
 Where the selection entry appears depends on the other app: Chrome, Gmail, WhatsApp and Messages
 show it (tested on a Pixel 9); apps that list no outside apps in their menus (Keep) don't, and there

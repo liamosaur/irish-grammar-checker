@@ -3,13 +3,15 @@
 export const IN_APP = import.meta.env.MODE === 'app';
 
 /**
- * What the app's sheet (the text-selection "Grammar" entry) offers the page: the selected text,
+ * What the app's sheet (the text-selection "Irish Grammar" entry) offers the page: the selected text,
  * whether it can be replaced, and a way to put the corrected text back (closes the sheet).
  */
 export interface AndroidBridge {
   getText(): string;
   isReadOnly(): boolean;
   replace(text: string): void;
+  /** How tall the page's content is (CSS pixels): the sheet takes only that room. Older app builds lack it. */
+  setContentHeight?(cssPx: number): void;
 }
 
 /** The bridge when the page runs in the app's sheet; undefined in the app's full window and on the web. */

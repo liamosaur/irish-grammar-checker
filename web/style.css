@@ -86,6 +86,7 @@ body:not([data-state="loading"]):not([data-state="load-error"]) .loading { displ
 .results-head .row { margin: 0; }
 h1 { font-size: 1.5rem; line-height: 1.25; font-weight: 600; margin: 0; letter-spacing: -.01em; }
 h1:focus { outline: none; }
+h1.none { font-size: 1.2rem; }
 #note-none, #note-unreadable { margin: .5rem 0 0; }
 
 /* Same box as the textarea, so the text stays exactly where it was typed. */

@@ -1,5 +1,6 @@
 package irish.grammar
 
+import android.animation.ValueAnimator
 import android.content.Intent
 import android.net.Uri
 import android.graphics.drawable.GradientDrawable
@@ -26,12 +27,25 @@ class SheetActivity : ComponentActivity() {
         /** Far above what the checker handles comfortably (web/config.ts, WARN_CHARS: 20,000 characters). */
         const val MAX_FILE_BYTES = 1_000_000
 
+        /** Where the sheet starts: this share of the space down from the top, as the earlier fixed sheet. */
+        const val TOP_GAP = 0.15f
+
+        /** The smallest sheet: the text box and its Check button fit. */
+        const val MIN_SHEET_DP = 160
+
         /** Intent.ACTION_TRANSLATE (API 29; the app runs from 26). */
         const val ACTION_TRANSLATE = "android.intent.action.TRANSLATE"
     }
 
     private var original = ""
     private var readOnly = true
+
+    private lateinit var root: LinearLayout
+    private lateinit var above: View
+    private lateinit var sheet: FrameLayout
+    /** The page's content height (device pixels), reported by the page (SheetBridge.setContentHeight); -1 until then. */
+    private var contentHeight = -1
+    private var resize: ValueAnimator? = null
 
     override fun onCreate(savedInstanceState: Bundle?) {
         enableEdgeToEdge()
@@ -45,38 +59,92 @@ class SheetActivity : ComponentActivity() {
 
         val density = resources.displayMetrics.density
         val radius = 16 * density
-        // Above the sheet: the other app, dimmed; a tap there closes the sheet.
-        val outside = View(this).apply {
-            setBackgroundColor(getColor(R.color.scrim))
-            setOnClickListener { finish() }
-        }
-        val sheet = FrameLayout(this).apply {
+        val edge = (1.5f * density).toInt().coerceAtLeast(1)
+        // Around the sheet: the other app, dimmed; a tap there closes the sheet.
+        above = View(this).apply { setOnClickListener { finish() } }
+        val below = View(this).apply { setOnClickListener { finish() } }
+        // A card with a visible edge, so that it stands apart from a dark app around it. The edge is
+        // drawn over the page (foreground), so the page's square corners can't hide it on the curves;
+        // the padding keeps the page's content clear of it.
+        sheet = FrameLayout(this).apply {
             background = GradientDrawable().apply {
                 setColor(Web.BACKGROUND)
-                cornerRadii = floatArrayOf(radius, radius, radius, radius, 0f, 0f, 0f, 0f)
+                cornerRadius = radius
+            }
+            foreground = GradientDrawable().apply {
+                setStroke(edge, getColor(R.color.sheet_edge))
+                cornerRadius = radius
             }
             clipToOutline = true
+            setPadding(edge, edge, edge, edge)
         }
-        val root = LinearLayout(this).apply {
+        // From the top: a fixed gap (fitSheet), the sheet as tall as its content, the rest below it.
+        root = LinearLayout(this).apply {
             orientation = LinearLayout.VERTICAL
-            addView(outside, LinearLayout.LayoutParams(MATCH_PARENT, 0, 0.15f))
-            addView(sheet, LinearLayout.LayoutParams(MATCH_PARENT, 0, 0.85f))
+            setBackgroundColor(getColor(R.color.scrim))
+            addView(above, LinearLayout.LayoutParams(MATCH_PARENT, 0))
+            addView(sheet, LinearLayout.LayoutParams(MATCH_PARENT, 0))
+            addView(below, LinearLayout.LayoutParams(MATCH_PARENT, 0, 1f))
         }
-        // Edge to edge (target 35+): keep clear of the status bar and cutouts; above the keyboard when
-        // it is open, otherwise the sheet runs under the navigation bar with its content above it.
+        // Edge to edge (target 35+): keep clear of the status bar, cutouts and navigation bar, and above
+        // the keyboard when it is open.
         ViewCompat.setOnApplyWindowInsetsListener(root) { _, insets ->
             val bars = insets.getInsets(WindowInsetsCompat.Type.systemBars() or WindowInsetsCompat.Type.displayCutout())
             val ime = insets.getInsets(WindowInsetsCompat.Type.ime()).bottom
-            outside.setPadding(0, bars.top, 0, 0)
-            root.setPadding(bars.left, 0, bars.right, ime)
-            sheet.setPadding(0, 0, 0, if (ime > 0) 0 else bars.bottom)
+            root.setPadding(bars.left, bars.top, bars.right, maxOf(ime, bars.bottom))
+            // The space changes with the padding alone (a keyboard closing, the other app's included),
+            // which the layout listener below doesn't see: fit the sheet again.
+            root.post { fitSheet(animate = true) }
             WindowInsetsCompat.CONSUMED
+        }
+        // The space for the sheet changes with the keyboard and the screen: fit it again.
+        root.addOnLayoutChangeListener { _, _, top, _, bottom, _, oldTop, _, oldBottom ->
+            if (bottom - top != oldBottom - oldTop) root.post { fitSheet(animate = false) }
         }
         setContentView(root)
 
         val web = SheetWeb.attach(this, original, readOnly)
         sheet.addView(web, FrameLayout.LayoutParams(MATCH_PARENT, MATCH_PARENT))
         onBackPressedDispatcher.addCallback(this) { Web.back(web) { finish() } }
+    }
+
+    /** From the page (SheetBridge.setContentHeight): how tall its content is, in CSS pixels. */
+    fun contentHeight(cssPx: Float) {
+        contentHeight = (cssPx * resources.displayMetrics.density).toInt()
+        fitSheet(animate = true)
+    }
+
+    /**
+     * The sheet starts [TOP_GAP] of the way down the space (above the keyboard, when it is open) and
+     * takes the height its content needs, downwards: at least [MIN_SHEET_DP] (about half the space
+     * until the page has reported), at most the rest of the space, where the content scrolls with the
+     * Replace bar kept at the foot.
+     */
+    private fun fitSheet(animate: Boolean) {
+        val space = root.height - root.paddingTop - root.paddingBottom
+        if (space <= 0) return
+        val gap = (space * TOP_GAP).toInt()
+        above.layoutParams = above.layoutParams.apply { height = gap }
+        val room = space - gap
+        val density = resources.displayMetrics.density
+        val wanted = if (contentHeight < 0) room / 2 else contentHeight + sheet.paddingTop + sheet.paddingBottom
+        val target = wanted.coerceIn((MIN_SHEET_DP * density).toInt().coerceAtMost(room), room)
+        val params = sheet.layoutParams
+        resize?.cancel()
+        if (params.height == target) return
+        if (!animate || params.height == 0) {
+            params.height = target
+            sheet.layoutParams = params
+            return
+        }
+        resize = ValueAnimator.ofInt(params.height, target).apply {
+            duration = 180
+            addUpdateListener {
+                params.height = it.animatedValue as Int
+                sheet.layoutParams = params
+            }
+            start()
+        }
     }
 
     /** The selected or shared text, and whether it can be sent back. */

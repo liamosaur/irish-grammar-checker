@@ -241,6 +241,7 @@ function showResults(text: string, errors: CheckedError[]) {
   // Summary and notes
   const n = errors.length;
   $('summary').textContent = n === 0 ? t('result.none') : tn('result.count', n);
+  $('summary').classList.toggle('none', n === 0); // a quieter line when there is nothing to check
   $('text-group').textContent = n === 0 ? t('text.group.none') : tn('text.group', n);
   show($('note-none'), n === 0);
   show(list, n > 0);
@@ -513,7 +514,17 @@ if (IN_APP) {
     replace.addEventListener('click', () => b.replace(input.value));
     bar.append(replace);
     $('main').append(bar);
+    // The sheet is as tall as the page's content (app.css lets the page be shorter than the screen):
+    // reported when it changes, and afresh for each sheet the app opens.
+    let reported = -1;
+    const report = () => {
+      const h = Math.ceil(document.body.getBoundingClientRect().height);
+      if (h !== reported) { reported = h; b.setContentHeight?.(h); }
+    };
+    new ResizeObserver(report).observe(document.body);
     const open = () => {
+      reported = -1;
+      requestAnimationFrame(report);
       document.querySelectorAll('dialog[open]').forEach((d) => (d as HTMLDialogElement).close());
       show(bar, !b.isReadOnly());
       input.value = b.getText();

@@ -48,7 +48,7 @@ export const en = {
   /* unreviewed */ 'status.waiting': 'Almost ready. Your text will be checked in a moment…',
   /* unreviewed */ 'status.error': 'Something went wrong while checking: {message}',
 
-  /* unreviewed */ 'result.none': 'Nothing to flag',
+  /* unreviewed */ 'result.none': 'No grammar issues detected',
   /* unreviewed */ 'result.count.one': '1 thing to check',
   /* unreviewed */ 'result.count.other': '{n} things to check',
   /* unreviewed */ 'result.noneNote': 'That is not a guarantee. The checker only knows certain kinds of mistake.',
