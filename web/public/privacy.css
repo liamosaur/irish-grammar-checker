@@ -1,0 +1,7 @@
+/* privacy.html only: the colours and type of web/style.css, which the build bundles under a hashed name. */
+body { margin: 0; background: #11150f; color: #eef2ea; font: 1rem/1.6 "Inter", "Segoe UI", system-ui, -apple-system, Roboto, "Helvetica Neue", Arial, sans-serif; }
+main { max-width: 42rem; margin-inline: auto; padding: 2rem max(1.25rem, env(safe-area-inset-left)) 3rem; }
+h1, h2 { line-height: 1.25; }
+h2 { margin-top: 2rem; font-size: 1.2rem; }
+a { color: #33be70; }
+.muted { color: #9aa894; font-size: .875rem; }
