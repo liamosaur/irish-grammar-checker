@@ -2,6 +2,7 @@
 // so repeat visits skip the network), then checks text one chunk at a time so
 // it can report progress, be cancelled, and reuse results for unchanged text.
 import { Gramadoir } from '../src/engine.ts';
+import { IN_APP } from './app.ts';
 import type { PackedWordList } from '../src/lexicon.ts';
 import type { GramadoirData, GrammarError } from '../src/types.ts';
 import type { CheckedError } from './annotate.ts';
@@ -69,7 +70,7 @@ async function openCache(): Promise<Cache | null> {
 
 async function loadAll(): Promise<unknown[]> {
   const sizes = await loadSizes();
-  const cache = await openCache();
+  const cache = IN_APP ? null : await openCache(); // the app reads its own files: a copy would only take space
   const known = URLS.every((u) => sizes[u.split('/').pop()!] > 0);
   const total = known ? URLS.reduce((s, u) => s + sizes[u.split('/').pop()!], 0) : URLS.length;
   let loaded = 0;

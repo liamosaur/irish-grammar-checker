@@ -35,6 +35,11 @@ export const en = {
   /* unreviewed */ 'btn.cancel': 'Cancel',
   /* unreviewed */ 'btn.edit': 'Edit text',
   /* unreviewed */ 'btn.close': 'Close',
+  /* unreviewed */ 'btn.replace': 'Replace',
+  // The Android app (android/): written into its string resources by tools/android-web.mjs.
+  /* unreviewed */ 'android.appName': '{app}',
+  /* unreviewed */ 'android.menuLabel': 'Irish Grammar',
+  /* unreviewed */ 'android.oldWebView': 'This app needs a newer version of Android System WebView. Update it from the Play Store, then open the app again.',
 
   /* unreviewed */ 'status.loading': 'Getting ready…',
   /* unreviewed */ 'status.empty': 'Write or paste some Irish first.',

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- The page's background (web/style.css, - -bg), so nothing flashes white while it loads. -->
+    <color name="background">#11150F</color>
+    <!-- Behind the sheet: the other app, dimmed. -->
+    <color name="scrim">#99000000</color>
+    <color name="icon_background">#1D6B47</color>
+
+    <style name="Theme.Checker" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/background</item>
+    </style>
+
+    <!-- Translucent, so the app the text came from stays visible above the sheet; slides up from the bottom. -->
+    <style name="Theme.Checker.Sheet">
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowAnimationStyle">@android:style/Animation.InputMethod</item>
+    </style>
+</resources>

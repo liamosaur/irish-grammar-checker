@@ -1,0 +1,15 @@
+/* The Android app only (loaded by web/main.ts when IN_APP, see web/app.ts). */
+
+/* The data ships in the app: no download to report. */
+.app #load-detail, .app #load-first { display: none; }
+
+/* The sheet over another app: the text and its notes, and a button that puts the text back. */
+.sheet .top, .sheet .foot, .sheet #example { display: none; }
+.sheet main { padding-block: 1rem 0; display: flex; flex-direction: column; }
+/* At the foot of the sheet when the notes are short; stays in view when they scroll. */
+.sheet .app-bar {
+  position: sticky; bottom: 0; margin-top: auto; display: flex; justify-content: flex-end;
+  margin-inline: calc(-1 * max(1.25rem, env(safe-area-inset-left)));
+  padding: .75rem max(1.25rem, env(safe-area-inset-right)) max(.75rem, env(safe-area-inset-bottom));
+  background: var(--bg); border-top: 1px solid var(--line);
+}
