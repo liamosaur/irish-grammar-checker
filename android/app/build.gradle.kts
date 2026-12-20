@@ -31,8 +31,8 @@ android {
         // 26: adaptive icons, and a WebView that can be updated to one running the page (module workers, ES2022).
         minSdk = 26
         targetSdk = 36
-        versionCode = 1
-        versionName = "1.0.0" // the source of each release is tagged android-v<versionName> (web/main.ts, About)
+        versionCode = 2
+        versionName = "1.0.1" // the source of each release is tagged android-v<versionName> (web/main.ts, About)
     }
 
     // The app's languages; the libraries' other translations are left out.

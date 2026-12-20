@@ -1,6 +1,5 @@
 package irish.grammar
 
-import android.animation.ValueAnimator
 import android.content.Intent
 import android.net.Uri
 import android.graphics.drawable.GradientDrawable
@@ -45,7 +44,6 @@ class SheetActivity : ComponentActivity() {
     private lateinit var sheet: FrameLayout
     /** The page's content height (device pixels), reported by the page (SheetBridge.setContentHeight); -1 until then. */
     private var contentHeight = -1
-    private var resize: ValueAnimator? = null
 
     override fun onCreate(savedInstanceState: Bundle?) {
         enableEdgeToEdge()
@@ -94,12 +92,12 @@ class SheetActivity : ComponentActivity() {
             root.setPadding(bars.left, bars.top, bars.right, maxOf(ime, bars.bottom))
             // The space changes with the padding alone (a keyboard closing, the other app's included),
             // which the layout listener below doesn't see: fit the sheet again.
-            root.post { fitSheet(animate = true) }
+            root.post { fitSheet() }
             WindowInsetsCompat.CONSUMED
         }
         // The space for the sheet changes with the keyboard and the screen: fit it again.
         root.addOnLayoutChangeListener { _, _, top, _, bottom, _, oldTop, _, oldBottom ->
-            if (bottom - top != oldBottom - oldTop) root.post { fitSheet(animate = false) }
+            if (bottom - top != oldBottom - oldTop) root.post { fitSheet() }
         }
         setContentView(root)
 
@@ -111,7 +109,7 @@ class SheetActivity : ComponentActivity() {
     /** From the page (SheetBridge.setContentHeight): how tall its content is, in CSS pixels. */
     fun contentHeight(cssPx: Float) {
         contentHeight = (cssPx * resources.displayMetrics.density).toInt()
-        fitSheet(animate = true)
+        fitSheet()
     }
 
     /**
@@ -120,7 +118,7 @@ class SheetActivity : ComponentActivity() {
      * until the page has reported), at most the rest of the space, where the content scrolls with the
      * Replace bar kept at the foot.
      */
-    private fun fitSheet(animate: Boolean) {
+    private fun fitSheet() {
         val space = root.height - root.paddingTop - root.paddingBottom
         if (space <= 0) return
         val gap = (space * TOP_GAP).toInt()
@@ -129,21 +127,11 @@ class SheetActivity : ComponentActivity() {
         val density = resources.displayMetrics.density
         val wanted = if (contentHeight < 0) room / 2 else contentHeight + sheet.paddingTop + sheet.paddingBottom
         val target = wanted.coerceIn((MIN_SHEET_DP * density).toInt().coerceAtMost(room), room)
+        // At once: animating the height would resize the WebView, and redo its layout, on every frame.
         val params = sheet.layoutParams
-        resize?.cancel()
-        if (params.height == target) return
-        if (!animate || params.height == 0) {
+        if (params.height != target) {
             params.height = target
             sheet.layoutParams = params
-            return
-        }
-        resize = ValueAnimator.ofInt(params.height, target).apply {
-            duration = 180
-            addUpdateListener {
-                params.height = it.animatedValue as Int
-                sheet.layoutParams = params
-            }
-            start()
         }
     }
 

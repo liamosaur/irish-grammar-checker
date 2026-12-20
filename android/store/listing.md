@@ -45,7 +45,7 @@ Share works. The description says "another app", not "any app", for that reason.
 **Contact:** an email address is required by Play and shown publicly: Liam's choice.
 **Privacy policy:** https://grammar.irish/privacy (`web/public/privacy.html`; Cloudflare serves it without `.html`; live since 2026-12-20).
 
-**Screenshots:** `screenshot-1.png` (the sheet over Chrome, with three notes) and `screenshot-2.png` (after a suggestion is applied), 1080x2160, using sentences from the site's examples (web/examples.ts). Phone, at least 2. Play allows at most 2:1, so the Pixel 9's 1080x2424 captures
+**Screenshots:** `screenshot-1.png` (the sheet over Chrome, with the notes on Liam's passage *Ta me i mo conai in Paris*) and `screenshot-2.png` (after three suggestions are applied: the lenition note that follows, and *Páras*), 1080x2160. Phone, at least 2. Play allows at most 2:1, so the Pixel 9's 1080x2424 captures
 must be cropped (e.g. to 1080x2160). Suggested: the sheet over another app with notes; a note with
 its "Why"; the full app.
 
