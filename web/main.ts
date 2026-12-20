@@ -487,6 +487,9 @@ startWorker();
 if (IN_APP) {
   void import('./app.css');
   document.documentElement.classList.add('app');
+  // The app's own name, whatever label a preview build of the site carries.
+  document.title = t('page.title');
+  $('brand').textContent = APP_NAME;
   document.querySelector('[data-i18n-rich="footer.legacy"]')?.parentElement?.remove();
   // About: this version's source code and the licence texts, which the app carries (?v=: android/, Web.url).
   const version = new URLSearchParams(location.search).get('v') ?? '';
