@@ -67,12 +67,13 @@ export const en = {
   'how.about': 'For credits and licences, see [About](#about).',
 
   'footer.credit': 'Based on [An Gramadóir](https://github.com/kscanne/gramadoir) by Kevin P. Scannell, which uses grammar rules from the textbook Christian Brothers Grammar, 1994.',
-  'footer.co': 'Click [here](https://co.grammar.irish) to try out a work-in-progress version that has enhanced messages and uses grammar rules from An Caighdeán Oifigiúil.',
+  'footer.co': 'The main version of this checker, at [grammar.irish](https://grammar.irish), uses grammar rules from An Caighdeán Oifigiúil (2017) and explains each note in more detail.',
 
   'about.title': 'About',
   'about.what': 'A grammar checker for Irish. It marks words and phrases that look wrong, such as a missing or unnecessary mutation, a repeated word or a non-standard spelling, and says why. [It may make mistakes](#how).',
   'about.author': 'This website was made by [Liam O](https://bsky.app/profile/liamosar.bsky.social).',
   'about.credits.1': 'This tool is a port of [An Gramadóir](https://cadhan.com/gramadoir/foirm-en.html), the Irish grammar checker written by Kevin P. Scannell, available at [github.com/kscanne/gramadoir](https://github.com/kscanne/gramadoir). The grammar rules and most of the word list come from his work. It is a derivative work, released under the GNU General Public License, version 2 or (at your option) any later version.',
+  'about.versions': 'This version keeps the grammar rules of An Gramadóir unchanged. The main version, at [grammar.irish](https://grammar.irish), follows An Caighdeán Oifigiúil (2017) instead.',
   'about.credits.2': 'The word list also contains information from the Irish National Morphology Database (Bunachar Náisiúnta Moirfeolaíochta), © Foras na Gaeilge, available at [github.com/michmech/BuNaMo](https://github.com/michmech/BuNaMo). The database is made available under the [Open Database License (ODbL) 1.0](https://opendatacommons.org/licenses/odbl/1.0/), and its individual contents under the [Database Contents License 1.0](https://opendatacommons.org/licenses/dbcl/1.0/). Only word forms, which forms belong to the same word (for example, which is the genitive of which), and grammatical tags derived from them are used.',
   'about.source': 'The source code of this site is at [github.com/liamosaur/irish-grammar-checker](https://github.com/liamosaur/irish-grammar-checker).',
   'about.how':'For how to use the checker, and its limits, see [How it works](#how).',
