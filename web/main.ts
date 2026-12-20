@@ -482,17 +482,15 @@ updateCount();
 startWorker();
 
 // The Android app (web/app.ts). Its data ships with it, and grammar.irish is a different site.
+// Its own wording comes from the `.app` keys of web/strings/en.ts (t() picks them).
 if (IN_APP) {
   void import('./app.css');
   document.documentElement.classList.add('app');
-  // The app's own name, whatever label a preview build of the site carries.
-  document.title = t('page.title');
-  $('brand').textContent = APP_NAME;
   document.querySelector('[data-i18n-rich="footer.legacy"]')?.parentElement?.remove();
   // About: this version's source code and the licence texts, which the app carries (?v=: android/, Web.url).
   const version = new URLSearchParams(location.search).get('v') ?? '';
   const source = document.querySelector('[data-i18n-rich="about.source"]');
-  if (source && version) setRich(source, t('about.app', { version }));
+  if (source) setRich(source, t('about.source', { version }));
   // Back: an open dialog closes first; otherwise the app handles it (android/, MainActivity and the sheet).
   (window as { gramadoirBack?: () => boolean }).gramadoirBack = () => {
     const open = document.querySelector<HTMLDialogElement>('dialog[open]');

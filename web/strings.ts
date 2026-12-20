@@ -1,3 +1,4 @@
+import { IN_APP } from './app.ts';
 import { APP_NAME } from './config.ts';
 import { en, type StringKey } from './strings/en.ts';
 import { ga } from './strings/ga.ts';
@@ -17,7 +18,9 @@ const current = pickLocale();
 const fill = (s: string, vars: Record<string, string | number>) =>
   s.replace(/\{(\w+)\}/g, (m, k: string) => (k in vars ? String(vars[k]) : m));
 
+/** In the Android app, a key's `.app` variant (where en.ts has one) replaces it: the app is not a website. */
 export function t(key: StringKey, vars: Record<string, string | number> = {}): string {
+  if (IN_APP && `${key}.app` in en) key = `${key}.app` as StringKey;
   return fill(locales[current][key] ?? en[key], { app: APP_NAME, ...vars });
 }
 

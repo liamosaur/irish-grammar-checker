@@ -14,6 +14,7 @@ export const en = {
   /* unreviewed */ 'nav.how': 'How it works',
   /* unreviewed */ 'nav.about': 'About',
   /* unreviewed */ 'nav.label': 'Site',
+  /* unreviewed */ 'nav.label.app': 'App',
   /* unreviewed */ 'nav.home': '{app} home',
 
   /* unreviewed */ 'loading.first': 'First visit only: about 3 MB to download. Your browser keeps it afterwards.',
@@ -75,23 +76,28 @@ export const en = {
   /* unreviewed */ 'how.limits.2': 'Treat it as a learning tool. If you need text to be professionally proofed, engage the services of a professional proofer/translator.',
   /* unreviewed */ 'how.limits.3': 'For an unknown word it may offer words that are spelled similarly. They are guesses based on spelling alone. Names, new words and dialect forms may be flagged because they are not in its word list.',
   /* unreviewed */ 'how.limits.4': 'Everything runs in your browser, and your text never leaves it. The grammar checking algorithm does not use generative AI.',
+  /* unreviewed */ 'how.limits.4.app': 'Everything runs on your device, and your text never leaves it. The grammar checking algorithm does not use generative AI.',
   /* unreviewed */ 'how.about': 'For credits and licences, see [About](#about).',
 
   /* unreviewed */ 'footer.credit': 'Based on [An Gramadóir](https://github.com/kscanne/gramadoir) by Kevin P. Scannell, updated to Caighdeán Oifigiúil 2017 grammar rules.',
-  /* unreviewed */ 'footer.legacy': 'Click [here](https://grammar.irish) to use the grammar rules based on An Gramadóir (Christian Brothers Grammar, 1994)',
+  /* unreviewed */ 'footer.legacy': 'An earlier version, with the grammar rules of An Gramadóir (Christian Brothers Grammar, 1994), is at [gramadoir.grammar.irish](https://gramadoir.grammar.irish).',
 
   /* unreviewed */ 'about.title': 'About',
   /* unreviewed */ 'about.what': 'A grammar checker for Irish. It marks words and phrases that look wrong, such as a missing or unnecessary mutation, a repeated word or a non-standard spelling, and says why. [It may make mistakes](#how).',
   /* unreviewed */ 'about.author': 'This website was made by [Liam O](https://bsky.app/profile/liamosar.bsky.social).',
+  /* unreviewed */ 'about.author.app': 'This app was made by [Liam O](https://bsky.app/profile/liamosar.bsky.social).',
   /* reviewed */ 'about.credits.1': 'This tool is based on [An Gramadóir](https://cadhan.com/gramadoir/foirm-en.html), the Irish grammar checker written by Kevin P. Scannell, available at [github.com/kscanne/gramadoir](https://github.com/kscanne/gramadoir). Most of the word list comes from his work. The grammar rules of An Gramadóir follow New Irish Grammar (the Christian Brothers, 1994). The rules in this tool follow An Caighdeán Oifigiúil (2017) instead, called CO17 in the explanations. This tool is a derivative work, released under the GNU General Public License, version 2 or (at your option) any later version.',
+  /* unreviewed */ 'about.versions': 'The version with An Gramadóir\'s own grammar rules is still available at [gramadoir.grammar.irish](https://gramadoir.grammar.irish).',
+  /* unreviewed */ 'about.versions.app': 'This checker is also a website, at [grammar.irish](https://grammar.irish). The version with An Gramadóir\'s own grammar rules is at [gramadoir.grammar.irish](https://gramadoir.grammar.irish).',
   /* unreviewed */ 'about.credits.2': 'The word list also contains information from the Irish National Morphology Database (Bunachar Náisiúnta Moirfeolaíochta), © Foras na Gaeilge, available at [github.com/michmech/BuNaMo](https://github.com/michmech/BuNaMo). The database is made available under the [Open Database License (ODbL) 1.0](https://opendatacommons.org/licenses/odbl/1.0/), and its individual contents under the [Database Contents License 1.0](https://opendatacommons.org/licenses/dbcl/1.0/). Only word forms, which forms belong to the same word (for example, which is the genitive of which), and grammatical tags derived from them are used.',
   /* unreviewed */ 'about.privacy': 'Your text stays on your device: it is never sent anywhere. [Privacy policy](./privacy.html)',
-  // The Android app's About, in place of about.source (web/main.ts): {version} is the app's version.
-  /* unreviewed */ 'about.app': 'This is version {version} of the app. Its source code is at [github.com/liamosaur/irish-grammar-checker](https://github.com/liamosaur/irish-grammar-checker/tree/android-v{version}). Licence texts: [GNU General Public License](./licences/COPYING.txt), [Open Database License](./licences/LICENSE-ODbL.txt), [notices for the data](./licences/NOTICE.txt).',
+  // In the Android app (web/main.ts fills in {version}, the app's version).
+  /* unreviewed */ 'about.source.app': 'This is version {version} of the app. Its source code is at [github.com/liamosaur/irish-grammar-checker](https://github.com/liamosaur/irish-grammar-checker/tree/android-v{version}). Licence texts: [GNU General Public License](./licences/COPYING.txt), [Open Database License](./licences/LICENSE-ODbL.txt), [notices for the data](./licences/NOTICE.txt).',
   /* unreviewed */ 'about.source': 'The source code of this site is at [github.com/liamosaur/irish-grammar-checker](https://github.com/liamosaur/irish-grammar-checker).',
   /* unreviewed */ 'about.how':'For how to use the checker, and its limits, see [How it works](#how).',
   /* unreviewed */ 'about.credits.co17': 'The explanations shown with each error cite and quote An Caighdeán Oifigiúil (2017), © Houses of the Oireachtas.',
   /* unreviewed */ 'about.credits.3': 'This site is not affiliated with or endorsed by Kevin P. Scannell, the original An Gramadóir project, Foras na Gaeilge, or the Houses of the Oireachtas.',
+  /* unreviewed */ 'about.credits.3.app': 'This app is not affiliated with or endorsed by Kevin P. Scannell, the original An Gramadóir project, Foras na Gaeilge, or the Houses of the Oireachtas.',
 } as const;
 
 export type StringKey = keyof typeof en;
