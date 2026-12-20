@@ -38,7 +38,7 @@ class MainActivity : ComponentActivity() {
             WindowInsetsCompat.CONSUMED
         }
         setContentView(root)
-        view.loadUrl(Web.url())
+        view.loadUrl(Web.url(this))
         web = view
         onBackPressedDispatcher.addCallback(this) { Web.back(view) { finish() } }
     }

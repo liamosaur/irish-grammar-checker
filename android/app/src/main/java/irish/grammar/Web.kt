@@ -4,6 +4,7 @@ import android.annotation.SuppressLint
 import android.content.ActivityNotFoundException
 import android.content.Context
 import android.content.Intent
+import android.net.Uri
 import android.webkit.WebResourceRequest
 import android.webkit.WebResourceResponse
 import android.webkit.WebView
@@ -26,8 +27,15 @@ object Web {
      */
     private const val MIN_WEBVIEW = 94
 
-    /** The page, in Irish when the phone is (?lang=, web/strings.ts). */
-    fun url(): String = "https://$HOST/site/index.html" + if (Locale.getDefault().language == "ga") "?lang=ga" else ""
+    /**
+     * The page: in Irish when the phone is (?lang=, web/strings.ts), told the app's version for its
+     * About (?v=, web/main.ts).
+     */
+    fun url(context: Context): String {
+        val version = context.packageManager.getPackageInfo(context.packageName, 0).versionName ?: ""
+        val lang = if (Locale.getDefault().language == "ga") "&lang=ga" else ""
+        return "https://$HOST/site/index.html?v=" + Uri.encode(version) + lang
+    }
 
     fun tooOld(context: Context): Boolean {
         val major = WebViewCompat.getCurrentWebViewPackage(context)?.versionName?.substringBefore('.')?.toIntOrNull()
@@ -64,8 +72,15 @@ object Web {
         }
     }
 
-    /** Back: the page closes an open dialog (web/main.ts, gramadoirBack); otherwise [orElse]. */
+    /**
+     * Back: from a licence text (About) to the checker; else the page closes an open dialog
+     * (web/main.ts, gramadoirBack); otherwise [orElse].
+     */
     fun back(view: WebView, orElse: () -> Unit) {
+        if (view.canGoBack()) {
+            view.goBack()
+            return
+        }
         view.evaluateJavascript("window.gramadoirBack ? window.gramadoirBack() : false") { closed ->
             if (closed != "true") orElse()
         }

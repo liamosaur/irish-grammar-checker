@@ -50,7 +50,7 @@ object SheetWeb {
         val v = WebView(c)
         Web.configure(v, activity.applicationContext)
         v.addJavascriptInterface(bridge, "AndroidBridge")
-        v.loadUrl(Web.url())
+        v.loadUrl(Web.url(activity))
         view = v
         context = c
         return v

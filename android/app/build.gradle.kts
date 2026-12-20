@@ -16,6 +16,7 @@ val buildWeb by tasks.registering(Exec::class) {
     inputs.dir(webProject.resolve("data"))
     inputs.file(webProject.resolve("vite.config.ts"))
     inputs.file(webProject.resolve("tools/android-web.mjs"))
+    inputs.files(webProject.resolve("COPYING"), webProject.resolve("LICENSE-ODbL.txt"), webProject.resolve("NOTICE.md"))
     outputs.dir(webOut)
     workingDir = webProject
     commandLine("node", "tools/android-web.mjs", webOut.get().asFile.absolutePath)
@@ -31,7 +32,7 @@ android {
         minSdk = 26
         targetSdk = 36
         versionCode = 1
-        versionName = "0.0.1"
+        versionName = "1.0.0" // the source of each release is tagged android-v<versionName> (web/main.ts, About)
     }
 
     // The app's languages; the libraries' other translations are left out.
@@ -40,10 +41,25 @@ android {
     sourceSets["main"].assets.srcDir(webOut.map { it.dir("assets") })
     sourceSets["main"].res.srcDir(webOut.map { it.dir("res") })
 
+    // The Play upload key (Play App Signing holds the key users' copies are signed with). Its path and
+    // passwords are GRAMMAR_UPLOAD_* properties in the global ~/.gradle/gradle.properties, never in the
+    // repository; without them a release build fails rather than coming out unsigned.
+    signingConfigs {
+        create("upload") {
+            val prop = { name: String -> providers.gradleProperty(name).orNull }
+            prop("GRAMMAR_UPLOAD_STORE_FILE")?.let { storeFile = file(it) }
+            storePassword = prop("GRAMMAR_UPLOAD_STORE_PASSWORD")
+            keyAlias = prop("GRAMMAR_UPLOAD_KEY_ALIAS")
+            keyPassword = prop("GRAMMAR_UPLOAD_KEY_PASSWORD")
+        }
+    }
+
     buildTypes {
         release {
             isMinifyEnabled = true
+            isShrinkResources = true
             proguardFiles(getDefaultProguardFile("proguard-android-optimize.txt"), "proguard-rules.pro")
+            signingConfig = signingConfigs.getByName("upload")
         }
     }
     compileOptions {

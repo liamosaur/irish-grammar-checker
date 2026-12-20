@@ -1,5 +1,5 @@
 // Builds what the Android app (android/) takes from the web project, into one folder:
-//   <outDir>/assets/site/  the site built for the app (vite --mode app, see web/app.ts)
+//   <outDir>/assets/site/  the site built for the app (vite --mode app, see web/app.ts), with licences/
 //   <outDir>/res/values*/strings.xml  the android.* keys of web/strings/en.ts (and ga.ts, where it has them)
 // Run by the app's Gradle build (android/app/build.gradle.kts); by hand:
 //   node tools/android-web.mjs android/app/build/generated/web
@@ -18,6 +18,12 @@ const site = path.join(outDir, 'assets', 'site');
 fs.rmSync(site, { recursive: true, force: true });
 fs.mkdirSync(path.dirname(site), { recursive: true });
 fs.cpSync(path.join(root, 'dist-app'), site, { recursive: true });
+// The licences, for the app's About (GPL: the licence goes with every copy; ODbL and the notices for the data).
+const licences = path.join(site, 'licences');
+fs.mkdirSync(licences, { recursive: true });
+for (const [from, to] of [['COPYING', 'COPYING.txt'], ['LICENSE-ODbL.txt', 'LICENSE-ODbL.txt'], ['NOTICE.md', 'NOTICE.txt']]) {
+  fs.copyFileSync(path.join(root, from), path.join(licences, to));
+}
 
 const { en } = await import('../web/strings/en.ts');
 const { ga } = await import('../web/strings/ga.ts');

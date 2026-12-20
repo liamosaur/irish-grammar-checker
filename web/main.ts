@@ -5,7 +5,7 @@ import { applyCorrection, OR_JOINED, type Plan, planReplacement, proposals, QUOT
 import { EXAMPLES } from './examples.ts';
 import { unreadableCount } from './fold.ts';
 import { reasonFor } from './reasons.ts';
-import { applyStrings, currentLocale, localeIsComplete, t, tn } from './strings.ts';
+import { applyStrings, currentLocale, localeIsComplete, setRich, t, tn } from './strings.ts';
 import type { WorkerRequest, WorkerResponse } from './worker.ts';
 
 const $ = <T extends HTMLElement>(id: string) => document.getElementById(id) as T;
@@ -487,6 +487,10 @@ if (IN_APP) {
   void import('./app.css');
   document.documentElement.classList.add('app');
   document.querySelector('[data-i18n-rich="footer.legacy"]')?.parentElement?.remove();
+  // About: this version's source code and the licence texts, which the app carries (?v=: android/, Web.url).
+  const version = new URLSearchParams(location.search).get('v') ?? '';
+  const source = document.querySelector('[data-i18n-rich="about.source"]');
+  if (source && version) setRich(source, t('about.app', { version }));
   // Back: an open dialog closes first; otherwise the app handles it (android/, MainActivity and the sheet).
   (window as { gramadoirBack?: () => boolean }).gramadoirBack = () => {
     const open = document.querySelector<HTMLDialogElement>('dialog[open]');

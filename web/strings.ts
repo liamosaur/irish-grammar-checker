@@ -38,7 +38,8 @@ export function setRich(el: Element, text: string): void {
   for (let m = re.exec(text); m; m = re.exec(text)) {
     if (m.index > last) el.append(text.slice(last, m.index));
     const url = m[2];
-    if (/^(https:\/\/|#)/.test(url)) {
+    // https links, places on the page (#how), and the site's own files (./privacy.html)
+    if (/^(https:\/\/|#|\.\/)/.test(url)) {
       const a = document.createElement('a');
       a.textContent = m[1];
       a.href = url;
