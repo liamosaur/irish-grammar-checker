@@ -69,6 +69,11 @@ its "Why"; the full app.
 
 ## Release steps
 
+**Status (2026-12-20):** 1.0.1 (versionCode 2, tag `android-v1.0.1`) published to the closed testing
+track (alpha), awaiting Google's review. Testers' opt-in link:
+https://play.google.com/apps/testing/irish.grammar
+
+
 1. Upload key: `C:\Android\keys\grammar-upload.keystore` (alias `upload`), passwords in the global
    `~/.gradle/gradle.properties` (`GRAMMAR_UPLOAD_*`). Enrol in Play App Signing (Google holds the
    app signing key; this key only uploads). Keep backups of both files.
