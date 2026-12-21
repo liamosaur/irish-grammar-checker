@@ -31,6 +31,8 @@ const LEXICON_ONLY = new Set(['ANAITHNID', 'ANKOTHVOS', 'UNKNOWN', 'MOLADH', 'GR
 type Case = { section: string; text: string; rule: string; words: string; fixed: string | null; reviewed?: boolean };
 const NOT_REVIEWED = 'not yet reviewed: add reviewed: true once the case is confirmed';
 const cases: Case[] = [
+  // dáréag is not lenited after the article, na as well as an: the fix must not be flagged back
+  { section: '9.4.3', text: 'Ceann de na dháréag aspal.', rule: 'NISEIMHIU', words: 'na dháréag', fixed: 'Ceann de na dáréag aspal.', reviewed: true },
   // h before a vowel after the copula ní
   { section: '10.11.8(a)', text: 'Ní iontas ar bith é sin.', rule: 'PREFIXH', words: 'Ní iontas', fixed: 'Ní hiontas ar bith é sin.' },
   { section: '10.12.2(a)', text: 'Ní amháin go raibh sé ann.', rule: 'PREFIXH', words: 'Ní amháin', fixed: 'Ní hamháin go raibh sé ann.' },

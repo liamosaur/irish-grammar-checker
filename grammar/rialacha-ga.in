@@ -1215,7 +1215,7 @@ AFTERHEADNOUN <T>[Aa]n</T> <N pl="n" gnt="n" gnd="m">INITIALVOWEL</N> VNLATER:PR
 # <E><S>FUSEDPREP</S> <A pl="n" gnt="n">ANYTHING</A></E> a chlog:OK
 # OD dháréag; other similar delenition rules for "dháréag" are below
 # this is here to be caught before following NICLAOCHLU error
-<T>[Aa]n</T> <N>[Dd]háréag</N>:NISEIMHIU
+<T>([Aa]n|[Nn]a)</T> <N>[Dd]háréag</N>:NISEIMHIU
 <S>FUSEDPREP</S> <N>[Dd]háréag</N>:NISEIMHIU
 # CB p.12 #1.abc, p.20 #2a
 #. Ní bhíonn an dhíograis ná an dhúthracht i gceist.
@@ -2183,7 +2183,7 @@ n?[Dd]h?eich <N>ANYTHING</N> <A>UNLENITED</A>:SEIMHIU
 <A pl="n" gnt="n">[Cc]héad</A> <N>[Dd]háréag</N>:NIDARASEIMHIU
 # or SEIMHIU? (not in corpus with "cén" so no exception needed)
 <N>[Dd]áréag</N>:BACHOIR{dháréag}
-  <T>[Aa]n</T> <E><N>[Dd]áréag</N></E>:OK
+  <T>([Aa]n|[Nn]a)</T> <E><N>[Dd]áréag</N></E>:OK
   <S>FUSEDPREP</S> <E><N>[Dd]áréag</N></E>:OK
   <A pl="n" gnt="n">[Aa]on</A> <E><N>[Dd]áréag</N></E>:OK
   <A pl="n" gnt="n">[Cc]h?éad</A> <E><N>[Dd]áréag</N></E>:OK
