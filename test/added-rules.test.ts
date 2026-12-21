@@ -324,6 +324,12 @@ const cases: Case[] = [
   { section: '8.1', text: 'Chuaigh an fear agus sí go dtí an siopa.', rule: 'BACHOIR', words: 'agus sí', fixed: 'Chuaigh an fear agus í go dtí an siopa.' },
   // a hint: dá "if" with a tense other than the conditional, or dá = de/do + a (11.6.1(c))
   { section: '11.6.1(c)', text: 'Dá ndéanann sé é, beidh áthas orm.', rule: 'WEAKBACHOIRMA', words: 'Dá ndéanann', fixed: 'Má dhéanann sé é, beidh áthas orm.' },
+  // a hint: gurab is the present subjunctive of the copula (7.4), but in a statement it is gurb
+  // (made up; the pre-standard indicative use is in Gaois Acts before 1950)
+  { section: '7.4', text: 'Deir sé gurab é an fear é.', rule: 'WEAKGURAB', words: 'gurab', fixed: 'Deir sé gurb é an fear é.' },
+  // rataí is a missing fada (rátaí); tuige keeps its hint but offers no fix (Citizens Information, 2026-12-21 triage)
+  { section: 'n/a', text: 'Rataí Tá na seirbhísí ó Bhiúró Ombudsman na Seirbhísí Airgeadais saor in aisce.', rule: 'MICHEART', words: 'Rataí', fixed: 'Rátaí Tá na seirbhísí ó Bhiúró Ombudsman na Seirbhísí Airgeadais saor in aisce.' },
+  { section: 'n/a', text: 'Ba cheart duit breathnú siar ar do chás go bhfeicfidh tú cén fáth nár éirigh leis agus machnamh ar tuige a gceapann tú go n-éireoidh leis i gcúirt eile.', rule: 'IONADAITUIGE', words: 'tuige', fixed: null },
   // an old dative outside its set phrase
   { section: '2.3.3(b)', text: 'Bhí gealaigh ann.', rule: 'NODATIVE', words: 'gealaigh', fixed: null },
   // the special plural after a number (CO17 9.3.2); the ocht rule lacked </N> and never fired

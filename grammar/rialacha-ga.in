@@ -480,7 +480,8 @@ sin sin:OK
 <F>[Rr]abhthar</F>:IONADAI{rabhthas}
 <F>[Rr]ámhaillí</F>:IONADAI{rámhaille}
 <F>[Rr]ámhailligh</F>:IONADAI{rámhaille}
-<F>[Rr]ataí?</F>:IONADAI{ráta, rachta}
+<F>[Rr]ataí</F>:MICHEART{rátaí}
+<F>[Rr]ata</F>:IONADAI{ráta, rachta}
   <Y>pro</Y> <E><F>rata</F></E>:OK
 # suggested by Bob Burke - indeed corpus is almost 100% mistakes for "raibh"!
 <F>[Rr]iabh</F>:IONADAI{raibh}
@@ -498,7 +499,8 @@ sin sin:OK
 <F>[Tt]hoisigh</F>:IONADAI{thosaigh}
 <F>[Tt]oisigh</F>:IONADAI{tosaigh}
 <F>d?[Tt]h?oithe</F>:IONADAI{tithe}
-<F>[Tt]uige</F>:IONADAI{cad chuige}
+# no fix: cad chuige does not fit every use (machnamh ar tuige a gceapann tú)
+<F>[Tt]uige</F>:IONADAITUIGE
 #. Bíonn an geál ag satailt ar an dubh.
 <F>ANYTHING</F>:NEAMHCHOIT
 # CO17 3.2: an abbreviation (two or more capitals or digits, as in the rules for
@@ -2632,8 +2634,9 @@ dhó:IONADAI{dó}
 <V cop="y">[Gg]ur</V> LENITEDF:BACHOIR{gurbh}
 # CB p.115 pres. subj; this one is not used as non-std form; gurab is!
 # <V cop="y">[Gg]ura</V>:IONADAI{gur}
-# CB p.115 pres. subj
-<V cop="y">[Gg]urab</V>:IONADAI{gurb}
+# CO17 7.4 (Tábla 7V): gurab is the present subjunctive of the copula (Gurab amhlaidh duit), so this
+# is a hint. In a statement it is the pre-standard form of gurb (tuigfear gurab é, in Acts before 1950).
+<V cop="y">[Gg]urab</V>:WEAKGURAB{gurb}
 # CB p.113-114
 <V cop="y">[Gg]urb</V> INITIALCONSONANT:BACHOIR{gur}
 <V cop="y">[Gg]urbh</V> INITIALBAPOST:NIBEE
