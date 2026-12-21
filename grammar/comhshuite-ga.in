@@ -64,6 +64,8 @@ na Lus:<N pl="y" gnt="y" gnd="m">
 # [Aa]r an mórgóir
 # infrequent
 [Aa]r athláimh:<R>
+# ar a laghad: 'at least' (ar a laghad uair sa bhliain), one adverbial unit, not a noun laghad (Liam, 2026-12-21)
+[Aa]r a laghad:<R>
 [Aa]r atráth:<R>
 [Aa]r ba[lo]l:<R>
 [Aa]r ballchrith:<R>
@@ -523,6 +525,8 @@ neachtar acu:<P>
 [Nn]íos [Mm]ó:<A>
 # infrequent
 [Nn]iúdar neádar:<N pl="n" gnt="n">
+# ós rud é: the conjunction 'since' (ós rud é go bhfuil ...), not a noun ós and a noun rud
+[Óó]s rud é:<C>
 [Óó] chianaibh:<R>
 [Óó] dheas:<R>
 [Óó] thuaidh:<R>

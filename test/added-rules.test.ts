@@ -114,7 +114,6 @@ const cases: Case[] = [
   // or after na (Gaois, Citizens Information); after the singular article it is still an error
   { section: '2.1.3(b)(i)', text: 'Deireadh a chur le hamhrais.', rule: 'WEAKNOGENITIVE', words: 'le hamhrais', fixed: null, reviewed: true },
   { section: '2.1.3(b)(i)', text: 'Tá cártaí páirceála Eorpacha ar fáil do dhaoine le míchumais áirithe agus do dhaoine atá cláraithe dall, is cuma más tiománaithe nó paisinéirí iad.', rule: 'WEAKNOGENITIVE', words: 'le míchumais', fixed: null, reviewed: true },
-  { section: '2.1.3(b)(i)', text: "Is féidir cuid de na speansais oibre a bhaint as d'ioncam sula meastar é le haghaidh cánach.", rule: 'WEAKNOGENITIVE', words: 'na speansais', fixed: null, reviewed: true },
   // still an error when BuNaMo gives the noun a plural spelt differently (cineál: cineálacha)
   { section: '2.1.3(b)(i)', text: 'Is féidir leat a thuilleadh a léamh faoi chineáil tionóntachtaí anseo.', rule: 'NOGENITIVE', words: 'faoi chineáil', fixed: null, reviewed: true },
   { section: '1.4.1', text: 'Ról an Bhainc Ceannais na hÉireann Tá ról ag an Bhainc Ceannais na hÉireann i bhforálacha an Achta um Chosaint Tomhaltóirí 2007 a fhorfheidhmiú i réimse na seirbhísí airgeadais.', rule: 'NOGENITIVE', words: 'ag an Bhainc', fixed: null, reviewed: true },

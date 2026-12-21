@@ -714,6 +714,12 @@ n[Dd]eire:IONADAI{ndeireadh}
 # record. Whatever the rules below cannot rule out is therefore reported as a
 # hint (WEAKSEIMHIUGEN), not as an error.
 <NFCS>NONCOMPOUND</NFCS> <NG>UNLENITED</NG>:WEAKSEIMHIUGEN @gen-after-fem
+# CO17 10.2.7 applies to a feminine noun 'nach bhfuil sa ghinideach'. After another noun (táirgí
+# íocshláinte tréidliachta) or a preposition that takes the genitive (le linn tréimhse bailíochta, chun
+# críoch custaim), the feminine noun is itself a genitive, so the next one is not lenited.
+  <N>ANYTHING</N> <E><NFCS>NONCOMPOUND</NFCS> <NG>UNLENITED</NG></E>:OK
+  <S>GENPREPS</S> <E><NFCS>NONCOMPOUND</NFCS> <NG>UNLENITED</NG></E>:OK
+  <S>GENPREPS</S> <D>ANYTHING</D> <E><NFCS>NONCOMPOUND</NFCS> <NG>UNLENITED</NG></E>:OK
 # CO17 3.1.4: not before Gaillimhe or Alban, which need the article (cathair na Gaillimhe): that
 # rule comes further on
   <E><NFCS>NONCOMPOUND</NFCS> <NG>(Gaillimhe|Alban)</NG></E>:OK
@@ -5581,6 +5587,9 @@ háirithe:INPHRASE{go háirithe}
 <T>ANYTHING</T> <NC>ANYTHING</NC> <A pl="n" gnt="n">gach</A> <NG>ANYTHING</NG>:BADART
 #. Tabharfaimid an t-ainm do mháthar uirthi.
 <T>ANYTHING</T> <NC>ANYTHING</NC> <D>ANYTHING</D> <NG>ANYTHING</NG>:BADART
+# not the plural possessive a + eclipsis: it is more likely the object of a verb (Coinníonn na húlla a
+# mbuntréithe) than the genitive this rule looks for (Liam, 2026-12-21)
+  <E><T>ANYTHING</T> <NC>ANYTHING</NC> <D>[Aa]</D> <NG>ECLIPSED</NG></E>:OK
 # CB p.8 #4.a
 <N>ANYTHING</N> <A pl="n" gnt="n">([Ss]eo|[Ss]in|[Úú]d)</A>:NEEDART
   <N>n?dh?iaidh</N> <A pl="n" gnt="n">([Ss]eo|[Ss]in|[Úú]d)</A>:OK
@@ -5617,6 +5626,9 @@ háirithe:INPHRASE{go háirithe}
 # whose marks would hide the words its exceptions look at (úinéir an tsiopa). The exceptions are the places where CO17 3.3 uses the
 # nominative instead of the genitive, and other structures with two nouns side by side.
 <N>[a-záéíóú]NONCOMPOUND</N> <NCS>[a-záéíóú]NONCOMPOUND</NCS>:WEAKGENITIVE @gen-after-noun
+# nós imeachta (procedure) is one unit whose first part stays uninflected in a genitive phrase, as edited
+# Irish writes it (rialacha nós imeachta; Liam, 2026-12-21)
+  <E><N>ANYTHING</N> <NCS>[Nn]ós</NCS></E> <N pl="n" gnt="y" gnd="m">imeachta</N>:OK
 # the subject and the object of a verb (fhaigheann an mháthair bás)
   <V>ANYTHING</V> <E><N>ANYTHING</N> <NCS>ANYTHING</NCS></E>:OK
   <V>ANYTHING</V> <T>ANYTHING</T> <E><N>ANYTHING</N> <NCS>ANYTHING</NCS></E>:OK
@@ -5687,6 +5699,8 @@ háirithe:INPHRASE{go háirithe}
 # of the mark (AFTERHEADNOUN), so that a rule on it is not masked (ar bhás an duine). Lowercase an
 # only: a capital An after a noun starts a new heading in run-together text.
 AFTERHEADNOUN <T>an</T> <NCS>ANYTHING</NCS>:WEAKGENITIVE @gen-after-noun-art
+# nós imeachta again (dearadh an nós imeachta)
+  <E><T>an</T> <NCS>[Nn]ós</NCS></E> <N pl="n" gnt="y" gnd="m">imeachta</N>:OK
 # at the start of a clause the first word is often an imperative the word list also has as a noun
   CLAUSESTART <N>ANYTHING</N> <E><T>an</T> <NCS>ANYTHING</NCS></E>:OK
 # CO17 1.5.2: a noun with a definite genitive after it has no article (hata an fhir), so after a

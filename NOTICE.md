@@ -9,6 +9,7 @@
 | `test/gaois/confirmed.tsv`: the sentences (column 4), verbatim Irish legislation from the Gaois parallel corpus | Creative Commons Attribution 4.0 (CC BY 4.0), see [Gaois](#gaois-parallel-corpus-of-legislation) below. The verdicts in the other columns are the project's (GPL) |
 | `test/coimisineir/confirmed.tsv`: the sentences (column 4), verbatim from publications of An Coimisinéir Teanga, via the ELRC corpora | © An Coimisinéir Teanga; distributed as open public sector information (PSI), see [An Coimisinéir Teanga](#an-coimisinéir-teanga) below. The verdicts in the other columns are the project's (GPL) |
 | `test/citizens/confirmed.tsv`: the sentences (column 4), verbatim from the Citizens Information website, via the ELRC corpus ELRC-2438 | Creative Commons Attribution 4.0 (CC BY 4.0), see [Citizens Information](#citizens-information) below. The verdicts in the other columns are the project's (GPL) |
+| `test/cng/confirmed.tsv`: the sentences (column 4), verbatim from the National Corpus of Irish randomised-sentences dataset | Creative Commons Attribution 4.0 (CC BY 4.0) as the Zenodo record states (the data paper says CC BY-SA 4.0), see [National Corpus of Irish](#national-corpus-of-irish) below. The verdicts in the other columns are the project's (GPL) |
 | `test/added-rules.test.ts`: the sentences marked as from the Irish Sentence Bank | Open Database License (ODbL) 1.0, an insubstantial extract; see [Irish Sentence Bank](#irish-sentence-bank) below |
 | `test/added-rules.test.ts`: the sentences marked as from Tatoeba | Creative Commons Attribution 2.0 France (CC BY 2.0 FR), see [Tatoeba](#tatoeba) below |
 | everything else: the code, `data/lexicon.json` (the An Gramadóir 0.70 lexicon), the other files in `data/` (including `data/legacy-0.70/` and `data/overlay-decisions.tsv`), the tests and the tools | GNU General Public License, version 2 or (at your option) any later version, see [COPYING](COPYING) |
@@ -188,3 +189,18 @@ The review decisions in `data/overlay-decisions.tsv` and the word-list correctio
 <https://www.teanglann.ie>, and the hyphenation decisions against *An Caighdeán
 Oifigiúil* (2017, section 2.1.7). No text or data from the dictionaries is included; only
 the resulting decisions are.
+
+## National Corpus of Irish
+
+`test/cng/confirmed.tsv` contains sentences from the **National Corpus of Irish**
+randomised-sentences dataset (Dataset of randomized sentences in Irish, v1.1, 2026-08-25;
+edited modern Irish, 2022-2025), extracted unchanged:
+
+* Mícheál J. Ó Meachair, Brian Ó Raghallaigh, Úna Bhreathnach, Gearóid Ó Cleircín, Gaois,
+  Fiontar & Scoil na Gaeilge, Dublin City University.
+* <https://doi.org/10.5281/zenodo.21223184> (Zenodo record 22097303).
+* Licence: **Creative Commons Attribution 4.0 (CC BY 4.0)** <https://creativecommons.org/licenses/by/4.0/>
+  as the Zenodo record states; the data paper gives CC BY-SA 4.0. The sentences are quoted with this
+  acknowledgement; the verdicts and the project's code are not part of the corpus.
+* Not changed except that each sentence is on one line; the column `source` is the line number in
+  the dataset's `sonrai-randamaithe.txt`.

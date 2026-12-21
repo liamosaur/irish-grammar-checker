@@ -25,7 +25,7 @@ for (const m of xml.matchAll(/<error ([^>]*?)\/>/g)) {
 
 const dataDir = process.env.DATA_DIR ?? 'data';
 const overlay = process.env.OVERLAY !== '0' && fs.existsSync(path.join(dataDir, 'bunamo-overlay.json'));
-const gr = new Gramadoir(loadData(dataDir, undefined, { overlay }));
+const gr = new Gramadoir(loadData(dataDir, undefined, { overlay }), { abbreviations: false });
 let exp = 0, found = 0, extra = 0, ctxExact = 0;
 const missed = [], added = [];
 for (const [ctx, want] of expected) {

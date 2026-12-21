@@ -1,0 +1,17 @@
+# Sentences from the National Corpus of Irish (the randomised-sentences dataset, v1.1), extracted unchanged:
+# Mícheál J. Ó Meachair, Brian Ó Raghallaigh, Úna Bhreathnach, Gearóid Ó Cleircín (Gaois, Fiontar & Scoil na
+# Gaeilge, DCU), https://doi.org/10.5281/zenodo.21223184. Zenodo gives CC BY 4.0; the data paper says CC BY-SA 4.0.
+# The source column is the line number in sonrai-randamaithe.txt. See NOTICE.md. The verdict is Liam's:
+# ok = the flag was wrong (see the other test/*/confirmed.tsv files for the columns).
+verdict	rule	source	text
+ok	CAIGHDEAN	cng:102300	Maidir le boinn a chuirfear ar an margadh roimh 25 Meitheamh 2020, féadfaidh an soláthróir an fhaisnéis a leagtar amach in Iarscríbhinn VII i ndáil leis na boinn sin a iontráil sa bhunachar sonraí táirgí.
+ok	CAIGHDEAN	cng:102464	(2) I gcás ina sealbhaíonn duine ceadúnas tiomána dá dtagraítear i mír (c) nó (d) den mhíniú ar "duine sonraithe" i bhfo-alt (1) toimhdítear, go dtí go suitear a mhalairt, go raibh an duine, tráth an chiona líomhnaithe, ag tiomáint feithicle den earnáil lena mbaineann nó ag tiomáint beagfheithicil seirbhíse poiblí a bhí in úsáid i gcúrsa gnó.
+ok	CAIGHDEAN	cng:102475	☐E5 De réir thaifid an duine inchánach sa Stát is seoltóir, tá CBL le híoc ar sheirbhísí a soláthraíodh sa Stát is faighteoir.
+ok	CAIGHDEAN	cng:10112	D’úsáid Fórsaí Armtha Chónaidhm na Rúise K4386 Typhoon-VDV agus fogha míleata gan chúis gan údar á thabhairt ag an Rúis faoin Úcráin.
+ok	CAIGHDEAN	cng:107806	Ag tagairt dóibh d’eachtra ar leith dúirt siad chomh maith: “Tuigtear go hiomlán go bhfuil dualgas agus freagracht orainn seirbhís dá leithéid a sholáthar agus táimid tiomanta le seirbhís den sórt sin a chur ar fáil dár n-iarrthóirí le Gaeilge uilig.
+ok	CAIGHDEAN	cng:10007	Ón méid sin den smacht airgeadais a cuireadh i bhfeidhm le linn na bliana airgeadais 2022, féadfar luach EUR 485,2 milliún leithreasuithe nár úsáideadh, atá fós laistigh den teorainn 2 % de na leithreasuithe tosaigh a bhaineann leis na gníomhaíochtaí dá dtagraítear in Airteagal 4(1) de Rialachán (AE) Uimh.
+ok	CAIGHDEAN	cng:110853	Dá bhrí sin, measann Údarás Faireacháin CSTE nach ionann Beart 2 agus beart a rinne OR ar mhaithe le GR.
+ok	CAIGHDEAN	cng:110708	Is fiú a thabhairt faoi deara go bhfuil an Pháirc Morowali rangaithe ag an GOC mar Chrios Comhair Eacnamaíoch agus Trádála san Indinéis.
+ok	CAIGHDEAN	cng:105820	Os a choinne sin, i gcás Özkan Demir, suíodh go ndearnadh tromlach mór na ndíolachán intíre (thart ar [70-65 %] % den mhéid díolachán) sa ghnáthchúrsa trádála agus dá bhrí sin, úsáideadh iad i ríomh an ghnáthluacha.
+ok	MICHEART	cng:101830	Ar bhonn iarraidh M/252, rinne CEN athbhreithniú ar chaighdeán comhchuibhithe EN ISO 11737-2:2009, caighdeán ar foilsíodh an tagairt dó le Cinneadh Cur Chun Feidhme (AE) 2020/439 ón gCoimisiún.
+ok	CAIGHDEAN	cng:102338	Tá poist arda eile aige freisin sa Bhealarúis agus fuair sé an iliomad gradam stáit, lena n-áirítear gradaim ó Lukashenka, le linn a ghairme.

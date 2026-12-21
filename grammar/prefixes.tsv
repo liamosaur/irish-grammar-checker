@@ -21,7 +21,7 @@
 #     exclude:XY    letters the generated rules leave to hand-written ones (comh-: mh, n -> có-)
 #     other:[...]   the root may start only with these letters, unlenited (ain-), or a lenited
 #                   b, c, f, g, m, p
-#     vowel:both    before a vowel, with or without a hyphen (neamh-aistear, neamhaithne)
+#     vowel:both    before a vowel, with or without a hyphen (no prefix has it now: CO17 writes neamhaird, neamhionannas with no hyphen)
 #     vowel:nohyphen2[:letters]  before a vowel without the hyphen is non-standard; the letters
 #                   are the vowels this applies to (ró-: not i, as several Dinneen words have rói-)
 #     late:plain    the rules for an unlenited root go at @PREFIXES-LATE, after the verb-ending
@@ -44,7 +44,7 @@ im	ANV	3	-
 in	AN	3	late:plain
 leas	AN	3	-
 mí	ANV	3	vowel:nohyphen2
-neamh	ANV		vowel:both
+neamh	ANV		-
 príomh	N		-
 réamh	ANV		-
 rí	ANV	3	-

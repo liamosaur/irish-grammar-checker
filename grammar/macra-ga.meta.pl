@@ -40,6 +40,11 @@ s/CHEADCOMPOUND/[^< ]+ chéad/g;
 s/NONCOMPOUND/[^< ]+/g;
 s/COMPOUND/[^< ]+ [^<]+/g;
 s/SYNTHPAST/[^<]+[md]ar/g;
+# A preposition that takes the genitive, so that a noun after it is a genitive: the simple ones of
+# ALLGENITIVEPREPS and the compound ones, whose last word is the noun of PREPHEADNOUN (le linn, i rith,
+# ar feadh, de bharr, tar éis, i ndiaidh, faoi réir, ar son, ...), CO17 3.3.2(a), 1.5.1(c).
+# (Written out: a macro cannot contain another. Keep in step with ALLGENITIVEPREPS and PREPHEADNOUN below.)
+s/GENPREPS/(?:[Cc]hun|[Cc]ois|[Dd]ála|[Ff]earacht|[Tt]impeall|[Tt]rasna|[Dd]'ainneoin|[^< ]+ (?:bh?un|ch?eann|son|gcás|ionad|dteannta|haghaidh|gcomhair|ch?omhair|bhfeighil|dtaca|dtaobh|thaobh|mbun|bhfianaise|dtreo|ndiaidh|éis|leith|bharr|lár|aice|measc|gcoinne|éadan|gcaitheamh|ndáil|bhfochair|dtrátha|réir|thuairim|bhráid|lorg|thóir|linn|fud|bhfeidhm))/g;
 # d'ainneoin added: it takes the genitive (CO17 3.3.2(b): D'ainneoin na Coda sin).
 s/ALLGENITIVEPREPS/(?:[Cc]hun|[Cc]ois|[Dd]ála|[Ff]earacht|[Tt]impeall|[Tt]rasna|[Dd]'ainneoin)/g;
 # Prepositions that govern a clause with a verbal noun, the object of which stays nominative
@@ -213,7 +218,7 @@ s/ONLYSGADJGSF/(?:<N[^>]+>)*(?:<A pl="n" gnt="n".>)?<A pl="n" gnt="y" gnd="f".>(
 s/ONLYSGADJ/(?:<N[^>]+>)*(?:<A pl="n"[^>]+>)+(?:<[^A][^>]*>)*/g;
 # Nouns of time and manner, after which the indirect relative ar needs no pronoun in the clause
 # (CO17 11.3.1(g), (h)), as written after the article.
-s/TIMEORMANNER/(?:h?[Áá]it|[Bb]h?ealach|g?[Cc]h?aoi|[Cc]h?úis|[Dd]h?óigh|[Ff]h?áth|[Rr]éasún|t?[Ss]h?lí|[Tt]reo|[Ll]á|h?[Uu]air|t-am|[Aa]m|[Tt]ráth|[Bb]h?liain|h?[Oo]íche|[Mm]h?aidin|[Tt]ráthnóna|t?[Ss]h?eachtain|[Mm]h?í|[Nn]óiméad)/g;
+s/TIMEORMANNER/(?:h?[Áá]it|[Bb]h?ealach|g?[Cc]h?aoi|[Cc]h?úis|[Dd]h?óigh|[Ff]h?áth|[Rr]éasún|t?[Ss]h?lí|[Tt]reo|[Ll]á|h?[Uu]air|t-am|[Aa]m|[Tt]ráth|[Bb]h?liain|[Dd]h?áta|h?[Oo]íche|[Mm]h?aidin|[Tt]ráthnóna|t?[Ss]h?eachtain|[Mm]h?í|[Nn]óiméad)/g;
 # Adverbs of time that may follow a noun as an adverbial of their own (maidin amárach;
 # torthaí an chomórtais amárach): not adjectives qualifying it.
 s/TIMEADVERB/(?:[Aa]márach|[Ii]nné|[Ii]nniu|[Aa]nocht|[Aa]réir)/g;
