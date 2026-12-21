@@ -9,6 +9,8 @@
 | `test/gaois/confirmed.tsv`: the sentences (column 4), verbatim Irish legislation from the Gaois parallel corpus | Creative Commons Attribution 4.0 (CC BY 4.0), see [Gaois](#gaois-parallel-corpus-of-legislation) below. The verdicts in the other columns are the project's (GPL) |
 | `test/coimisineir/confirmed.tsv`: the sentences (column 4), verbatim from publications of An Coimisinéir Teanga, via the ELRC corpora | © An Coimisinéir Teanga; distributed as open public sector information (PSI), see [An Coimisinéir Teanga](#an-coimisinéir-teanga) below. The verdicts in the other columns are the project's (GPL) |
 | `test/citizens/confirmed.tsv`: the sentences (column 4), verbatim from the Citizens Information website, via the ELRC corpus ELRC-2438 | Creative Commons Attribution 4.0 (CC BY 4.0), see [Citizens Information](#citizens-information) below. The verdicts in the other columns are the project's (GPL) |
+| `test/added-rules.test.ts`: the sentences marked as from the Irish Sentence Bank | Open Database License (ODbL) 1.0, an insubstantial extract; see [Irish Sentence Bank](#irish-sentence-bank) below |
+| `test/added-rules.test.ts`: the sentences marked as from Tatoeba | Creative Commons Attribution 2.0 France (CC BY 2.0 FR), see [Tatoeba](#tatoeba) below |
 | everything else: the code, `data/lexicon.json` (the An Gramadóir 0.70 lexicon), the other files in `data/` (including `data/legacy-0.70/` and `data/overlay-decisions.tsv`), the tests and the tools | GNU General Public License, version 2 or (at your option) any later version, see [COPYING](COPYING) |
 
 In the repository, the BuNaMo-derived data is kept in its own files. In Node
@@ -155,6 +157,28 @@ verdict columns beside them are the project's.
 > ELRC corpus ELRC-2438, *Citizens Information Bilingual Web-Corpus (Processed)* (ELRC-SHARE,
 > OPUS; J. Tiedemann, 2012, *Parallel Data, Tools and Interfaces in OPUS*, LREC 2012),
 > CC BY 4.0.
+
+## Irish Sentence Bank
+
+A few sentences in `test/added-rules.test.ts` are quoted, unchanged, from the Irish Sentence Bank
+(*Banc Abairtí Gaeilge*, datestamp 2015-11-23) by Michal Boleslav Měchura
+(<http://www.lexiconista.com/datasets/sentencebank-ga/>), sentences from published
+language-learning texts, available under the Open Data Commons Open Database License 1.0
+(<https://opendatacommons.org/licenses/odbl/1-0/>). They are an insubstantial extract of that database.
+
+> Contains information from the Irish Sentence Bank by Michal Boleslav Měchura, which is made available
+> under the Open Database License (ODbL) 1.0.
+
+## Tatoeba
+
+A few sentences in `test/added-rules.test.ts` are quoted, unchanged, from Tatoeba
+(<https://tatoeba.org>), under the Creative Commons Attribution 2.0 France licence
+(<https://creativecommons.org/licenses/by/2.0/fr/>). Each is credited by its Tatoeba sentence
+number and, where Tatoeba records one, its contributor:
+
+- *Cé leis an bia seo?*: sentence 871753 (no contributor recorded)
+- *An saoránaigh Mheiriceá sibh?*: sentence 9965188 (no contributor recorded)
+- *Thit Peter i ngrá leis an cailín.*: sentence 3120370 (no contributor recorded)
 
 ## Sources consulted but not included
 

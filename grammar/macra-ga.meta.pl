@@ -153,6 +153,8 @@ s/NOBEEAPOST/(?:[^b]|b[^'])[^<]+/g;
 # (beirt ends in -irt but is not a verbal noun: ag beirt bhan, CO17 9.4.3(a)(i).)
 s/FEMVN/(?:(?![Mm]?[Bb]h?eirt<)[^<]+i[lnr]t|[^<]+áil|breith|foghlaim|iarraidh|obair|seilg)/g;
 s/SUBJECTPRONOUN/[Ss](?:[éí]|iad(?:san)?|ise|eisean)/g;
+# The pronouns that may be the subject of the copula, after its predicate (An Éireannach tú?).
+s/COPULASUBJECT/(?:mé|mise|tú|tusa|é|eisean|í|ise|sinn|sinne|muid|muidne|sibh|sibhse|iad|iadsan)/g;
 # need "dul", "teacht" even though intransitive for "a'" rule!
 s/NOTVNISHUNLEN/(?:ceannach|cur|díol|dul|foghlaim|íoc|iompar|oscailt|rá|roinnt|scríobh|soláthar|teacht)/g;
 s/NOTVNISHVN/(?:bheith|cheannach|chur|dhíol|dhul|fhoghlaim|íoc|iompar|oscailt|rá|roinnt|scríobh|sholáthar|theacht)/g;
@@ -199,6 +201,8 @@ s/SLENDERSECONDIMP/[^<]+[^a]íodh/g;
 s/BHOGLIKE/<A pl="n" gnt="n".><V p="y" t="ord".><V p="y" t="caite".>/g;
 s/AWITHGSM/(?:<N pl="y"[^>]+>)*(?:<A[^>]*>)*<A pl="n" gnt="y" gnd="m".>(?:<A[^>]*>)*/g;
 s/AWITHGSF/(?:<N pl="y"[^>]+>)*(?:<A[^>]*>)*<A pl="n" gnt="y" gnd="f".>(?:<A[^>]*>)*/g;
+# The irregular comparatives (CO17 4.8.2: is fearr, is faide, is sia, is mó), lenited or not.
+s/IRREGCOMPARATIVE/(?:[Mm]h?ó|[Ll]ú|[Ff]h?earr|[Mm]h?easa|[Ff]h?aide|[Ss]h?ia|[Gg]h?iorra|[Ff]h?usa|[Tt]h?eo|[Tt]h?reise|[Gg]h?aire|[Aa]nsa)/g;
 s/ANYWITHGSF/(?:<[^>]+>)*<A pl="n" gnt="y" gnd="f".>(?:<[^>]+>)*/g;
 s/ANYWITHGSM/(?:<[^>]+>)*<A pl="n" gnt="y" gnd="m".>(?:<[^>]+>)*/g;
 s/AWITHPL/(?:<N pl="n" gnt="n" gnd=".".>)?(?:<N pl="n" gnt="y" gnd=".".>)?(?:<N pl="y" gnt="n" gnd=".".>)?(?:<A[^>]*>)*<A pl="y" gnt="n".>/g;
@@ -210,6 +214,9 @@ s/ONLYSGADJ/(?:<N[^>]+>)*(?:<A pl="n"[^>]+>)+(?:<[^A][^>]*>)*/g;
 # Nouns of time and manner, after which the indirect relative ar needs no pronoun in the clause
 # (CO17 11.3.1(g), (h)), as written after the article.
 s/TIMEORMANNER/(?:h?[Áá]it|[Bb]h?ealach|g?[Cc]h?aoi|[Cc]h?úis|[Dd]h?óigh|[Ff]h?áth|[Rr]éasún|t?[Ss]h?lí|[Tt]reo|[Ll]á|h?[Uu]air|t-am|[Aa]m|[Tt]ráth|[Bb]h?liain|h?[Oo]íche|[Mm]h?aidin|[Tt]ráthnóna|t?[Ss]h?eachtain|[Mm]h?í|[Nn]óiméad)/g;
+# Adverbs of time that may follow a noun as an adverbial of their own (maidin amárach;
+# torthaí an chomórtais amárach): not adjectives qualifying it.
+s/TIMEADVERB/(?:[Aa]márach|[Ii]nné|[Ii]nniu|[Aa]nocht|[Aa]réir)/g;
 s/AWITHCOMMON/(?:<N pl="n" gnt="n" gnd=".".>)?(?:<N pl="n" gnt="y" gnd=".".>)?(?:<N pl="y" gnt="n" gnd=".".>)?<A pl="n" gnt="n".>(?:<A[^>]*>)*/g;
 s/ANYWITHCOMMONH/(?:<[^>]+>)*<A pl="n" gnt="n" h="y".>(?:<[^>]+>)*/g;
 s/ANYWITHCOMMON/(?:<[^>]+>)*<A pl="n" gnt="n".>(?:<[^>]+>)*/g;

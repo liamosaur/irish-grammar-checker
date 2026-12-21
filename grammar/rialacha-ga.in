@@ -52,6 +52,14 @@ fada fada:OK
 [Gg]o <E>leor leor</E>:OK
 #. Cuirfidh mé mé féin in aithne dá lán ciníocha (OK).
 mé mé:OK
+# The same with the other pronouns that are both subject and reflexive object.
+#. Caithfidh tú tú féin a réiteach don scrúdú (OK).
+<E>[Tt]ú tú</E> (féin|fhéin):OK
+<E>[Ss]ibh sibh</E> (féin|fhéin):OK
+<E>[Mm]uid muid</E> (féin|fhéin):OK
+# The pronoun sé and the number sé before a noun.
+#. Tá sé sé bliana d'aois (OK).
+<E>[Ss]é <A pl="n" gnt="n">sé</A></E>:OK
 #. Fanann réalta chobhsaí ar feadh idir milliún agus milliún milliún bliain (OK).
 milliún milliún:OK
 # The points between the main and the intercardinal points of the compass (CO17 Tábla 6C:
@@ -825,6 +833,11 @@ n[Dd]eire:IONADAI{ndeireadh}
 # Next two are LGG p.59 (d)
 <NFCS>ANYTHING</NFCS> <N pl="n" gnt="y" gnd="m">LENITED</N> <A pl="n" gnt="y" gnd="m">ANYTHING</A>:NISEIMHIU
   <NFCS>ANYTHING</NFCS> <N pl="n" gnt="y" gnd="m">LENITED</N> <A pl="n" gnt="y" gnd="m">UNBOUNDADJ</A>:OK
+# An adjective that shows neither lenition nor a genitive ending (an unlenitable initial, a final
+# vowel) may qualify the feminine noun with its genitive, not the genitive alone (a bhean chéile
+# nua: nua qualifies bean chéile). An inflected one qualifies the genitive (Scéim cheannaigh
+# Incrimintigh is still reported).
+  <NFCS>ANYTHING</NFCS> <N pl="n" gnt="y" gnd="m">LENITED</N> <A pl="n" gnt="y" gnd="m">([AaEeIiOoUuÁáÉéÍíÓóÚúLlNnRr]|[Ss][cmpt])ANYTHING[aeiouáéíóú]</A>:OK
 #. Seán a d'imigh ar iarraidh ar oíche ghaoithe móire.
 <NFCS>ANYTHING</NFCS> <N pl="n" gnt="y" gnd="f">LENITED</N> <A pl="n" gnt="y" gnd="f">ANYTHING</A>:NISEIMHIU
   <NFCS>ANYTHING</NFCS> <N pl="n" gnt="y" gnd="f">LENITED</N> <A pl="n" gnt="y" gnd="f">UNBOUNDADJ</A>:OK
@@ -955,6 +968,9 @@ DECADE <NP>ANYTHING</NP>:UATHA @singular-after-number
 # CB p.13 #4.a
 #. Tá an Rialtas tar éis áit na Gaeilge i saol na tíre a ceistiú.
 <S>a</S> <N>UNLENITED</N>:SEIMHIU @vn-a-lenition
+# After a preposition that does not fuse with a, the a may be the possessive her, which does
+# not lenite (Thit sí as a seasamh ar an tsráid).
+  <S>([Aa][grs]|[Cc]huig|[Rr]oimh|[Tt]har|[Uu]m)</S> <E><S>a</S> <N>UNLENITED</N></E>:OK
 # CB p.19 #13.j, p.132 #8 (seimhiú), p.21 #7.a (urú)
 <U>[Aa]</U> <VNOPAUT>UNMUTATED</VNOPAUT>:CLAOCHLU @relative-a
 # exception to rule requiring mutation after "a"
@@ -1033,6 +1049,9 @@ AFTERHEADNOUN [Aa]r <VPAST>LENITED</VPAST> <T>[Aa]n</T> <NCS>ANYTHING</NCS> CLAU
 #. Agus tháinig scéin air roimh an pobal seo ar a líonmhaireacht.
 #. Chuir sé iad ina suí mar a raibh onóir acu thar an cuid eile a fuair cuireadh.
 <S>([Aa][grs]|[Cc]huig|[Dd]ar|[Ff]airis|[Ii]onsar|[Ll]eis|[Rr]oimh|[Tt]har|[Tt]ríd|[Uu]m)</S> <T>an</T> <N>UNMUTATEDBCFGP</N>:CLAOCHLU @dative-article
+# Cé leis ...? (whose ...?): the noun is the subject of the copula, not the object of le.
+#. Cé leis an bia seo? (OK)
+  <Q>[Cc]é</Q> <E><S>[Ll]eis</S> <T>an</T> <N>UNMUTATEDBCFGP</N></E>:OK
 # CB p.17 #9.h  (feminine handled by more general rule)
 <S>[Aa][grs]</S> <T>an</T> <NMCS>LENITED</NMCS> <A>UNLENITED</A>:SEIMHIU
   <S>[Aa][grs]</S> <T>an</T> <NMCS>LENITED</NMCS> <A>UNBOUNDADJ</A>:OK
@@ -4436,6 +4455,9 @@ d?[Tt]h?rí <N>ANYTHING</N> <N pl="n" gnt="n">[Dd]h?éag</N> <A>UNLENITED</A>:SE
 # is fearr, gurbh fhearr, ba suntasaí... 
   <V cop="y">ANYTHING</V> <A pl="n" gnt="y" gnd="f">ANYTHING</A>:OK
   <R>[Nn]íos</R> <A pl="n" gnt="y" gnd="f">ANYTHING</A>:OK
+# dul i + the comparative form, used as a noun of degree (FGB líonmhar: ag dul i líonmhaire).
+#. Tá siad ag dul i líonmhaire ó bhliain go bliain (OK).
+  <N pl="n" gnt="n" gnd="m">dul</N> <E><S>i</S> <A pl="n" gnt="y" gnd="f">ANYTHING</A></E>:OK
   <R>NIBS</R> <A pl="n" gnt="y" gnd="f">ANYTHING</A>:OK
 # The comparative, which has the form of the feminine genitive, after dá or a.
   <E><S>[Dd]á</S> <A pl="n" gnt="y" gnd="f">ANYTHING</A></E> <P>ANYTHING</P>:OK
@@ -4855,7 +4877,10 @@ AFTERTEN <D>a</D> <A>ceithre</A>:BACHOIR{a ceathair}
 <A>LENITED</A>:NISEIMHIU @adj-lenition
 # irritation; might miss some real egs though  "an fear the"
   <A>the</A>:OK
-  <A>dhá chéad</A>:OK
+  <A>[Dd]há chéad</A>:OK
+# (de) chóir (a bheith), nearly (FGB cóir 2: Tá sé (de) chóir a bheith déanta).
+#. Tá sé chóir a bheith trí bliana d'aois (OK).
+  <E><A>[Cc]hóir</A></E> [Aa] bheith:OK
   <A>Thuaidh-Theas</A>:OK
 # in áit bheag, i bhfoirm dhigiteach
   <S>COMPOUND</S> <E><A>LENITED</A></E>:OK
@@ -5073,6 +5098,8 @@ AFTERTEN <D>a</D> <A>ceithre</A>:BACHOIR{a ceathair}
 # i 1995
   <S>ANYTHING</S> <A>POSITIVEINT</A>:OK
   <S>ANYTHING</S> <A>níos mó</A>:OK
+# dul i + the comparative form, as under NOGENITIVE (ag dul i líonmhaire)
+  <N pl="n" gnt="n" gnd="m">dul</N> <E><S>i</S> <A pl="n" gnt="y" gnd="f">ANYTHING</A></E>:OK
 # ag a seacht
   <S>ANYTHING</S> <A pl="n" gnt="n">AHNUMBER</A>:OK
   <S>[Ii] ngach</S> <A pl="n" gnt="n">([Dd]há|[Dd]ara|[Uu]ile|[Mm]íle)</A>:OK
@@ -5127,6 +5154,8 @@ AFTERTEN <D>a</D> <A>ceithre</A>:BACHOIR{a ceathair}
 # céanna does not inflect (na bliana céanna, an fhir chéanna); its lenition is checked elsewhere
   <T>ANYTHING</T> <NGS>ANYTHING</NGS> <A pl="n" gnt="n">[Cc]h?éanna</A>:OK
   <T>ANYTHING</T> <NGS>ANYTHING</NGS> <A pl="n" gnt="n">[Aa]raon</A>:OK
+# an adverb of time after the noun belongs to the verb (Fógrófar torthaí an chomórtais amárach)
+  <T>ANYTHING</T> <NGS>ANYTHING</NGS> <A>TIMEADVERB</A>:OK
 ######
 # This is related to the rule above: CB p.61 #4
 # BROADFINALCONSONANT <=> "weak" genitive plural
@@ -5619,7 +5648,7 @@ háirithe:INPHRASE{go háirithe}
   <E><N>ANYTHING</N> <NCS>ANYTHING</NCS></E> <A>[Aa] ANYTHING</A>:OK
   <E><N>ANYTHING</N> <NCS>ANYTHING</NCS></E> <A>POSITIVEINT</A>:OK
 # a time phrase is an adverbial of its own (An osclóidh tú an oifig maidin amárach?)
-  <E><N>ANYTHING</N> <NCS>ANYTHING</NCS></E> ([Aa]márach|[Ii]nné|[Ii]nniu|[Aa]nocht|[Aa]réir):OK
+  <E><N>ANYTHING</N> <NCS>ANYTHING</NCS></E> TIMEADVERB:OK
 # 3.3.5, 3.3.9: after a verbal noun, a noun with a word after it that qualifies it or completes
 # the phrase (Bíonn siad ag casadh ceol tíre ar an Aoine; Tá an Chomhairle Contae ag ullmhú scéim
 # den sórt sin; Is ag baint leas as an gcóras atá siad; Tá sé ag cuardach scéal a scríobh sé

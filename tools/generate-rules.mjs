@@ -186,7 +186,8 @@ console.table(Object.fromEntries(Object.entries(extracted).map(([name, { rules }
 // words on (CO17 3.3.2(a): tar éis an Coinbhinsiún seo a shíniú; le linn an tseirbhís ar mhaithe
 // leis an leas eacnamaíoch i gcoitinne a oibriú). No punctuation and no personal verb in between;
 // VERBALNOUN is the list of verbal nouns the engine fills in at load (src/engine.ts).
-const CLAUSEEND_WORD = ' <[A-DF-Z][^>]*>CLAUSEEND</[A-DF-Z]>';
+// The word as compiled in rialacha, and in aonchiall (where a word may still carry several tags).
+const CLAUSEEND_WORDS = [' <[A-DF-Z][^>]*>CLAUSEEND</[A-DF-Z]>', ' (?:<[/A-DF-Z][^>]*>)+CLAUSEEND</[A-DF-Z]>'];
 const CLAUSEEND_RE = '(?=[.,;:!?)"\']| </line>)'; // the checker sees curly quotes folded to ASCII
 const TOKEN = '(?:<E[^>]*>)?(?:<(?!V p=)[A-DF-Z][^>]*>[^<]+</[A-DF-Z]>|<B><Z>(?:<[^>]+>)+</Z>[^<]+</B>)(?:</E>)?';
 const WORD = (w) => `(?:<E[^>]*>)?(?:<[A-DF-Z][^>]*>|<B><Z>(?:<[^>]+>)+</Z>)${w}</[A-DF-Z]>(?:</E>)?`;
@@ -219,7 +220,8 @@ for (const name of ['rialacha', 'aonchiall']) {
   let n = 0;
   const fix = (rs) => rs.forEach((r) => {
     if (typeof r.re === 'string' && r.re.includes('CLAUSEEND')) {
-      const parts = r.re.split(CLAUSEEND_WORD);
+      const word = CLAUSEEND_WORDS.find((w) => r.re.includes(w));
+      const parts = word ? r.re.split(word) : [];
       // The compiler closes the match with ")" and, for error rules, "(?![<>])"; the lookahead goes before them.
       if (parts.length !== 2 || !/^\)(\(\?!\[<>\]\))?$/.test(parts[1])) throw new Error(`${name}: CLAUSEEND must be the last word of a rule: ${r.re}`);
       r.re = parts[0] + CLAUSEEND_RE + parts[1];

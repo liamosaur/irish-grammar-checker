@@ -986,6 +986,7 @@ verdict	kind	change	before	variant	original	chapter	section	page	at	checker
 	h-	hiad → iad	Cé	Cé iad na saineolaithe?	Cé hiad na saineolaithe?	8	8.5.3	139	3	flagged:PREFIXH
 	h-	hiad → iad	Cé	Cé iad féin?	Cé hiad féin?	10	10.13.1	196	3	flagged:PREFIXH
 	h-	hiadsan → iadsan	Cé	Cé iadsan?	Cé hiadsan?	8	8.5.3	139	3	flagged:PREFIXH
+	h-	halt → alt	ceathrú	Déanaigí an ceathrú alt a léamh roimh rang an lae amárach.	Déanaigí an ceathrú halt a léamh roimh rang an lae amárach.	10	10.11.2	193	20	flagged:PREFIXH
 	h-	heitleán → eitleán	ceathrú	an cúig chéad seasca is ceathrú eitleán	an cúig chéad seasca is ceathrú heitleán	9	9.5.3	162	32	-
 	h-	hoileán → oileán	ceathrú	an trí mhíle dhéag is ceathrú oileán	an trí mhíle dhéag is ceathrú hoileán	9	9.5.3	162	30	-
 wrong	h-	hard → ard	chomh	Bhí an crann crónghiúise chomh ard le foirgneamh tríocha urlár.	Bhí an crann crónghiúise chomh hard le foirgneamh tríocha urlár.	10	10.12.1	195	31	flagged:PREFIXH

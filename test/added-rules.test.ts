@@ -386,6 +386,10 @@ const cases: Case[] = [
   { section: '10.2.12', text: 'Cheannaigh mé seancárta.', rule: 'COMHSEIMHIU', words: 'seancárta', fixed: 'Cheannaigh mé seanchárta.' },
   { section: '2.1.7(e)', text: 'Tá an sean-Cárta agam.', rule: 'COMHSEIMHIU', words: 'sean-Cárta', fixed: 'Tá an sean-Chárta agam.' },
   { section: '10.2.12', text: "Is féidir le céile colscartha nó iar-páirtnéirí sibhialta iarratas a dhéanamh sa chúirt ar ordú cothabhála nó ar leagan d'ordú cothabhála tar éis don fhoraithne colscartha/díscaoilte a bheith deonta.", rule: 'COMHSEIMHIU', words: 'iar-páirtnéirí', fixed: "Is féidir le céile colscartha nó iar-pháirtnéirí sibhialta iarratas a dhéanamh sa chúirt ar ordú cothabhála nó ar leagan d'ordú cothabhála tar éis don fhoraithne colscartha/díscaoilte a bheith deonta." },
+  // Sentence Bank and Tatoeba (small learner sets, 2026-12-21): the rules narrowed there still fire
+  // on a doubled article and on a dative after a preposition and the article
+  { section: '-', text: 'Seo an an bóthar ó dheas.', rule: 'DUBAILTE', words: 'an an', fixed: 'Seo an bóthar ó dheas.' }, // Irish Sentence Bank
+  { section: '10.6.1(a)', text: 'Thit Peter i ngrá leis an cailín.', rule: 'CLAOCHLU', words: 'leis an cailín', fixed: null }, // Tatoeba 3120370
 ];
 
 // Correct sentences close to what the rules above (and our exceptions) are about,
@@ -427,6 +431,21 @@ const clean: { text: string; note: string; reviewed?: boolean }[] = [
   { text: 'An Príomh-Bhord agus na boird réigiúnacha a dhíscaoileadh.', note: 'Príomh-Bhord: prefix, hyphen, capital (2.1.7(e))' },
   { text: 'Conarthaí áirithe a chaomhnú agus tagairtí don iar-Údarás a oiriúnú.', note: 'iar-Údarás: iar before a capital, hyphen optional (2.1.7 Nóta)' },
   { text: 'Is iad a bheidh sa Rúnaíocht Ard-Rúnaí, Leas-Ard-Rúnaí amháin nó níos mó agus foireann.', note: 'Leas-Ard-Rúnaí: two prefixes before a title (2.1.7(e), Nóta: an Leas-Phríomh-Aire)' },
+  // Sentence Bank (ODbL) and Tatoeba (CC BY 2.0 FR), small learner sets (NOTICE.md), 2026-12-21: Liam's
+  // verdict on the one flag each had; reviewed only where he confirmed the whole sentence
+  { text: 'Cé leis an bia seo?', note: 'Tatoeba 871753: Cé leis (whose): an bia is the subject, not after the preposition (CLAOCHLU); Liam: correct', reviewed: true },
+  { text: 'An saoránaigh Mheiriceá sibh?', note: 'Tatoeba 9965188: An is the copula question form, not the article (PREFIXTS); Liam: that flag is wrong' },
+  { text: 'Tá sé sé bliana d\'aois.', note: 'Irish Sentence Bank: the pronoun sé and the number sé (DUBAILTE); Liam: that flag is wrong' },
+  { text: 'Caithfidh tú tú féin a réiteach don scrúdú.', note: 'Irish Sentence Bank: subject tú and reflexive tú féin (DUBAILTE); Liam: that flag is wrong' },
+  { text: 'Fógrófar torthaí an chomórtais amárach.', note: 'Irish Sentence Bank: amárach is an adverb of time, not an adjective (GENITIVE); Liam: that flag is wrong' },
+  { text: 'Déantar an cháis seo ar fheirm.', note: 'Irish Sentence Bank: cáis (cheese), feminine nominative, not the genitive of cás (NOGENITIVE); Liam: that flag is wrong' },
+  { text: 'Bhí gá le hoibrithe chun an talamh a ghlanadh agus na bairr a chur, a bhaint, agus a iompar.', note: 'Irish Sentence Bank: na bairr: the plural of barr (NOGENITIVE); Liam: that flag is wrong' },
+  { text: 'Tá siad ag dul i líonmhaire ó bhliain go bliain.', note: 'Irish Sentence Bank: ag dul i líonmhaire, a fixed phrase (NOGENITIVE); Liam: that flag is wrong' },
+  { text: 'Thit sí as a seasamh ar an tsráid.', note: 'Irish Sentence Bank: as + the possessive a (her) + verbal noun (SEIMHIU); Liam: that flag is wrong' },
+  { text: 'Dhá chéad euro an duine sa tseachtain.', note: 'Irish Sentence Bank: Dhá chéad at the start of a sentence (NISEIMHIU); Liam: that flag is wrong' },
+  { text: 'Tá sé chóir a bheith trí bliana d\'aois.', note: 'Irish Sentence Bank: chóir a bheith, nearly (FGB cóir 2) (NISEIMHIU); Liam: that flag is wrong' },
+  { text: 'Baile ar mhó líon na gcanálacha ná líon na sráideanna.', note: 'Irish Sentence Bank: ar is the copula, which lenites mó (NISEIMHIU); Liam: that flag is wrong' },
+  { text: 'Chuir sé a bhean chéile nua in aithne dúinn.', note: 'Irish Sentence Bank: nua qualifies bean chéile (NISEIMHIU); Liam: that flag is wrong' },
 ];
 
 let engine: Gramadoir | undefined;

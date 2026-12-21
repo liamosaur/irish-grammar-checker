@@ -183,6 +183,8 @@ DECADE <B><Z>ANYNFC</Z>ANYTHING</B>:<N pl="n" gnt="n" gnd="f">
 <B>[Aa]ma</B>:<N pl="n" gnt="y" gnd="m">
 <B>[Aa]s</B> <T>na</T>:<S>
 <B>[Aa]s</B> an:<S>
+# as + the possessive (Thit sí as a seasamh) or a + a verbal noun: the preposition
+<B>[Aa]s</B> [Aa]:<S>
 <B>[Aa]s</B> <N>ANYTHING</N>:<S>
 # "in ann" is now handled in comhshuite; do before "an": "an ann no nach ann?"
 #<S>[Ii]n</S> <B>ann</B>:<N pl="n" gnt="n">
@@ -207,6 +209,10 @@ DECADE <B><Z>ANYNFC</Z>ANYTHING</B>:<N pl="n" gnt="n" gnd="f">
 # see resolutions of chuir,mhaith below; very slow without this done first
 # and no good with capital A...
 <B>an</B> chuir|ní|mh?ói?r:<T>
+# The copula's question form, before its predicate and a subject pronoun that ends the clause
+# (An Éireannach tú? An mic léinn sibh? An saoránaigh Mheiriceá sibh?).
+CLAUSESTART <B>[Aa]n</B> ANYTHING COPULASUBJECT CLAUSEEND:<V cop="y">
+CLAUSESTART <B>[Aa]n</B> ANYTHING ANYTHING COPULASUBJECT CLAUSEEND:<V cop="y">
 <B>[Aa]n</B> <[^V]>ANYTHING</[^V]>:<T>
 <S>ANYTHING</S> <B>[Aa]n</B>:<T>
 <B>[Aa]nuas</B>:<R>
@@ -596,8 +602,8 @@ CLAUSESTART <B>[Ss]é</B> <N>ANYTHING</N>:<A pl="n" gnt="n">
 #############################################################
 # Brill transformations (not associated to particular words)#
 #############################################################
-# Tá an ghlóir...
-<[^ACNRSY]>ANYTHING</[^ACNRSY]> [Aa]n <B>[Gg]hlóir</B>:<N pl="n" gnt="n" gnd="f">
+# Tá an ghlóir...; Déantar an cháis seo ar fheirm (cáis, cheese, not the genitive of cás)
+<[^ACNRSY]>ANYTHING</[^ACNRSY]> [Aa]n <B>([Gg]hlóir|[Cc]háis)</B>:<N pl="n" gnt="n" gnd="f">
 # exceptions to next
 [Aa]n <B>([Cc]háil|[CcMm]hoill|[Cc]hoir|[Gg]hráin)</B>:<N pl="n" gnt="n" gnd="f">
 # ar cheannaireacht an pháirtí => genitive
@@ -927,6 +933,12 @@ a <B><Z>ADHWORD</Z>UNLENITED</B>:<V p="n" t="caite">
 ANYTHING <B>[Aa]r</B> <V>ANYTHING</V>:<U>
 # ar éirigh é?
 <B>[Aa]r</B> <V>ANYTHING</V>:<Q>
+# The copula's relative ar, which lenites (CO17 7.2.4: an bhean ar mhór aici do chabhair), before an
+# irregular comparative (4.8.2), which has the form of the feminine genitive (Baile ar mhó líon na
+# gcanálacha ná líon na sráideanna). Not other comparative forms, which may be plural nouns that the
+# word list has only as adjectives (ar cheimicí, ar thrámaí).
+[Aa]r <B><Z>ANYWITHGSF</Z>IRREGCOMPARATIVE</B>:<A pl="n" gnt="y" gnd="f">
+<B>[Aa]r</B> <A pl="n" gnt="y" gnd="f">IRREGCOMPARATIVE</A>:<V cop="y">
 <B>[Aa]r</B>:<S>
 # safe to do this now that 'ar' is handled
 <B>ANYTHING</B> <P>SUBJECTPRONOUN</P>:!<[^V][^<]*>

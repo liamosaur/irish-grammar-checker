@@ -237,3 +237,6 @@ léir	<A pl="n" gnt="n"><A pl="n" gnt="y" gnd="m">	teanglann.ie (FGB léir): the
 # misspelt (go soiléar, atá soiléar: all five in the ELRC sets); both stay, the adjective first,
 # as the fix takes the first.
 soiléar	=soiléir, siléar	FGB soiléar = siléar; soiléir first, the adjective it is in real text (ELRC sets)
+bairr	<N pl="n" gnt="y" gnd="m"><N pl="y" gnt="n" gnd="m">	Liam (2026-12-21): also the nominative plural of barr, crop (Sentence Bank: na bairr a chur); focloir.ie (crop) gives barr masc1, first declension; FGB barr1 gives npl. barra
+bhairr	<N pl="n" gnt="y" gnd="m"><N pl="y" gnt="n" gnd="m">	Liam (2026-12-21): also the nominative plural of barr, crop (Sentence Bank: na bairr a chur); focloir.ie (crop) gives barr masc1, first declension; FGB barr1 gives npl. barra; tagged as the word list tags fhir
+mbairr	<N pl="n" gnt="y" gnd="m"><N pl="y" gnt="n" gnd="m">	Liam (2026-12-21): also the nominative plural of barr, crop (Sentence Bank: na bairr a chur); focloir.ie (crop) gives barr masc1, first declension; FGB barr1 gives npl. barra; tagged as the word list tags bhfir

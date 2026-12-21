@@ -317,7 +317,7 @@
   {"section":"10.11.1","page":193,"text":"Bhí glacadh forleathan leis an tuairim sin faoi dheireadh na haoise seo caite."},
   {"section":"10.11.1","page":193,"text":"Tá na huimhreacha go léir ar eolas aige."},
   {"section":"10.11.1","page":193,"text":"Cliceáil faoi dhó ar na híomhánna chun iad a mhéadú."},
-  {"section":"10.11.2","page":193,"text":"Déanaigí an ceathrú halt a léamh roimh rang an lae amárach.","known":"GENITIVE: \"an lae amárach\" is not taken as genitive (the mutations, 10.11.2(a) and 10.3.2(b)(i), now pass)"},
+  {"section":"10.11.2","page":193,"text":"Déanaigí an ceathrú halt a léamh roimh rang an lae amárach."},
   {"section":"10.11.2","page":193,"text":"Tá an t-ochtú heagrán den iris ar fáil anois."},
   {"section":"10.11.2","page":193,"text":"sa chéad áit","phrase":true},
   {"section":"10.11.2","page":193,"text":"an chéad obráid","phrase":true},
