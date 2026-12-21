@@ -713,6 +713,14 @@ GENITIVEPREP <T>na</T> <B><Z>ANYNFGPL</Z>ANYTHING</B>:<N pl="y" gnt="y" gnd="f">
 <A pl="y" gnt="n">ANYTHING</A> <B><Z>AWITHPL</Z>ANYTHING</B>:<A pl="y" gnt="n">
 <A pl="n" gnt="y" gnd="f">ANYTHING</A> <B><Z>AWITHGSF</Z>UNPPLIKE</B>:<A pl="n" gnt="y" gnd="f">
 <A pl="n" gnt="y" gnd="m">ANYTHING</A> <B><Z>AWITHGSM</Z>UNPPLIKE</B>:<A pl="n" gnt="y" gnd="m">
+# After a noun and na (the noun may still be ambiguous with an adjective: colpaí), a feminine noun that may be the genitive singular or the nominative plural
+# (mná, of bean), followed by an adjective with no plural form: the adjective is singular, so it
+# agrees with a genitive singular (hata na mná bige, CO17 4.2.2; teach na mná bige, 4.7), not with
+# a nominative plural (na mná beaga, 4.7). The adjective is settled first (it may also be a noun:
+# bige; the noun is matched as any word with only noun readings), then the noun before it.
+<[AN]>ANYTHING</[AN]> <T>[Nn]a</T> <N>ANYTHING</N> <B><Z>ONLYSGADJGSF</Z>ANYTHING</B>:<A pl="n" gnt="y" gnd="f">
+<[AN]>ANYTHING</[AN]> <T>[Nn]a</T> <N>ANYTHING</N> <B><Z>ONLYSGADJ</Z>ANYTHING</B>:<A pl="n" gnt="n">
+<[AN]>ANYTHING</[AN]> <T>[Nn]a</T> <B><Z>ANYNFG</Z>ANYTHING</B> <A pl="n" gnt="n">ANYTHING</A>:<N pl="n" gnt="y" gnd="f">
 # le haghaidh béile Polainéisigh
 <B><Z>ANYNMG</Z>ANYTHING</B> <A pl="n" gnt="y" gnd="m">ANYTHING</A>:<N pl="n" gnt="y" gnd="m">
 <B><Z>ANYNFG</Z>ANYTHING</B> <A pl="n" gnt="y" gnd="f">ANYTHING</A>:<N pl="n" gnt="y" gnd="f">

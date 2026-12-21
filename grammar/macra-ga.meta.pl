@@ -203,6 +203,10 @@ s/ANYWITHGSF/(?:<[^>]+>)*<A pl="n" gnt="y" gnd="f".>(?:<[^>]+>)*/g;
 s/ANYWITHGSM/(?:<[^>]+>)*<A pl="n" gnt="y" gnd="m".>(?:<[^>]+>)*/g;
 s/AWITHPL/(?:<N pl="n" gnt="n" gnd=".".>)?(?:<N pl="n" gnt="y" gnd=".".>)?(?:<N pl="y" gnt="n" gnd=".".>)?(?:<A[^>]*>)*<A pl="y" gnt="n".>/g;
 s/ANYWITHPLADJ/(?:<[^>]+>)*<A pl="y" gnt="n".>(?:<[^>]+>)*/g;
+# A word whose adjective readings are all singular (no plural adjective among its tags): one with
+# the feminine genitive singular, and any.
+s/ONLYSGADJGSF/(?:<N[^>]+>)*(?:<A pl="n" gnt="n".>)?<A pl="n" gnt="y" gnd="f".>(?:<A pl="n" gnt="y" gnd="m".>)?(?:<[^A][^>]*>)*/g;
+s/ONLYSGADJ/(?:<N[^>]+>)*(?:<A pl="n"[^>]+>)+(?:<[^A][^>]*>)*/g;
 s/AWITHCOMMON/(?:<N pl="n" gnt="n" gnd=".".>)?(?:<N pl="n" gnt="y" gnd=".".>)?(?:<N pl="y" gnt="n" gnd=".".>)?<A pl="n" gnt="n".>(?:<A[^>]*>)*/g;
 s/ANYWITHCOMMONH/(?:<[^>]+>)*<A pl="n" gnt="n" h="y".>(?:<[^>]+>)*/g;
 s/ANYWITHCOMMON/(?:<[^>]+>)*<A pl="n" gnt="n".>(?:<[^>]+>)*/g;

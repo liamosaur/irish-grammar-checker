@@ -95,6 +95,11 @@ const cases: Case[] = [
   // the genitive adjective after a definite genitive, as before, when not predicative after bí
   { section: '4.4.1', text: 'Chonaic mé teach an fhir mór.', rule: 'GENITIVE', words: 'an fhir mór', fixed: null },
   { section: '4.4.1', text: 'Tá teach an fhir mór ann.', rule: 'GENITIVE', words: 'an fhir mór', fixed: null },
+  // the same after na mná (genitive singular or nominative plural): an adjective with no plural form
+  // shows the genitive singular (hata na mná bige); the lenited form is reported first, then the case
+  { section: '4.2.2', text: 'Chonaic mé colpaí na mná beag.', rule: 'GENITIVE', words: 'na mná beag', fixed: null, reviewed: true },
+  { section: '4.2.2', text: 'Chonaic mé colpaí na mná bheag.', rule: 'NISEIMHIU', words: 'bheag', fixed: 'Chonaic mé colpaí na mná beag.', reviewed: true },
+  { section: '4.7', text: 'Tá teach na mná mór ar díol.', rule: 'GENITIVE', words: 'na mná mór', fixed: null, reviewed: true },
   // a noun joined to a verbal noun by a stays nominative (3.3.2(a)); the genitive otherwise
   { section: '3.3.2(a)', text: 'Tharla sé le linn an chluiche a imirt.', rule: 'NISEIMHIU', words: 'an chluiche', fixed: 'Tharla sé le linn an cluiche a imirt.' },
   { section: '10.2.1', text: 'Tharla sé le linn an cluiche.', rule: 'SEIMHIU', words: 'an cluiche', fixed: 'Tharla sé le linn an chluiche.' },
