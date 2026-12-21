@@ -34,6 +34,7 @@ DROCHMHOIRF	unreviewed	Not in the app's dictionary. Possibly from an incorrect s
 ANAITHNID=ANKOTHVOS=UNKNOWN	reviewed	Possibly misspelled or foreign word	unknown-word
 MOLADH	reviewed	Possibly misspelled word	near-miss
 IONADAI	reviewed	In the app's dictionary, but \/\1\/ is more common in standard Irish	more-usual
+IONADAITUIGE	unreviewed	In the app's dictionary, but /cad chuige/ or /cén fáth/ is more common in standard Irish	more-usual
 MOIRF	reviewed	Not in the app's dictionary. Probably from the root \/\1\/	formed-from-root
 NIGA	inherited	The word \/\1\/ is not needed
 MICHEART	reviewed	Likely incorrect spelling of \/\1\/	common-incorrect
@@ -76,7 +77,9 @@ NAIMPER	unreviewed	The negative of the imperative is /ná/ (with h before a vowe
 CORASSEIMHIU	unreviewed	This dative follows /Córas an tSéimhithe/ (/ar an bhosca/, /ar an tsuíochán/, /ar an eitleán dhubh/), but elsewhere the text follows /an Córas Lárnach/: keep to one system (CO17 1.7.1)
 CORASLARNACH	unreviewed	This dative follows /an Córas Lárnach/ (/ar an mbosca/, /ar an suíochán/, /ar an eitleán dubh/), but elsewhere the text follows /Córas an tSéimhithe/: keep to one system (CO17 1.7.1)
 WEAKBACHOIRAR	unreviewed	Usually /ar/ here, after áit, fáth, caoi and similar nouns (CO17 11.3.1(h)), but not when the noun is the object of the verb
+WEAKBACHOIRA	unreviewed	Usually /a/ here, the direct relative, when the noun before it is the subject or object of the verb (CO17 11.2.1); ar needs a pronoun later in the clause that refers back to the noun (11.3.1)
 WEAKBACHOIRMA	unreviewed	If dá means "if", use /má/ with this tense (dá takes the conditional); but dá is also de or do with the relative a, which takes any tense (CO17 11.6.1(c))
+WEAKGURAB	unreviewed	/gurab/ is the present subjunctive of the copula, used for a wish (Gurab amhlaidh duit, CO17 7.4); in a statement, use /gurb/	
 NOHYPHEN	unreviewed	No hyphen between t and a capital vowel: /an tAlbanach/, /an tAire/ (CO17 1.1.4)
 MUID	unreviewed	The ending already gives the subject: use the synthetic form or muid, not both (/táimid/ or /tá muid/; CO17 5.1.10)
 WEAKSEIMHIUVOC	unreviewed	Usually lenited here: the vocative (/a dhaoine uaisle/, /a fheara/), but not if a is the possessive her (Seán, a mac)

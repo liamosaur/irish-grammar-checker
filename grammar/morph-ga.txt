@@ -245,7 +245,7 @@ i[dg]hth?(.)		it$1	1	<.+>	<&>  # dóighthe, dóighte
 #^miodh		midh		1	<.+>	<&>
 ^(mh?)óir			$1ór		1	<.+>	<&>
 ^naoimh			naomh		1	<.+>	<&>
-^neamh-([^m].)		neamh$1		1	<[ANV].*>	<&>  # try stripping hyphen before stripping whole thing!
+^neamh-(?![^-]*-)([^m].)		neamh$1		1	<[ANV].*>	<&>  # try stripping hyphen before stripping whole thing! (not before a second hyphen: neamh-in-athúsáidte, 2.1.7(c))
 ^neimh(..)		neamh$1		1	<.+>	<&>  # Di04
 ^nea-mb			neamhbh		1	<.+>	<&>
 ^nea-			neamh-		1	<.+>	<&>    # strip hyphen later
@@ -606,12 +606,12 @@ ains$			ann		1	<V p="y" t="láith">	<&> # glanains = glanann tú
 # though beware a couple of rare-ish verbs ending in f (graf, liteagraf)
 # ** these same endings are above as direct relative present verbs **
 (..[^f])eas$		$1		1	<V p="y" t="caite">	<&>  # bhriseas
-(..[^aeiouáéíóúf])as$	$1		1	<V p="y" t="caite">	<&>  # ghlanas
+(..[^aeiouáéíóúf])(?<!ach)as$	$1		1	<V p="y" t="caite">	<&>  # ghlanas (not -achas, a noun: réamhaontachas)
 álas$			áil			1	<V p="y" t="caite">	<&>	# shábhálas
 áileas$			áil			1	<V p="y" t="caite">	<&>	# shábháileas
 (...)íos$		$1igh		1	<V p="y" t="caite">	<&> # shalaíos, choinníos (but not for syncopated v2 verbs)
 ígheas$		igh		1	<V p="y" t="caite">	<&> # "d'eirígheas as"
-(..[^f])ai[rs]$		$1		1	<V p="y" t="caite">	<&>   # ghlanais
+(..[^f])(?<!ach)ai[rs]$		$1		1	<V p="y" t="caite">	<&>   # ghlanais (not -achais, a noun genitive: réamhaontachais)
 (..[^aeiouáéíóúf])i[rs]$	$1		1	<V p="y" t="caite">	<&> # bhrisis
 (...)ís$		$1igh		1	<V p="y" t="caite">	<&> # shalaís, choinnís
 #############################################################################
@@ -665,7 +665,7 @@ thaí$			tha		1	<.+>	<&>    # glórthaí, spéarthaí
 #  CB p.145, Dinneen, PDF Christian Brothers 14.19; direct rel. present
 #  exact same endings in the past tense below; in that case, synthetic 1st sing
 (..[^f])eas$	$1eann		1	<V p="y" t="láith">	<&>  # bhriseas
-(..[^aeiouáéíóúf])as$	$1ann		1	<V p="y" t="láith">	<&>  # ghlanas
+(..[^aeiouáéíóúf])(?<!ach)as$	$1ann		1	<V p="y" t="láith">	<&>  # ghlanas (not -achas, a noun: réamhaontachas)
 áileas$			álann		1	<V p="y" t="láith">	<&>	# shábháileas
 (...)íos$		$1íonn		1	<V p="y" t="láith">	<&> # shalaíos, choinníos
 ígheas$		íonn		1	<V p="y" t="láith">	<&> # "d'eirígheas as"

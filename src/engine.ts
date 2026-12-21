@@ -97,6 +97,12 @@ export interface GramadoirOptions {
    */
   skipDigitWords?: boolean;
   /**
+   * An all-capitals token that is not a misspelt word (COVID, IFRS) is an abbreviation, and a lone letter, a doubled letter or a roman numeral
+   * in brackets ((b), (aa), (iv), 1(b)) a list marker: neither is flagged as unknown (Liam, 2026-12-21). On by
+   * default; the Perl library flags them, so the parity tests turn it off.
+   */
+  abbreviations?: boolean;
+  /**
    * With fixSpelling: for an unknown word that the one-edit suggestions miss (GRAM, ANAITHNID),
    * suggest words that differ from it in fadas and at most one more edit (mhuinteorí -> mhúinteoirí,
    * Eoals -> eolas). Only for words of four or more letters with a lower-case letter in them, as
@@ -191,6 +197,8 @@ export class Gramadoir {
   private unigram: CompiledRule[];
   /** Genitive singulars (lower case) whose every noun in BuNaMo has a plural spelt differently. */
   private genitiveNotPlural = new Set<string>();
+  /** All-capitals words accepted as abbreviations (the abbreviations option): no rule flags a phrase containing one. */
+  private abbreviationWords = new Set<string>();
   private opts: Required<GramadoirOptions>;
   private memo = new Map<string, string>();
   // spelling suggestions (built lazily)
@@ -203,7 +211,7 @@ export class Gramadoir {
   private inCompound = false;
 
   constructor(data: GramadoirData, opts: GramadoirOptions = {}) {
-    this.opts = { unigramTagging: true, fixSpelling: false, datives: false, hyphenFix: true, skipDigitWords: true, fadaSuggestions: true, capsNoNearMiss: true, prefixSuggestions: true, compoundLenition: true, nonStandardCompounds: false, namedParts: true, rareNeedsMatch: true, derivedWords: false, pluralHint: true, ...opts };
+    this.opts = { unigramTagging: true, fixSpelling: false, datives: false, hyphenFix: true, skipDigitWords: true, abbreviations: true, fadaSuggestions: true, capsNoNearMiss: true, prefixSuggestions: true, compoundLenition: true, nonStandardCompounds: false, namedParts: true, rareNeedsMatch: true, derivedWords: false, pluralHint: true, ...opts };
     this.focail = data.lexicon.map(toMap);
     this.eile = toMap(data.eile);
     this.earraidi = toMap(data.earraidi);
@@ -767,6 +775,14 @@ export class Gramadoir {
     return ans;
   }
 
+  /** Notes an abbreviation (see abbreviationWords); returns '' so it can be put before its tag. */
+  private abbreviation(word: string): string {
+    // cleared together with the tag memo, so that no memoised abbreviation outlives its entry in the set
+    if (this.abbreviationWords.size > 200000) { this.abbreviationWords.clear(); this.memo.clear(); }
+    this.abbreviationWords.add(word);
+    return '';
+  }
+
   private tagOneWordUncached(word: string): string {
     let ans = this.tagOneWordClean(word);
     if (ans) return ans;
@@ -775,6 +791,15 @@ export class Gramadoir {
     if (ans) return ans;
     const dummy: PosAns = { v: '' };
     ans = this.tagRecurse(word, word, -1, dummy, 6);
+    // An all-capitals token that matches only an old form (OR, GOC: or, goc in the table of non-standard
+    // forms) is an abbreviation, not that form (Liam, 2026-12-21).
+    if (this.opts.abbreviations && /^[A-ZÁÉÍÓÚ]{2,}$/.test(word) && ans.startsWith('<E msg="CAIGHDEAN{')) return this.abbreviation(word) + `<Y>${word}</Y>`;
+    // ... and a short one (2-4 letters) that matches an accented word only by its missing fada (CEN: cén).
+    if (this.opts.abbreviations && /^[A-ZÁÉÍÓÚ]{2,4}$/.test(word) && ans.startsWith('<E msg="MICHEART{')) return this.abbreviation(word) + `<Y>${word}</Y>`;
+    // A bare <X> is tagRecurse's marker for a word found without a message (an emphatic ending on
+    // an all-capitals word: IANSA, ian + sa, which tagInflected's lowercase rule misses): tag it
+    // with the tags the path gave, as tagInflected does; the marker must never stay in the text.
+    if (ans === '<X>') return dummy.v && dummy.v !== '<OK>' ? this.tagsFor(word, dummy.v) : `<X>${word}</X>`;
     if (ans) return ans;
     this.inCompound = true;
     try {
@@ -785,6 +810,9 @@ export class Gramadoir {
     if (ans) return ans;
     ans = this.tagAsNearMiss(word);
     if (ans) return ans;
+    // An all-capitals token that is not a misspelt word (the near-miss step above) is an
+    // abbreviation (COVID, IFRS, UNODA), tagged as the word list tags NATO (Liam, 2026-12-21).
+    if (this.opts.abbreviations && /^[A-ZÁÉÍÓÚ]{2,}$/.test(word)) return this.abbreviation(word) + `<Y>${word}</Y>`;
     ans = this.findBadThreeGrams(word);
     if (ans) return ans;
     return `<X>${word}</X>`;
@@ -804,6 +832,9 @@ export class Gramadoir {
       if (allLetters.test(chunk)) {
         chunk = `<c>${chunk}</c>`;
       } else {
+        // A lone letter, a doubled letter or a roman numeral in brackets, alone or after a number ((b), (aa),
+        // (iv), 1(b)), is a list marker, not a word (Liam, 2026-12-21).
+        if (this.opts.abbreviations) chunk = chunk.replace(/\(([A-Za-z]|([A-Za-z])\2|[ivxIVX]{2,6})\)/g, '(<Y>$1</Y>)');
         let chunkdone = true;
         for (const rule of this.token) {
           let chtemp = '';
@@ -1004,7 +1035,12 @@ export class Gramadoir {
         let matchregex = `${prefix}(${errorregex})`;
         if (!prefix) matchregex = `(?<=[^${BDCHARS}])${matchregex}`;
 
-        const pre = new RegExp(matchregex, 'gsd');
+        let pre: RegExp;
+        try {
+          pre = new RegExp(matchregex, 'gsd');
+        } catch {
+          continue; // never throw on the user's text: skip a mark whose position cannot be found
+        }
         pre.lastIndex = pristinePos;
         const pm = pre.exec(pristine);
         if (!pm) {
@@ -1059,6 +1095,9 @@ export class Gramadoir {
         if (droch && Math.abs(droch[1].length - errortext.length) <= 2 && droch[1].slice(0, 2).toLowerCase() === errortext.slice(0, 2).toLowerCase()) {
           fada = [/^[A-ZÁÉÍÓÚ]/.test(errortext) ? droch[1][0].toUpperCase() + droch[1].slice(1) : droch[1]];
         }
+        // A capitalised word inside a sentence that matches a lower-case old form (Demir: dem) is a name:
+        // no fix, unless the fix is itself capitalised (Bealarúis: Bílearúis). Liam, 2026-12-21.
+        if (this.opts.rareNeedsMatch && /^CAIGHDEAN\{[a-záéíóú]/.test(msgm[1]) && /^[A-ZÁÉÍÓÚ]/.test(errortext) && /[\p{L}\p{N}]/u.test(plain.slice(0, Math.max(0, offset)))) continue;
         if (this.opts.rareNeedsMatch && /^NEAMHCHOIT\b/.test(msgm[1])) {
           // a capital after the first word is a name (Applus Car Testing Service), not a slip
           const midSentence = /\S/.test(plain.slice(0, Math.max(0, offset)));
@@ -1093,6 +1132,22 @@ export class Gramadoir {
             if (/^(ar|níor|nár|gur|cár|dár|murar|sular)$/.test(particle) && /<V p="y" t="caite"/.test(this.tagOneWordClean(head))) continue;
           }
           if (!afterArticle && /<V p="y" t="ord"/.test(this.tagOneWordClean(first)) && !/[ao]dh$/i.test(first)) continue;
+          // The first noun is really a verb, and the next noun its subject or object (Sheol an Fhrainc a
+          // barúlacha; seirbhís lena ngabhann leas): a past tense form with a lenited initial, or a
+          // present tense form with an eclipsed initial after a relative or complementiser (Liam,
+          // 2026-12-21). Not after a preposition, the article or a possessive, where the initial is a
+          // noun's. The autonomous past (cuireadh, glacadh) stays: it is also a verbal noun.
+          {
+            const clean = (w: string) => w.replace(/[^\p{L}'’-]/gu, '');
+            const beforeWords = plain.slice(0, Math.max(0, offset)).trim().split(/\s+/).filter(Boolean).map(clean);
+            const lead = afterArticle ? beforeWords[beforeWords.length - 1] ?? '' : clean(first);
+            const prev = (afterArticle ? beforeWords[beforeWords.length - 2] : beforeWords[beforeWords.length - 1]) ?? '';
+            const leadTags = lead ? this.tagOneWordClean(lead) : '';
+            const prevTags = prev ? this.tagOneWordClean(prev) : '';
+            const nounContext = /^<[STD][ >]/.test(prevTags) || /^(i|in|ar|le|de|do|faoi|ó|trí|thar|um|ag)$/i.test(prev);
+            if (!nounContext && /^(bh|ch|dh|fh|gh|mh|ph|sh|th)/i.test(lead) && /<V p="y" t="caite"/.test(leadTags)) continue;
+            if (/^(lena|lenar|ina|inar|dá|go|nach|gur|nár|an|a)$/i.test(prev) && /^(mb|gc|nd|ng|bhf|bp|dt)/i.test(lead) && /<V p="y" t="láith"/.test(leadTags)) continue;
+          }
           // the message names the noun (/athrú/ possibly should be in the genitive)
           if (!msgm[1].includes('{')) msgm[1] += `{${last}}`;
         }
@@ -1114,8 +1169,24 @@ export class Gramadoir {
           const before = (words.pop() ?? '').toLowerCase();
           if (/[eéií][^aeiouáéíóú]+$/i.test(last) && /<N pl="n" gnt="y" gnd="m"/.test(this.tagOneWordClean(last))
             && !/^(an|den|don|sa|san|insan|faoin|ón)$/.test(before)
-            && !unmutatedForms(last).some((w) => this.genitiveNotPlural.has(w))) msgm[1] = msgm[1].replace(/^NOGENITIVE/, 'WEAKNOGENITIVE');
+            && !unmutatedForms(last).some((w) => this.genitiveNotPlural.has(w))) {
+            // After na (the plural article; a singular genitive takes an) a masculine noun is plural, and
+            // so is one followed by an adjective that has only a plural reading (bonneagair úrscothacha):
+            // no hint either way (Liam, 2026-12-21).
+            const next = /^[^A-Za-záéíóúÁÉÍÓÚ]*([A-Za-záéíóúÁÉÍÓÚ'’-]+)/.exec(plain.slice(Math.max(0, offset) + errortext.length))?.[1] ?? '';
+            const nextTags = next ? this.tagOneWordClean(next) : '';
+            if (before === 'na' || (/<A pl="y" gnt="n"/.test(nextTags) && !/<A pl="n" gnt="n"/.test(nextTags))) continue;
+            msgm[1] = msgm[1].replace(/^NOGENITIVE/, 'WEAKNOGENITIVE');
+          }
         }
+        // A phrase with an abbreviation in it (san LPT, sa IP): the other words' rules are no guide to how it is
+        // said or written (an unknown word hid it from them before; Liam, 2026-12-21).
+        if (this.opts.abbreviations && errortext.split(' ').some((w) => this.abbreviationWords.has(w))) continue;
+        // WEAKSEIMHIUGEN after a plural noun (CO17 10.2.8): a second noun that may also be a nominative
+        // plural (Ballstáit bearta, ceanglais, caighdeáin) is as likely the plural subject or object as a
+        // genitive depending on the first, so there is no lenition to expect (Liam, 2026-12-21).
+        if (this.opts.pluralHint && /^WEAKSEIMHIUGEN\b/.test(msgm[1]) && msgm[2] === 'gen-after-plural'
+          && /<N pl="y" gnt="n"/.test(this.tagOneWordClean(errortext.split(' ').pop() ?? ''))) continue;
         errors.push({
           fromy,
           fromx,

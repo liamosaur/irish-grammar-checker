@@ -52,6 +52,14 @@ fada fada:OK
 [Gg]o <E>leor leor</E>:OK
 #. Cuirfidh mé mé féin in aithne dá lán ciníocha (OK).
 mé mé:OK
+# The same with the other pronouns that are both subject and reflexive object.
+#. Caithfidh tú tú féin a réiteach don scrúdú (OK).
+<E>[Tt]ú tú</E> (féin|fhéin):OK
+<E>[Ss]ibh sibh</E> (féin|fhéin):OK
+<E>[Mm]uid muid</E> (féin|fhéin):OK
+# The pronoun sé and the number sé before a noun.
+#. Tá sé sé bliana d'aois (OK).
+<E>[Ss]é <A pl="n" gnt="n">sé</A></E>:OK
 #. Fanann réalta chobhsaí ar feadh idir milliún agus milliún milliún bliain (OK).
 milliún milliún:OK
 # The points between the main and the intercardinal points of the compass (CO17 Tábla 6C:
@@ -480,7 +488,8 @@ sin sin:OK
 <F>[Rr]abhthar</F>:IONADAI{rabhthas}
 <F>[Rr]ámhaillí</F>:IONADAI{rámhaille}
 <F>[Rr]ámhailligh</F>:IONADAI{rámhaille}
-<F>[Rr]ataí?</F>:IONADAI{ráta, rachta}
+<F>[Rr]ataí</F>:MICHEART{rátaí}
+<F>[Rr]ata</F>:IONADAI{ráta, rachta}
   <Y>pro</Y> <E><F>rata</F></E>:OK
 # suggested by Bob Burke - indeed corpus is almost 100% mistakes for "raibh"!
 <F>[Rr]iabh</F>:IONADAI{raibh}
@@ -498,7 +507,8 @@ sin sin:OK
 <F>[Tt]hoisigh</F>:IONADAI{thosaigh}
 <F>[Tt]oisigh</F>:IONADAI{tosaigh}
 <F>d?[Tt]h?oithe</F>:IONADAI{tithe}
-<F>[Tt]uige</F>:IONADAI{cad chuige}
+# no fix: cad chuige does not fit every use (machnamh ar tuige a gceapann tú)
+<F>[Tt]uige</F>:IONADAITUIGE
 #. Bíonn an geál ag satailt ar an dubh.
 <F>ANYTHING</F>:NEAMHCHOIT
 # CO17 3.2: an abbreviation (two or more capitals or digits, as in the rules for
@@ -704,6 +714,12 @@ n[Dd]eire:IONADAI{ndeireadh}
 # record. Whatever the rules below cannot rule out is therefore reported as a
 # hint (WEAKSEIMHIUGEN), not as an error.
 <NFCS>NONCOMPOUND</NFCS> <NG>UNLENITED</NG>:WEAKSEIMHIUGEN @gen-after-fem
+# CO17 10.2.7 applies to a feminine noun 'nach bhfuil sa ghinideach'. After another noun (táirgí
+# íocshláinte tréidliachta) or a preposition that takes the genitive (le linn tréimhse bailíochta, chun
+# críoch custaim), the feminine noun is itself a genitive, so the next one is not lenited.
+  <N>ANYTHING</N> <E><NFCS>NONCOMPOUND</NFCS> <NG>UNLENITED</NG></E>:OK
+  <S>GENPREPS</S> <E><NFCS>NONCOMPOUND</NFCS> <NG>UNLENITED</NG></E>:OK
+  <S>GENPREPS</S> <D>ANYTHING</D> <E><NFCS>NONCOMPOUND</NFCS> <NG>UNLENITED</NG></E>:OK
 # CO17 3.1.4: not before Gaillimhe or Alban, which need the article (cathair na Gaillimhe): that
 # rule comes further on
   <E><NFCS>NONCOMPOUND</NFCS> <NG>(Gaillimhe|Alban)</NG></E>:OK
@@ -823,6 +839,11 @@ n[Dd]eire:IONADAI{ndeireadh}
 # Next two are LGG p.59 (d)
 <NFCS>ANYTHING</NFCS> <N pl="n" gnt="y" gnd="m">LENITED</N> <A pl="n" gnt="y" gnd="m">ANYTHING</A>:NISEIMHIU
   <NFCS>ANYTHING</NFCS> <N pl="n" gnt="y" gnd="m">LENITED</N> <A pl="n" gnt="y" gnd="m">UNBOUNDADJ</A>:OK
+# An adjective that shows neither lenition nor a genitive ending (an unlenitable initial, a final
+# vowel) may qualify the feminine noun with its genitive, not the genitive alone (a bhean chéile
+# nua: nua qualifies bean chéile). An inflected one qualifies the genitive (Scéim cheannaigh
+# Incrimintigh is still reported).
+  <NFCS>ANYTHING</NFCS> <N pl="n" gnt="y" gnd="m">LENITED</N> <A pl="n" gnt="y" gnd="m">([AaEeIiOoUuÁáÉéÍíÓóÚúLlNnRr]|[Ss][cmpt])ANYTHING[aeiouáéíóú]</A>:OK
 #. Seán a d'imigh ar iarraidh ar oíche ghaoithe móire.
 <NFCS>ANYTHING</NFCS> <N pl="n" gnt="y" gnd="f">LENITED</N> <A pl="n" gnt="y" gnd="f">ANYTHING</A>:NISEIMHIU
   <NFCS>ANYTHING</NFCS> <N pl="n" gnt="y" gnd="f">LENITED</N> <A pl="n" gnt="y" gnd="f">UNBOUNDADJ</A>:OK
@@ -953,6 +974,9 @@ DECADE <NP>ANYTHING</NP>:UATHA @singular-after-number
 # CB p.13 #4.a
 #. Tá an Rialtas tar éis áit na Gaeilge i saol na tíre a ceistiú.
 <S>a</S> <N>UNLENITED</N>:SEIMHIU @vn-a-lenition
+# After a preposition that does not fuse with a, the a may be the possessive her, which does
+# not lenite (Thit sí as a seasamh ar an tsráid).
+  <S>([Aa][grs]|[Cc]huig|[Rr]oimh|[Tt]har|[Uu]m)</S> <E><S>a</S> <N>UNLENITED</N></E>:OK
 # CB p.19 #13.j, p.132 #8 (seimhiú), p.21 #7.a (urú)
 <U>[Aa]</U> <VNOPAUT>UNMUTATED</VNOPAUT>:CLAOCHLU @relative-a
 # exception to rule requiring mutation after "a"
@@ -976,6 +1000,14 @@ DECADE <NP>ANYTHING</NP>:UATHA @singular-after-number
 AFTERMANNERNOUN <H>[Aa]</H> <VPAST>ANYTHING</VPAST>:WEAKBACHOIRAR
   <H>[Aa]</H> <VPAST>PASTNORFORM</VPAST>:OK
   <H>[Aa]</H> <VPAST>PASTNORFORMLEN</VPAST>:OK
+# The converse after other nouns: the relative is direct (a) when the noun is the subject or object of
+# the verb (CO17 11.2.1(a), (b): Sin é an fear a shocróidh an cluiche). The indirect ar needs a pronoun
+# in the clause that refers back to the noun (11.3.1(a)-(e): Sin í an bhean ar phóg Gearóid í; Ba
+# bhean óg an bhean ar ghoid an gadaí a carr), except after a noun of time or manner (11.3.1(g), (h):
+# An cuimhin leat an lá ar thit an crann?). Reported only when the clause ends at the article and noun
+# after the verb, where no such pronoun can follow; a hint, since the pronoun may be what is missing.
+AFTERHEADNOUN [Aa]r <VPAST>LENITED</VPAST> <T>[Aa]n</T> <NCS>ANYTHING</NCS> CLAUSEEND:WEAKBACHOIRA @relative-ar-pronoun
+  <N>TIMEORMANNER</N> <E>[Aa]r <VPAST>LENITED</VPAST> <T>[Aa]n</T> <NCS>ANYTHING</NCS></E>:OK
 # rule below, analogue of "cár", "níor", etc. (CB p.132 #5)
 # does not hold in general because "a" can also be the direct relative
 # conjunction, CB p. 132 #8; so can't have it with <U>a</U>...
@@ -1023,6 +1055,9 @@ AFTERMANNERNOUN <H>[Aa]</H> <VPAST>ANYTHING</VPAST>:WEAKBACHOIRAR
 #. Agus tháinig scéin air roimh an pobal seo ar a líonmhaireacht.
 #. Chuir sé iad ina suí mar a raibh onóir acu thar an cuid eile a fuair cuireadh.
 <S>([Aa][grs]|[Cc]huig|[Dd]ar|[Ff]airis|[Ii]onsar|[Ll]eis|[Rr]oimh|[Tt]har|[Tt]ríd|[Uu]m)</S> <T>an</T> <N>UNMUTATEDBCFGP</N>:CLAOCHLU @dative-article
+# Cé leis ...? (whose ...?): the noun is the subject of the copula, not the object of le.
+#. Cé leis an bia seo? (OK)
+  <Q>[Cc]é</Q> <E><S>[Ll]eis</S> <T>an</T> <N>UNMUTATEDBCFGP</N></E>:OK
 # CB p.17 #9.h  (feminine handled by more general rule)
 <S>[Aa][grs]</S> <T>an</T> <NMCS>LENITED</NMCS> <A>UNLENITED</A>:SEIMHIU
   <S>[Aa][grs]</S> <T>an</T> <NMCS>LENITED</NMCS> <A>UNBOUNDADJ</A>:OK
@@ -1213,7 +1248,7 @@ AFTERHEADNOUN <T>[Aa]n</T> <N pl="n" gnt="n" gnd="m">INITIALVOWEL</N> VNLATER:PR
 # <E><S>FUSEDPREP</S> <A pl="n" gnt="n">ANYTHING</A></E> a chlog:OK
 # OD dháréag; other similar delenition rules for "dháréag" are below
 # this is here to be caught before following NICLAOCHLU error
-<T>[Aa]n</T> <N>[Dd]háréag</N>:NISEIMHIU
+<T>([Aa]n|[Nn]a)</T> <N>[Dd]háréag</N>:NISEIMHIU
 <S>FUSEDPREP</S> <N>[Dd]háréag</N>:NISEIMHIU
 # CB p.12 #1.abc, p.20 #2a
 #. Ní bhíonn an dhíograis ná an dhúthracht i gceist.
@@ -2181,7 +2216,7 @@ n?[Dd]h?eich <N>ANYTHING</N> <A>UNLENITED</A>:SEIMHIU
 <A pl="n" gnt="n">[Cc]héad</A> <N>[Dd]háréag</N>:NIDARASEIMHIU
 # or SEIMHIU? (not in corpus with "cén" so no exception needed)
 <N>[Dd]áréag</N>:BACHOIR{dháréag}
-  <T>[Aa]n</T> <E><N>[Dd]áréag</N></E>:OK
+  <T>([Aa]n|[Nn]a)</T> <E><N>[Dd]áréag</N></E>:OK
   <S>FUSEDPREP</S> <E><N>[Dd]áréag</N></E>:OK
   <A pl="n" gnt="n">[Aa]on</A> <E><N>[Dd]áréag</N></E>:OK
   <A pl="n" gnt="n">[Cc]h?éad</A> <E><N>[Dd]áréag</N></E>:OK
@@ -2632,8 +2667,9 @@ dhó:IONADAI{dó}
 <V cop="y">[Gg]ur</V> LENITEDF:BACHOIR{gurbh}
 # CB p.115 pres. subj; this one is not used as non-std form; gurab is!
 # <V cop="y">[Gg]ura</V>:IONADAI{gur}
-# CB p.115 pres. subj
-<V cop="y">[Gg]urab</V>:IONADAI{gurb}
+# CO17 7.4 (Tábla 7V): gurab is the present subjunctive of the copula (Gurab amhlaidh duit), so this
+# is a hint. In a statement it is the pre-standard form of gurb (tuigfear gurab é, in Acts before 1950).
+<V cop="y">[Gg]urab</V>:WEAKGURAB{gurb}
 # CB p.113-114
 <V cop="y">[Gg]urb</V> INITIALCONSONANT:BACHOIR{gur}
 <V cop="y">[Gg]urbh</V> INITIALBAPOST:NIBEE
@@ -4425,6 +4461,9 @@ d?[Tt]h?rí <N>ANYTHING</N> <N pl="n" gnt="n">[Dd]h?éag</N> <A>UNLENITED</A>:SE
 # is fearr, gurbh fhearr, ba suntasaí... 
   <V cop="y">ANYTHING</V> <A pl="n" gnt="y" gnd="f">ANYTHING</A>:OK
   <R>[Nn]íos</R> <A pl="n" gnt="y" gnd="f">ANYTHING</A>:OK
+# dul i + the comparative form, used as a noun of degree (FGB líonmhar: ag dul i líonmhaire).
+#. Tá siad ag dul i líonmhaire ó bhliain go bliain (OK).
+  <N pl="n" gnt="n" gnd="m">dul</N> <E><S>i</S> <A pl="n" gnt="y" gnd="f">ANYTHING</A></E>:OK
   <R>NIBS</R> <A pl="n" gnt="y" gnd="f">ANYTHING</A>:OK
 # The comparative, which has the form of the feminine genitive, after dá or a.
   <E><S>[Dd]á</S> <A pl="n" gnt="y" gnd="f">ANYTHING</A></E> <P>ANYTHING</P>:OK
@@ -4844,7 +4883,10 @@ AFTERTEN <D>a</D> <A>ceithre</A>:BACHOIR{a ceathair}
 <A>LENITED</A>:NISEIMHIU @adj-lenition
 # irritation; might miss some real egs though  "an fear the"
   <A>the</A>:OK
-  <A>dhá chéad</A>:OK
+  <A>[Dd]há chéad</A>:OK
+# (de) chóir (a bheith), nearly (FGB cóir 2: Tá sé (de) chóir a bheith déanta).
+#. Tá sé chóir a bheith trí bliana d'aois (OK).
+  <E><A>[Cc]hóir</A></E> [Aa] bheith:OK
   <A>Thuaidh-Theas</A>:OK
 # in áit bheag, i bhfoirm dhigiteach
   <S>COMPOUND</S> <E><A>LENITED</A></E>:OK
@@ -5062,6 +5104,8 @@ AFTERTEN <D>a</D> <A>ceithre</A>:BACHOIR{a ceathair}
 # i 1995
   <S>ANYTHING</S> <A>POSITIVEINT</A>:OK
   <S>ANYTHING</S> <A>níos mó</A>:OK
+# dul i + the comparative form, as under NOGENITIVE (ag dul i líonmhaire)
+  <N pl="n" gnt="n" gnd="m">dul</N> <E><S>i</S> <A pl="n" gnt="y" gnd="f">ANYTHING</A></E>:OK
 # ag a seacht
   <S>ANYTHING</S> <A pl="n" gnt="n">AHNUMBER</A>:OK
   <S>[Ii] ngach</S> <A pl="n" gnt="n">([Dd]há|[Dd]ara|[Uu]ile|[Mm]íle)</A>:OK
@@ -5116,6 +5160,8 @@ AFTERTEN <D>a</D> <A>ceithre</A>:BACHOIR{a ceathair}
 # céanna does not inflect (na bliana céanna, an fhir chéanna); its lenition is checked elsewhere
   <T>ANYTHING</T> <NGS>ANYTHING</NGS> <A pl="n" gnt="n">[Cc]h?éanna</A>:OK
   <T>ANYTHING</T> <NGS>ANYTHING</NGS> <A pl="n" gnt="n">[Aa]raon</A>:OK
+# an adverb of time after the noun belongs to the verb (Fógrófar torthaí an chomórtais amárach)
+  <T>ANYTHING</T> <NGS>ANYTHING</NGS> <A>TIMEADVERB</A>:OK
 ######
 # This is related to the rule above: CB p.61 #4
 # BROADFINALCONSONANT <=> "weak" genitive plural
@@ -5541,6 +5587,9 @@ háirithe:INPHRASE{go háirithe}
 <T>ANYTHING</T> <NC>ANYTHING</NC> <A pl="n" gnt="n">gach</A> <NG>ANYTHING</NG>:BADART
 #. Tabharfaimid an t-ainm do mháthar uirthi.
 <T>ANYTHING</T> <NC>ANYTHING</NC> <D>ANYTHING</D> <NG>ANYTHING</NG>:BADART
+# not the plural possessive a + eclipsis: it is more likely the object of a verb (Coinníonn na húlla a
+# mbuntréithe) than the genitive this rule looks for (Liam, 2026-12-21)
+  <E><T>ANYTHING</T> <NC>ANYTHING</NC> <D>[Aa]</D> <NG>ECLIPSED</NG></E>:OK
 # CB p.8 #4.a
 <N>ANYTHING</N> <A pl="n" gnt="n">([Ss]eo|[Ss]in|[Úú]d)</A>:NEEDART
   <N>n?dh?iaidh</N> <A pl="n" gnt="n">([Ss]eo|[Ss]in|[Úú]d)</A>:OK
@@ -5577,6 +5626,9 @@ háirithe:INPHRASE{go háirithe}
 # whose marks would hide the words its exceptions look at (úinéir an tsiopa). The exceptions are the places where CO17 3.3 uses the
 # nominative instead of the genitive, and other structures with two nouns side by side.
 <N>[a-záéíóú]NONCOMPOUND</N> <NCS>[a-záéíóú]NONCOMPOUND</NCS>:WEAKGENITIVE @gen-after-noun
+# nós imeachta (procedure) is one unit whose first part stays uninflected in a genitive phrase, as edited
+# Irish writes it (rialacha nós imeachta; Liam, 2026-12-21)
+  <E><N>ANYTHING</N> <NCS>[Nn]ós</NCS></E> <N pl="n" gnt="y" gnd="m">imeachta</N>:OK
 # the subject and the object of a verb (fhaigheann an mháthair bás)
   <V>ANYTHING</V> <E><N>ANYTHING</N> <NCS>ANYTHING</NCS></E>:OK
   <V>ANYTHING</V> <T>ANYTHING</T> <E><N>ANYTHING</N> <NCS>ANYTHING</NCS></E>:OK
@@ -5608,7 +5660,7 @@ háirithe:INPHRASE{go háirithe}
   <E><N>ANYTHING</N> <NCS>ANYTHING</NCS></E> <A>[Aa] ANYTHING</A>:OK
   <E><N>ANYTHING</N> <NCS>ANYTHING</NCS></E> <A>POSITIVEINT</A>:OK
 # a time phrase is an adverbial of its own (An osclóidh tú an oifig maidin amárach?)
-  <E><N>ANYTHING</N> <NCS>ANYTHING</NCS></E> ([Aa]márach|[Ii]nné|[Ii]nniu|[Aa]nocht|[Aa]réir):OK
+  <E><N>ANYTHING</N> <NCS>ANYTHING</NCS></E> TIMEADVERB:OK
 # 3.3.5, 3.3.9: after a verbal noun, a noun with a word after it that qualifies it or completes
 # the phrase (Bíonn siad ag casadh ceol tíre ar an Aoine; Tá an Chomhairle Contae ag ullmhú scéim
 # den sórt sin; Is ag baint leas as an gcóras atá siad; Tá sé ag cuardach scéal a scríobh sé
@@ -5647,6 +5699,8 @@ háirithe:INPHRASE{go háirithe}
 # of the mark (AFTERHEADNOUN), so that a rule on it is not masked (ar bhás an duine). Lowercase an
 # only: a capital An after a noun starts a new heading in run-together text.
 AFTERHEADNOUN <T>an</T> <NCS>ANYTHING</NCS>:WEAKGENITIVE @gen-after-noun-art
+# nós imeachta again (dearadh an nós imeachta)
+  <E><T>an</T> <NCS>[Nn]ós</NCS></E> <N pl="n" gnt="y" gnd="m">imeachta</N>:OK
 # at the start of a clause the first word is often an imperative the word list also has as a noun
   CLAUSESTART <N>ANYTHING</N> <E><T>an</T> <NCS>ANYTHING</NCS></E>:OK
 # CO17 1.5.2: a noun with a definite genitive after it has no article (hata an fhir), so after a

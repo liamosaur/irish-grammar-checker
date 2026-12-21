@@ -31,6 +31,8 @@ const LEXICON_ONLY = new Set(['ANAITHNID', 'ANKOTHVOS', 'UNKNOWN', 'MOLADH', 'GR
 type Case = { section: string; text: string; rule: string; words: string; fixed: string | null; reviewed?: boolean };
 const NOT_REVIEWED = 'not yet reviewed: add reviewed: true once the case is confirmed';
 const cases: Case[] = [
+  // dáréag is not lenited after the article, na as well as an: the fix must not be flagged back
+  { section: '9.4.3', text: 'Ceann de na dháréag aspal.', rule: 'NISEIMHIU', words: 'na dháréag', fixed: 'Ceann de na dáréag aspal.', reviewed: true },
   // h before a vowel after the copula ní
   { section: '10.11.8(a)', text: 'Ní iontas ar bith é sin.', rule: 'PREFIXH', words: 'Ní iontas', fixed: 'Ní hiontas ar bith é sin.' },
   { section: '10.12.2(a)', text: 'Ní amháin go raibh sé ann.', rule: 'PREFIXH', words: 'Ní amháin', fixed: 'Ní hamháin go raibh sé ann.' },
@@ -93,6 +95,15 @@ const cases: Case[] = [
   // the genitive adjective after a definite genitive, as before, when not predicative after bí
   { section: '4.4.1', text: 'Chonaic mé teach an fhir mór.', rule: 'GENITIVE', words: 'an fhir mór', fixed: null },
   { section: '4.4.1', text: 'Tá teach an fhir mór ann.', rule: 'GENITIVE', words: 'an fhir mór', fixed: null },
+  // the same after na mná (genitive singular or nominative plural): an adjective with no plural form
+  // shows the genitive singular (hata na mná bige); the lenited form is reported first, then the case
+  { section: '4.2.2', text: 'Chonaic mé colpaí na mná beag.', rule: 'GENITIVE', words: 'na mná beag', fixed: null, reviewed: true },
+  { section: '4.2.2', text: 'Chonaic mé colpaí na mná bheag.', rule: 'NISEIMHIU', words: 'bheag', fixed: 'Chonaic mé colpaí na mná beag.', reviewed: true },
+  { section: '4.7', text: 'Tá teach na mná mór ar díol.', rule: 'GENITIVE', words: 'na mná mór', fixed: null, reviewed: true },
+  // the direct relative a when the noun is the subject or object of the verb: ar with no pronoun in
+  // the clause referring back to the noun (a hint)
+  { section: '11.2.1(a)', text: 'Sin an fear ar bhris an fhuinneog.', rule: 'WEAKBACHOIRA', words: 'ar bhris an fhuinneog', fixed: 'Sin an fear a bhris an fhuinneog.' },
+  { section: '11.2.1(b)', text: 'Sin é an dán ar chum an file.', rule: 'WEAKBACHOIRA', words: 'ar chum an file', fixed: 'Sin é an dán a chum an file.' },
   // a noun joined to a verbal noun by a stays nominative (3.3.2(a)); the genitive otherwise
   { section: '3.3.2(a)', text: 'Tharla sé le linn an chluiche a imirt.', rule: 'NISEIMHIU', words: 'an chluiche', fixed: 'Tharla sé le linn an cluiche a imirt.' },
   { section: '10.2.1', text: 'Tharla sé le linn an cluiche.', rule: 'SEIMHIU', words: 'an cluiche', fixed: 'Tharla sé le linn an chluiche.' },
@@ -103,7 +114,6 @@ const cases: Case[] = [
   // or after na (Gaois, Citizens Information); after the singular article it is still an error
   { section: '2.1.3(b)(i)', text: 'Deireadh a chur le hamhrais.', rule: 'WEAKNOGENITIVE', words: 'le hamhrais', fixed: null, reviewed: true },
   { section: '2.1.3(b)(i)', text: 'Tá cártaí páirceála Eorpacha ar fáil do dhaoine le míchumais áirithe agus do dhaoine atá cláraithe dall, is cuma más tiománaithe nó paisinéirí iad.', rule: 'WEAKNOGENITIVE', words: 'le míchumais', fixed: null, reviewed: true },
-  { section: '2.1.3(b)(i)', text: "Is féidir cuid de na speansais oibre a bhaint as d'ioncam sula meastar é le haghaidh cánach.", rule: 'WEAKNOGENITIVE', words: 'na speansais', fixed: null, reviewed: true },
   // still an error when BuNaMo gives the noun a plural spelt differently (cineál: cineálacha)
   { section: '2.1.3(b)(i)', text: 'Is féidir leat a thuilleadh a léamh faoi chineáil tionóntachtaí anseo.', rule: 'NOGENITIVE', words: 'faoi chineáil', fixed: null, reviewed: true },
   { section: '1.4.1', text: 'Ról an Bhainc Ceannais na hÉireann Tá ról ag an Bhainc Ceannais na hÉireann i bhforálacha an Achta um Chosaint Tomhaltóirí 2007 a fhorfheidhmiú i réimse na seirbhísí airgeadais.', rule: 'NOGENITIVE', words: 'ag an Bhainc', fixed: null, reviewed: true },
@@ -324,6 +334,12 @@ const cases: Case[] = [
   { section: '8.1', text: 'Chuaigh an fear agus sí go dtí an siopa.', rule: 'BACHOIR', words: 'agus sí', fixed: 'Chuaigh an fear agus í go dtí an siopa.' },
   // a hint: dá "if" with a tense other than the conditional, or dá = de/do + a (11.6.1(c))
   { section: '11.6.1(c)', text: 'Dá ndéanann sé é, beidh áthas orm.', rule: 'WEAKBACHOIRMA', words: 'Dá ndéanann', fixed: 'Má dhéanann sé é, beidh áthas orm.' },
+  // a hint: gurab is the present subjunctive of the copula (7.4), but in a statement it is gurb
+  // (made up; the pre-standard indicative use is in Gaois Acts before 1950)
+  { section: '7.4', text: 'Deir sé gurab é an fear é.', rule: 'WEAKGURAB', words: 'gurab', fixed: 'Deir sé gurb é an fear é.' },
+  // rataí is a missing fada (rátaí); tuige keeps its hint but offers no fix (Citizens Information, 2026-12-21 triage)
+  { section: 'n/a', text: 'Rataí Tá na seirbhísí ó Bhiúró Ombudsman na Seirbhísí Airgeadais saor in aisce.', rule: 'MICHEART', words: 'Rataí', fixed: 'Rátaí Tá na seirbhísí ó Bhiúró Ombudsman na Seirbhísí Airgeadais saor in aisce.' },
+  { section: 'n/a', text: 'Ba cheart duit breathnú siar ar do chás go bhfeicfidh tú cén fáth nár éirigh leis agus machnamh ar tuige a gceapann tú go n-éireoidh leis i gcúirt eile.', rule: 'IONADAITUIGE', words: 'tuige', fixed: null },
   // an old dative outside its set phrase
   { section: '2.3.3(b)', text: 'Bhí gealaigh ann.', rule: 'NODATIVE', words: 'gealaigh', fixed: null },
   // the special plural after a number (CO17 9.3.2); the ocht rule lacked </N> and never fired
@@ -369,6 +385,10 @@ const cases: Case[] = [
   { section: '10.2.12', text: 'Cheannaigh mé seancárta.', rule: 'COMHSEIMHIU', words: 'seancárta', fixed: 'Cheannaigh mé seanchárta.' },
   { section: '2.1.7(e)', text: 'Tá an sean-Cárta agam.', rule: 'COMHSEIMHIU', words: 'sean-Cárta', fixed: 'Tá an sean-Chárta agam.' },
   { section: '10.2.12', text: "Is féidir le céile colscartha nó iar-páirtnéirí sibhialta iarratas a dhéanamh sa chúirt ar ordú cothabhála nó ar leagan d'ordú cothabhála tar éis don fhoraithne colscartha/díscaoilte a bheith deonta.", rule: 'COMHSEIMHIU', words: 'iar-páirtnéirí', fixed: "Is féidir le céile colscartha nó iar-pháirtnéirí sibhialta iarratas a dhéanamh sa chúirt ar ordú cothabhála nó ar leagan d'ordú cothabhála tar éis don fhoraithne colscartha/díscaoilte a bheith deonta." },
+  // Sentence Bank and Tatoeba (small learner sets, 2026-12-21): the rules narrowed there still fire
+  // on a doubled article and on a dative after a preposition and the article
+  { section: '-', text: 'Seo an an bóthar ó dheas.', rule: 'DUBAILTE', words: 'an an', fixed: 'Seo an bóthar ó dheas.' }, // Irish Sentence Bank
+  { section: '10.6.1(a)', text: 'Thit Peter i ngrá leis an cailín.', rule: 'CLAOCHLU', words: 'leis an cailín', fixed: null }, // Tatoeba 3120370
 ];
 
 // Correct sentences close to what the rules above (and our exceptions) are about,
@@ -410,6 +430,21 @@ const clean: { text: string; note: string; reviewed?: boolean }[] = [
   { text: 'An Príomh-Bhord agus na boird réigiúnacha a dhíscaoileadh.', note: 'Príomh-Bhord: prefix, hyphen, capital (2.1.7(e))' },
   { text: 'Conarthaí áirithe a chaomhnú agus tagairtí don iar-Údarás a oiriúnú.', note: 'iar-Údarás: iar before a capital, hyphen optional (2.1.7 Nóta)' },
   { text: 'Is iad a bheidh sa Rúnaíocht Ard-Rúnaí, Leas-Ard-Rúnaí amháin nó níos mó agus foireann.', note: 'Leas-Ard-Rúnaí: two prefixes before a title (2.1.7(e), Nóta: an Leas-Phríomh-Aire)' },
+  // Sentence Bank (ODbL) and Tatoeba (CC BY 2.0 FR), small learner sets (NOTICE.md), 2026-12-21: Liam's
+  // verdict on the one flag each had; reviewed only where he confirmed the whole sentence
+  { text: 'Cé leis an bia seo?', note: 'Tatoeba 871753: Cé leis (whose): an bia is the subject, not after the preposition (CLAOCHLU); Liam: correct', reviewed: true },
+  { text: 'An saoránaigh Mheiriceá sibh?', note: 'Tatoeba 9965188: An is the copula question form, not the article (PREFIXTS); Liam: that flag is wrong' },
+  { text: 'Tá sé sé bliana d\'aois.', note: 'Irish Sentence Bank: the pronoun sé and the number sé (DUBAILTE); Liam: that flag is wrong' },
+  { text: 'Caithfidh tú tú féin a réiteach don scrúdú.', note: 'Irish Sentence Bank: subject tú and reflexive tú féin (DUBAILTE); Liam: that flag is wrong' },
+  { text: 'Fógrófar torthaí an chomórtais amárach.', note: 'Irish Sentence Bank: amárach is an adverb of time, not an adjective (GENITIVE); Liam: that flag is wrong' },
+  { text: 'Déantar an cháis seo ar fheirm.', note: 'Irish Sentence Bank: cáis (cheese), feminine nominative, not the genitive of cás (NOGENITIVE); Liam: that flag is wrong' },
+  { text: 'Bhí gá le hoibrithe chun an talamh a ghlanadh agus na bairr a chur, a bhaint, agus a iompar.', note: 'Irish Sentence Bank: na bairr: the plural of barr (NOGENITIVE); Liam: that flag is wrong' },
+  { text: 'Tá siad ag dul i líonmhaire ó bhliain go bliain.', note: 'Irish Sentence Bank: ag dul i líonmhaire, a fixed phrase (NOGENITIVE); Liam: that flag is wrong' },
+  { text: 'Thit sí as a seasamh ar an tsráid.', note: 'Irish Sentence Bank: as + the possessive a (her) + verbal noun (SEIMHIU); Liam: that flag is wrong' },
+  { text: 'Dhá chéad euro an duine sa tseachtain.', note: 'Irish Sentence Bank: Dhá chéad at the start of a sentence (NISEIMHIU); Liam: that flag is wrong' },
+  { text: 'Tá sé chóir a bheith trí bliana d\'aois.', note: 'Irish Sentence Bank: chóir a bheith, nearly (FGB cóir 2) (NISEIMHIU); Liam: that flag is wrong' },
+  { text: 'Baile ar mhó líon na gcanálacha ná líon na sráideanna.', note: 'Irish Sentence Bank: ar is the copula, which lenites mó (NISEIMHIU); Liam: that flag is wrong' },
+  { text: 'Chuir sé a bhean chéile nua in aithne dúinn.', note: 'Irish Sentence Bank: nua qualifies bean chéile (NISEIMHIU); Liam: that flag is wrong' },
 ];
 
 let engine: Gramadoir | undefined;

@@ -17,6 +17,9 @@
 # word list is taken out of it; a word in the non-standard table gets this
 # correction in place of the table's; any other word needs a cited source.
 #
+# A bare = (no form) takes a word out of the non-standard table with no replacement: it is then an
+# unknown word, with no fix offered (for: English in real text, not the Old Irish form of ar).
+#
 # Reference: CO17 = Gramadach na Gaeilge: An Caighdeán Oifigiúil, 2017.
 
 # A preposition or conjunction fused with the copula (CO17 7.3.2, 7.3.3, Táblaí
@@ -237,3 +240,280 @@ léir	<A pl="n" gnt="n"><A pl="n" gnt="y" gnd="m">	teanglann.ie (FGB léir): the
 # misspelt (go soiléar, atá soiléar: all five in the ELRC sets); both stay, the adjective first,
 # as the fix takes the first.
 soiléar	=soiléir, siléar	FGB soiléar = siléar; soiléir first, the adjective it is in real text (ELRC sets)
+soláthróir	<N pl="n" gnt="n" gnd="m">	FGB (teanglann.ie/en/gram/soláthróir): soláthróir, m, 3rd declension, gen. soláthróra, pl. soláthróirí; standard (Liam, 2026-12-21)
+soláthróra	<N pl="n" gnt="y" gnd="m">	FGB (teanglann.ie/en/gram/soláthróir): soláthróir, m, 3rd declension, gen. soláthróra, pl. soláthróirí; standard (Liam, 2026-12-21); the form as the word list tags the same form of siopadóir
+soláthróirí	<N pl="y" gnt="n" gnd="m"><N pl="y" gnt="y" gnd="m">	FGB (teanglann.ie/en/gram/soláthróir): soláthróir, m, 3rd declension, gen. soláthróra, pl. soláthróirí; standard (Liam, 2026-12-21); the form as the word list tags the same form of siopadóir
+sholáthróir	<N pl="n" gnt="n" gnd="m">	FGB (teanglann.ie/en/gram/soláthróir): soláthróir, m, 3rd declension, gen. soláthróra, pl. soláthróirí; standard (Liam, 2026-12-21); the form as the word list tags the same form of siopadóir
+sholáthróra	<N pl="n" gnt="y" gnd="m">	FGB (teanglann.ie/en/gram/soláthróir): soláthróir, m, 3rd declension, gen. soláthróra, pl. soláthróirí; standard (Liam, 2026-12-21); the form as the word list tags the same form of siopadóir
+sholáthróirí	<N pl="y" gnt="n" gnd="m"><N pl="y" gnt="y" gnd="m">	FGB (teanglann.ie/en/gram/soláthróir): soláthróir, m, 3rd declension, gen. soláthróra, pl. soláthróirí; standard (Liam, 2026-12-21); the form as the word list tags the same form of siopadóir
+tsoláthróra	<N pl="n" gnt="y" gnd="m">	FGB (teanglann.ie/en/gram/soláthróir): soláthróir, m, 3rd declension, gen. soláthróra, pl. soláthróirí; standard (Liam, 2026-12-21); the form as the word list tags the same form of siopadóir
+éifeachtúlacht	<N pl="n" gnt="n" gnd="f">	focloir.ie (efficiency): éifeachtúlacht, fem3; standard (Liam, 2026-12-21: check focloir.ie when teanglann has nothing)
+éifeachtúlachta	<N pl="n" gnt="y" gnd="f">	focloir.ie (efficiency): éifeachtúlacht, fem3; standard (Liam, 2026-12-21: check focloir.ie when teanglann has nothing); the form tagged as the word list tags the same form of éifeachtacht
+héifeachtúlacht	<N pl="n" gnt="n" gnd="f" h="y">	focloir.ie (efficiency): éifeachtúlacht, fem3; standard (Liam, 2026-12-21: check focloir.ie when teanglann has nothing); the form tagged as the word list tags the same form of éifeachtacht
+héifeachtúlachta	<N pl="n" gnt="y" gnd="f" h="y">	focloir.ie (efficiency): éifeachtúlacht, fem3; standard (Liam, 2026-12-21: check focloir.ie when teanglann has nothing); the form tagged as the word list tags the same form of éifeachtacht
+n-éifeachtúlacht	<N pl="n" gnt="n" gnd="f">	focloir.ie (efficiency): éifeachtúlacht, fem3; standard (Liam, 2026-12-21: check focloir.ie when teanglann has nothing); the form tagged as the word list tags the same form of éifeachtacht
+n-éifeachtúlachta	<N pl="n" gnt="y" gnd="f">	focloir.ie (efficiency): éifeachtúlacht, fem3; standard (Liam, 2026-12-21: check focloir.ie when teanglann has nothing); the form tagged as the word list tags the same form of éifeachtacht
+d'éifeachtúlacht	<N pl="n" gnt="n" gnd="f">	focloir.ie (efficiency): éifeachtúlacht, fem3; standard (Liam, 2026-12-21: check focloir.ie when teanglann has nothing); the form tagged as the word list tags the same form of éifeachtacht
+d'éifeachtúlachta	<N pl="n" gnt="y" gnd="f">	focloir.ie (efficiency): éifeachtúlacht, fem3; standard (Liam, 2026-12-21: check focloir.ie when teanglann has nothing); the form tagged as the word list tags the same form of éifeachtacht
+m'éifeachtúlacht	<N pl="n" gnt="n" gnd="f">	focloir.ie (efficiency): éifeachtúlacht, fem3; standard (Liam, 2026-12-21: check focloir.ie when teanglann has nothing); the form tagged as the word list tags the same form of éifeachtacht
+m'éifeachtúlachta	<N pl="n" gnt="y" gnd="f">	focloir.ie (efficiency): éifeachtúlacht, fem3; standard (Liam, 2026-12-21: check focloir.ie when teanglann has nothing); the form tagged as the word list tags the same form of éifeachtacht
+b'éifeachtúlacht	<N pl="n" gnt="n" gnd="f">	focloir.ie (efficiency): éifeachtúlacht, fem3; standard (Liam, 2026-12-21: check focloir.ie when teanglann has nothing); the form tagged as the word list tags the same form of éifeachtacht
+struchtúrtha	<A pl="n" gnt="n"><A pl="n" gnt="y" gnd="f"><A pl="n" gnt="y" gnd="m"><A pl="y" gnt="n">	focloir.ie (structured): struchtúrtha, adj3; standard (Liam, 2026-12-21: focloir.ie when teanglann has nothing)
+intleachtúil	<A pl="n" gnt="n"><A pl="n" gnt="y" gnd="m">	focloir.ie (intellectual): intleachtúil, adj2; standard (Liam, 2026-12-21: focloir.ie when teanglann has nothing)
+intleachtúla	<A pl="n" gnt="y" gnd="f"><A pl="y" gnt="n">	focloir.ie (intellectual): intleachtúil, adj2; standard (Liam, 2026-12-21: focloir.ie when teanglann has nothing); tagged as the word list tags áitiúla
+fisiciúil	<A pl="n" gnt="n"><A pl="n" gnt="y" gnd="m">	focloir.ie (physical): fisiciúil, adj2; standard (Liam, 2026-12-21: focloir.ie when teanglann has nothing)
+fisiciúla	<A pl="n" gnt="y" gnd="f"><A pl="y" gnt="n">	focloir.ie (physical): fisiciúil, adj2; standard (Liam, 2026-12-21: focloir.ie when teanglann has nothing); tagged as the word list tags áitiúla
+fhisiciúil	<A pl="n" gnt="n"><A pl="n" gnt="y" gnd="m">	focloir.ie (physical): fisiciúil, adj2; standard (Liam, 2026-12-21: focloir.ie when teanglann has nothing); lenited, tagged as fisiciúil
+fhisiciúla	<A pl="n" gnt="y" gnd="f"><A pl="y" gnt="n">	focloir.ie (physical): fisiciúil, adj2; standard (Liam, 2026-12-21: focloir.ie when teanglann has nothing); lenited, tagged as fisiciúla
+treoraíocht	<N pl="n" gnt="n" gnd="f">	focloir.ie (guidance): treoraíocht, fem3; standard (Liam, 2026-12-21: focloir.ie when teanglann has nothing)
+treoraíochta	<N pl="n" gnt="y" gnd="f">	focloir.ie (guidance): treoraíocht, fem3; standard (Liam, 2026-12-21: focloir.ie when teanglann has nothing)
+threoraíocht	<N pl="n" gnt="n" gnd="f">	focloir.ie (guidance): treoraíocht, fem3; standard (Liam, 2026-12-21: focloir.ie when teanglann has nothing); lenited, tagged as treoraíocht
+threoraíochta	<N pl="n" gnt="y" gnd="f">	focloir.ie (guidance): treoraíocht, fem3; standard (Liam, 2026-12-21: focloir.ie when teanglann has nothing); lenited, tagged as treoraíochta
+inbhuanaitheacht	<N pl="n" gnt="n" gnd="f">	focloir.ie (sustainability): inbhuanaitheacht, fem3; standard (Liam, 2026-12-21: focloir.ie when teanglann has nothing)
+inbhuanaitheachta	<N pl="n" gnt="y" gnd="f">	focloir.ie (sustainability): inbhuanaitheacht, fem3; standard (Liam, 2026-12-21: focloir.ie when teanglann has nothing); the form tagged as the word list tags the same form of éifeachtacht
+hinbhuanaitheacht	<N pl="n" gnt="n" gnd="f" h="y">	focloir.ie (sustainability): inbhuanaitheacht, fem3; standard (Liam, 2026-12-21: focloir.ie when teanglann has nothing); the form tagged as the word list tags the same form of éifeachtacht
+hinbhuanaitheachta	<N pl="n" gnt="y" gnd="f" h="y">	focloir.ie (sustainability): inbhuanaitheacht, fem3; standard (Liam, 2026-12-21: focloir.ie when teanglann has nothing); the form tagged as the word list tags the same form of éifeachtacht
+n-inbhuanaitheacht	<N pl="n" gnt="n" gnd="f">	focloir.ie (sustainability): inbhuanaitheacht, fem3; standard (Liam, 2026-12-21: focloir.ie when teanglann has nothing); the form tagged as the word list tags the same form of éifeachtacht
+d'inbhuanaitheacht	<N pl="n" gnt="n" gnd="f">	focloir.ie (sustainability): inbhuanaitheacht, fem3; standard (Liam, 2026-12-21: focloir.ie when teanglann has nothing); the form tagged as the word list tags the same form of éifeachtacht
+dlítheanach	=dlíthiúil, dleathach	focloir.ie (legal): dlíthiúil (adj2) and dleathach (adj1), not dlítheanach; dlíthiúil first (Liam, 2026-12-21)
+dhlítheanach	=dhlíthiúil, dhleathach	focloir.ie (legal): dlíthiúil (adj2) and dleathach (adj1), not dlítheanach; dlíthiúil first (Liam, 2026-12-21)
+dlítheanacha	=dlíthiúla, dleathacha	focloir.ie (legal): dlíthiúil (adj2) and dleathach (adj1), not dlítheanach; dlíthiúil first (Liam, 2026-12-21)
+dhlítheanacha	=dhlíthiúla, dhleathacha	focloir.ie (legal): dlíthiúil (adj2) and dleathach (adj1), not dlítheanach; dlíthiúil first (Liam, 2026-12-21)
+suíomhanna	<N pl="y" gnt="n" gnd="m"><N pl="y" gnt="y" gnd="m">	FGB (teanglann.ie/en/gram/suíomh): suíomh, m1, gen. suímh, pl. suíomhanna (nominative and genitive)
+shuíomhanna	<N pl="y" gnt="n" gnd="m"><N pl="y" gnt="y" gnd="m">	FGB (teanglann.ie/en/gram/suíomh): suíomh, m1, gen. suímh, pl. suíomhanna (nominative and genitive); lenited, tagged as the word list tags shiopadóirí
+AED	<Y>	Liam (2026-12-21): the ISO 4217 currency codes are accepted as abbreviations only in all capitals (EUR, not eur or Eur), tagged as NATO is
+AFN	<Y>	Liam (2026-12-21): the ISO 4217 currency codes are accepted as abbreviations only in all capitals (EUR, not eur or Eur), tagged as NATO is
+ALL	<Y>	Liam (2026-12-21): the ISO 4217 currency codes are accepted as abbreviations only in all capitals (EUR, not eur or Eur), tagged as NATO is
+AMD	<Y>	Liam (2026-12-21): the ISO 4217 currency codes are accepted as abbreviations only in all capitals (EUR, not eur or Eur), tagged as NATO is
+ANG	<Y>	Liam (2026-12-21): the ISO 4217 currency codes are accepted as abbreviations only in all capitals (EUR, not eur or Eur), tagged as NATO is
+AOA	<Y>	Liam (2026-12-21): the ISO 4217 currency codes are accepted as abbreviations only in all capitals (EUR, not eur or Eur), tagged as NATO is
+ARS	<Y>	Liam (2026-12-21): the ISO 4217 currency codes are accepted as abbreviations only in all capitals (EUR, not eur or Eur), tagged as NATO is
+AUD	<Y>	Liam (2026-12-21): the ISO 4217 currency codes are accepted as abbreviations only in all capitals (EUR, not eur or Eur), tagged as NATO is
+AWG	<Y>	Liam (2026-12-21): the ISO 4217 currency codes are accepted as abbreviations only in all capitals (EUR, not eur or Eur), tagged as NATO is
+AZN	<Y>	Liam (2026-12-21): the ISO 4217 currency codes are accepted as abbreviations only in all capitals (EUR, not eur or Eur), tagged as NATO is
+BAM	<Y>	Liam (2026-12-21): the ISO 4217 currency codes are accepted as abbreviations only in all capitals (EUR, not eur or Eur), tagged as NATO is
+BBD	<Y>	Liam (2026-12-21): the ISO 4217 currency codes are accepted as abbreviations only in all capitals (EUR, not eur or Eur), tagged as NATO is
+BDT	<Y>	Liam (2026-12-21): the ISO 4217 currency codes are accepted as abbreviations only in all capitals (EUR, not eur or Eur), tagged as NATO is
+BGN	<Y>	Liam (2026-12-21): the ISO 4217 currency codes are accepted as abbreviations only in all capitals (EUR, not eur or Eur), tagged as NATO is
+BHD	<Y>	Liam (2026-12-21): the ISO 4217 currency codes are accepted as abbreviations only in all capitals (EUR, not eur or Eur), tagged as NATO is
+BIF	<Y>	Liam (2026-12-21): the ISO 4217 currency codes are accepted as abbreviations only in all capitals (EUR, not eur or Eur), tagged as NATO is
+BMD	<Y>	Liam (2026-12-21): the ISO 4217 currency codes are accepted as abbreviations only in all capitals (EUR, not eur or Eur), tagged as NATO is
+BND	<Y>	Liam (2026-12-21): the ISO 4217 currency codes are accepted as abbreviations only in all capitals (EUR, not eur or Eur), tagged as NATO is
+BOB	<Y>	Liam (2026-12-21): the ISO 4217 currency codes are accepted as abbreviations only in all capitals (EUR, not eur or Eur), tagged as NATO is
+BRL	<Y>	Liam (2026-12-21): the ISO 4217 currency codes are accepted as abbreviations only in all capitals (EUR, not eur or Eur), tagged as NATO is
+BSD	<Y>	Liam (2026-12-21): the ISO 4217 currency codes are accepted as abbreviations only in all capitals (EUR, not eur or Eur), tagged as NATO is
+BTN	<Y>	Liam (2026-12-21): the ISO 4217 currency codes are accepted as abbreviations only in all capitals (EUR, not eur or Eur), tagged as NATO is
+BWP	<Y>	Liam (2026-12-21): the ISO 4217 currency codes are accepted as abbreviations only in all capitals (EUR, not eur or Eur), tagged as NATO is
+BYN	<Y>	Liam (2026-12-21): the ISO 4217 currency codes are accepted as abbreviations only in all capitals (EUR, not eur or Eur), tagged as NATO is
+BZD	<Y>	Liam (2026-12-21): the ISO 4217 currency codes are accepted as abbreviations only in all capitals (EUR, not eur or Eur), tagged as NATO is
+CAD	<Y>	Liam (2026-12-21): the ISO 4217 currency codes are accepted as abbreviations only in all capitals (EUR, not eur or Eur), tagged as NATO is
+CDF	<Y>	Liam (2026-12-21): the ISO 4217 currency codes are accepted as abbreviations only in all capitals (EUR, not eur or Eur), tagged as NATO is
+CHF	<Y>	Liam (2026-12-21): the ISO 4217 currency codes are accepted as abbreviations only in all capitals (EUR, not eur or Eur), tagged as NATO is
+CLP	<Y>	Liam (2026-12-21): the ISO 4217 currency codes are accepted as abbreviations only in all capitals (EUR, not eur or Eur), tagged as NATO is
+CNY	<Y>	Liam (2026-12-21): the ISO 4217 currency codes are accepted as abbreviations only in all capitals (EUR, not eur or Eur), tagged as NATO is
+COP	<Y>	Liam (2026-12-21): the ISO 4217 currency codes are accepted as abbreviations only in all capitals (EUR, not eur or Eur), tagged as NATO is
+CRC	<Y>	Liam (2026-12-21): the ISO 4217 currency codes are accepted as abbreviations only in all capitals (EUR, not eur or Eur), tagged as NATO is
+CUP	<Y>	Liam (2026-12-21): the ISO 4217 currency codes are accepted as abbreviations only in all capitals (EUR, not eur or Eur), tagged as NATO is
+CVE	<Y>	Liam (2026-12-21): the ISO 4217 currency codes are accepted as abbreviations only in all capitals (EUR, not eur or Eur), tagged as NATO is
+CZK	<Y>	Liam (2026-12-21): the ISO 4217 currency codes are accepted as abbreviations only in all capitals (EUR, not eur or Eur), tagged as NATO is
+DJF	<Y>	Liam (2026-12-21): the ISO 4217 currency codes are accepted as abbreviations only in all capitals (EUR, not eur or Eur), tagged as NATO is
+DKK	<Y>	Liam (2026-12-21): the ISO 4217 currency codes are accepted as abbreviations only in all capitals (EUR, not eur or Eur), tagged as NATO is
+DOP	<Y>	Liam (2026-12-21): the ISO 4217 currency codes are accepted as abbreviations only in all capitals (EUR, not eur or Eur), tagged as NATO is
+DZD	<Y>	Liam (2026-12-21): the ISO 4217 currency codes are accepted as abbreviations only in all capitals (EUR, not eur or Eur), tagged as NATO is
+EGP	<Y>	Liam (2026-12-21): the ISO 4217 currency codes are accepted as abbreviations only in all capitals (EUR, not eur or Eur), tagged as NATO is
+ERN	<Y>	Liam (2026-12-21): the ISO 4217 currency codes are accepted as abbreviations only in all capitals (EUR, not eur or Eur), tagged as NATO is
+ETB	<Y>	Liam (2026-12-21): the ISO 4217 currency codes are accepted as abbreviations only in all capitals (EUR, not eur or Eur), tagged as NATO is
+EUR	<Y>	Liam (2026-12-21): the ISO 4217 currency codes are accepted as abbreviations only in all capitals (EUR, not eur or Eur), tagged as NATO is
+FJD	<Y>	Liam (2026-12-21): the ISO 4217 currency codes are accepted as abbreviations only in all capitals (EUR, not eur or Eur), tagged as NATO is
+FKP	<Y>	Liam (2026-12-21): the ISO 4217 currency codes are accepted as abbreviations only in all capitals (EUR, not eur or Eur), tagged as NATO is
+GBP	<Y>	Liam (2026-12-21): the ISO 4217 currency codes are accepted as abbreviations only in all capitals (EUR, not eur or Eur), tagged as NATO is
+GEL	<Y>	Liam (2026-12-21): the ISO 4217 currency codes are accepted as abbreviations only in all capitals (EUR, not eur or Eur), tagged as NATO is
+GHS	<Y>	Liam (2026-12-21): the ISO 4217 currency codes are accepted as abbreviations only in all capitals (EUR, not eur or Eur), tagged as NATO is
+GIP	<Y>	Liam (2026-12-21): the ISO 4217 currency codes are accepted as abbreviations only in all capitals (EUR, not eur or Eur), tagged as NATO is
+GMD	<Y>	Liam (2026-12-21): the ISO 4217 currency codes are accepted as abbreviations only in all capitals (EUR, not eur or Eur), tagged as NATO is
+GNF	<Y>	Liam (2026-12-21): the ISO 4217 currency codes are accepted as abbreviations only in all capitals (EUR, not eur or Eur), tagged as NATO is
+GTQ	<Y>	Liam (2026-12-21): the ISO 4217 currency codes are accepted as abbreviations only in all capitals (EUR, not eur or Eur), tagged as NATO is
+GYD	<Y>	Liam (2026-12-21): the ISO 4217 currency codes are accepted as abbreviations only in all capitals (EUR, not eur or Eur), tagged as NATO is
+HKD	<Y>	Liam (2026-12-21): the ISO 4217 currency codes are accepted as abbreviations only in all capitals (EUR, not eur or Eur), tagged as NATO is
+HNL	<Y>	Liam (2026-12-21): the ISO 4217 currency codes are accepted as abbreviations only in all capitals (EUR, not eur or Eur), tagged as NATO is
+HTG	<Y>	Liam (2026-12-21): the ISO 4217 currency codes are accepted as abbreviations only in all capitals (EUR, not eur or Eur), tagged as NATO is
+HUF	<Y>	Liam (2026-12-21): the ISO 4217 currency codes are accepted as abbreviations only in all capitals (EUR, not eur or Eur), tagged as NATO is
+IDR	<Y>	Liam (2026-12-21): the ISO 4217 currency codes are accepted as abbreviations only in all capitals (EUR, not eur or Eur), tagged as NATO is
+ILS	<Y>	Liam (2026-12-21): the ISO 4217 currency codes are accepted as abbreviations only in all capitals (EUR, not eur or Eur), tagged as NATO is
+INR	<Y>	Liam (2026-12-21): the ISO 4217 currency codes are accepted as abbreviations only in all capitals (EUR, not eur or Eur), tagged as NATO is
+IQD	<Y>	Liam (2026-12-21): the ISO 4217 currency codes are accepted as abbreviations only in all capitals (EUR, not eur or Eur), tagged as NATO is
+IRR	<Y>	Liam (2026-12-21): the ISO 4217 currency codes are accepted as abbreviations only in all capitals (EUR, not eur or Eur), tagged as NATO is
+ISK	<Y>	Liam (2026-12-21): the ISO 4217 currency codes are accepted as abbreviations only in all capitals (EUR, not eur or Eur), tagged as NATO is
+JMD	<Y>	Liam (2026-12-21): the ISO 4217 currency codes are accepted as abbreviations only in all capitals (EUR, not eur or Eur), tagged as NATO is
+JOD	<Y>	Liam (2026-12-21): the ISO 4217 currency codes are accepted as abbreviations only in all capitals (EUR, not eur or Eur), tagged as NATO is
+JPY	<Y>	Liam (2026-12-21): the ISO 4217 currency codes are accepted as abbreviations only in all capitals (EUR, not eur or Eur), tagged as NATO is
+KES	<Y>	Liam (2026-12-21): the ISO 4217 currency codes are accepted as abbreviations only in all capitals (EUR, not eur or Eur), tagged as NATO is
+KGS	<Y>	Liam (2026-12-21): the ISO 4217 currency codes are accepted as abbreviations only in all capitals (EUR, not eur or Eur), tagged as NATO is
+KHR	<Y>	Liam (2026-12-21): the ISO 4217 currency codes are accepted as abbreviations only in all capitals (EUR, not eur or Eur), tagged as NATO is
+KMF	<Y>	Liam (2026-12-21): the ISO 4217 currency codes are accepted as abbreviations only in all capitals (EUR, not eur or Eur), tagged as NATO is
+KPW	<Y>	Liam (2026-12-21): the ISO 4217 currency codes are accepted as abbreviations only in all capitals (EUR, not eur or Eur), tagged as NATO is
+KRW	<Y>	Liam (2026-12-21): the ISO 4217 currency codes are accepted as abbreviations only in all capitals (EUR, not eur or Eur), tagged as NATO is
+KWD	<Y>	Liam (2026-12-21): the ISO 4217 currency codes are accepted as abbreviations only in all capitals (EUR, not eur or Eur), tagged as NATO is
+KYD	<Y>	Liam (2026-12-21): the ISO 4217 currency codes are accepted as abbreviations only in all capitals (EUR, not eur or Eur), tagged as NATO is
+KZT	<Y>	Liam (2026-12-21): the ISO 4217 currency codes are accepted as abbreviations only in all capitals (EUR, not eur or Eur), tagged as NATO is
+LAK	<Y>	Liam (2026-12-21): the ISO 4217 currency codes are accepted as abbreviations only in all capitals (EUR, not eur or Eur), tagged as NATO is
+LBP	<Y>	Liam (2026-12-21): the ISO 4217 currency codes are accepted as abbreviations only in all capitals (EUR, not eur or Eur), tagged as NATO is
+LKR	<Y>	Liam (2026-12-21): the ISO 4217 currency codes are accepted as abbreviations only in all capitals (EUR, not eur or Eur), tagged as NATO is
+LRD	<Y>	Liam (2026-12-21): the ISO 4217 currency codes are accepted as abbreviations only in all capitals (EUR, not eur or Eur), tagged as NATO is
+LSL	<Y>	Liam (2026-12-21): the ISO 4217 currency codes are accepted as abbreviations only in all capitals (EUR, not eur or Eur), tagged as NATO is
+LYD	<Y>	Liam (2026-12-21): the ISO 4217 currency codes are accepted as abbreviations only in all capitals (EUR, not eur or Eur), tagged as NATO is
+MAD	<Y>	Liam (2026-12-21): the ISO 4217 currency codes are accepted as abbreviations only in all capitals (EUR, not eur or Eur), tagged as NATO is
+MDL	<Y>	Liam (2026-12-21): the ISO 4217 currency codes are accepted as abbreviations only in all capitals (EUR, not eur or Eur), tagged as NATO is
+MGA	<Y>	Liam (2026-12-21): the ISO 4217 currency codes are accepted as abbreviations only in all capitals (EUR, not eur or Eur), tagged as NATO is
+MKD	<Y>	Liam (2026-12-21): the ISO 4217 currency codes are accepted as abbreviations only in all capitals (EUR, not eur or Eur), tagged as NATO is
+MMK	<Y>	Liam (2026-12-21): the ISO 4217 currency codes are accepted as abbreviations only in all capitals (EUR, not eur or Eur), tagged as NATO is
+MNT	<Y>	Liam (2026-12-21): the ISO 4217 currency codes are accepted as abbreviations only in all capitals (EUR, not eur or Eur), tagged as NATO is
+MOP	<Y>	Liam (2026-12-21): the ISO 4217 currency codes are accepted as abbreviations only in all capitals (EUR, not eur or Eur), tagged as NATO is
+MRU	<Y>	Liam (2026-12-21): the ISO 4217 currency codes are accepted as abbreviations only in all capitals (EUR, not eur or Eur), tagged as NATO is
+MUR	<Y>	Liam (2026-12-21): the ISO 4217 currency codes are accepted as abbreviations only in all capitals (EUR, not eur or Eur), tagged as NATO is
+MVR	<Y>	Liam (2026-12-21): the ISO 4217 currency codes are accepted as abbreviations only in all capitals (EUR, not eur or Eur), tagged as NATO is
+MWK	<Y>	Liam (2026-12-21): the ISO 4217 currency codes are accepted as abbreviations only in all capitals (EUR, not eur or Eur), tagged as NATO is
+MXN	<Y>	Liam (2026-12-21): the ISO 4217 currency codes are accepted as abbreviations only in all capitals (EUR, not eur or Eur), tagged as NATO is
+MYR	<Y>	Liam (2026-12-21): the ISO 4217 currency codes are accepted as abbreviations only in all capitals (EUR, not eur or Eur), tagged as NATO is
+MZN	<Y>	Liam (2026-12-21): the ISO 4217 currency codes are accepted as abbreviations only in all capitals (EUR, not eur or Eur), tagged as NATO is
+NAD	<Y>	Liam (2026-12-21): the ISO 4217 currency codes are accepted as abbreviations only in all capitals (EUR, not eur or Eur), tagged as NATO is
+NGN	<Y>	Liam (2026-12-21): the ISO 4217 currency codes are accepted as abbreviations only in all capitals (EUR, not eur or Eur), tagged as NATO is
+NIO	<Y>	Liam (2026-12-21): the ISO 4217 currency codes are accepted as abbreviations only in all capitals (EUR, not eur or Eur), tagged as NATO is
+NOK	<Y>	Liam (2026-12-21): the ISO 4217 currency codes are accepted as abbreviations only in all capitals (EUR, not eur or Eur), tagged as NATO is
+NPR	<Y>	Liam (2026-12-21): the ISO 4217 currency codes are accepted as abbreviations only in all capitals (EUR, not eur or Eur), tagged as NATO is
+NZD	<Y>	Liam (2026-12-21): the ISO 4217 currency codes are accepted as abbreviations only in all capitals (EUR, not eur or Eur), tagged as NATO is
+OMR	<Y>	Liam (2026-12-21): the ISO 4217 currency codes are accepted as abbreviations only in all capitals (EUR, not eur or Eur), tagged as NATO is
+PAB	<Y>	Liam (2026-12-21): the ISO 4217 currency codes are accepted as abbreviations only in all capitals (EUR, not eur or Eur), tagged as NATO is
+PEN	<Y>	Liam (2026-12-21): the ISO 4217 currency codes are accepted as abbreviations only in all capitals (EUR, not eur or Eur), tagged as NATO is
+PGK	<Y>	Liam (2026-12-21): the ISO 4217 currency codes are accepted as abbreviations only in all capitals (EUR, not eur or Eur), tagged as NATO is
+PHP	<Y>	Liam (2026-12-21): the ISO 4217 currency codes are accepted as abbreviations only in all capitals (EUR, not eur or Eur), tagged as NATO is
+PKR	<Y>	Liam (2026-12-21): the ISO 4217 currency codes are accepted as abbreviations only in all capitals (EUR, not eur or Eur), tagged as NATO is
+PLN	<Y>	Liam (2026-12-21): the ISO 4217 currency codes are accepted as abbreviations only in all capitals (EUR, not eur or Eur), tagged as NATO is
+PYG	<Y>	Liam (2026-12-21): the ISO 4217 currency codes are accepted as abbreviations only in all capitals (EUR, not eur or Eur), tagged as NATO is
+QAR	<Y>	Liam (2026-12-21): the ISO 4217 currency codes are accepted as abbreviations only in all capitals (EUR, not eur or Eur), tagged as NATO is
+RON	<Y>	Liam (2026-12-21): the ISO 4217 currency codes are accepted as abbreviations only in all capitals (EUR, not eur or Eur), tagged as NATO is
+RSD	<Y>	Liam (2026-12-21): the ISO 4217 currency codes are accepted as abbreviations only in all capitals (EUR, not eur or Eur), tagged as NATO is
+RUB	<Y>	Liam (2026-12-21): the ISO 4217 currency codes are accepted as abbreviations only in all capitals (EUR, not eur or Eur), tagged as NATO is
+RWF	<Y>	Liam (2026-12-21): the ISO 4217 currency codes are accepted as abbreviations only in all capitals (EUR, not eur or Eur), tagged as NATO is
+SAR	<Y>	Liam (2026-12-21): the ISO 4217 currency codes are accepted as abbreviations only in all capitals (EUR, not eur or Eur), tagged as NATO is
+SBD	<Y>	Liam (2026-12-21): the ISO 4217 currency codes are accepted as abbreviations only in all capitals (EUR, not eur or Eur), tagged as NATO is
+SCR	<Y>	Liam (2026-12-21): the ISO 4217 currency codes are accepted as abbreviations only in all capitals (EUR, not eur or Eur), tagged as NATO is
+SDG	<Y>	Liam (2026-12-21): the ISO 4217 currency codes are accepted as abbreviations only in all capitals (EUR, not eur or Eur), tagged as NATO is
+SEK	<Y>	Liam (2026-12-21): the ISO 4217 currency codes are accepted as abbreviations only in all capitals (EUR, not eur or Eur), tagged as NATO is
+SGD	<Y>	Liam (2026-12-21): the ISO 4217 currency codes are accepted as abbreviations only in all capitals (EUR, not eur or Eur), tagged as NATO is
+SHP	<Y>	Liam (2026-12-21): the ISO 4217 currency codes are accepted as abbreviations only in all capitals (EUR, not eur or Eur), tagged as NATO is
+SLE	<Y>	Liam (2026-12-21): the ISO 4217 currency codes are accepted as abbreviations only in all capitals (EUR, not eur or Eur), tagged as NATO is
+SOS	<Y>	Liam (2026-12-21): the ISO 4217 currency codes are accepted as abbreviations only in all capitals (EUR, not eur or Eur), tagged as NATO is
+SRD	<Y>	Liam (2026-12-21): the ISO 4217 currency codes are accepted as abbreviations only in all capitals (EUR, not eur or Eur), tagged as NATO is
+SSP	<Y>	Liam (2026-12-21): the ISO 4217 currency codes are accepted as abbreviations only in all capitals (EUR, not eur or Eur), tagged as NATO is
+STN	<Y>	Liam (2026-12-21): the ISO 4217 currency codes are accepted as abbreviations only in all capitals (EUR, not eur or Eur), tagged as NATO is
+SVC	<Y>	Liam (2026-12-21): the ISO 4217 currency codes are accepted as abbreviations only in all capitals (EUR, not eur or Eur), tagged as NATO is
+SYP	<Y>	Liam (2026-12-21): the ISO 4217 currency codes are accepted as abbreviations only in all capitals (EUR, not eur or Eur), tagged as NATO is
+SZL	<Y>	Liam (2026-12-21): the ISO 4217 currency codes are accepted as abbreviations only in all capitals (EUR, not eur or Eur), tagged as NATO is
+THB	<Y>	Liam (2026-12-21): the ISO 4217 currency codes are accepted as abbreviations only in all capitals (EUR, not eur or Eur), tagged as NATO is
+TJS	<Y>	Liam (2026-12-21): the ISO 4217 currency codes are accepted as abbreviations only in all capitals (EUR, not eur or Eur), tagged as NATO is
+TMT	<Y>	Liam (2026-12-21): the ISO 4217 currency codes are accepted as abbreviations only in all capitals (EUR, not eur or Eur), tagged as NATO is
+TND	<Y>	Liam (2026-12-21): the ISO 4217 currency codes are accepted as abbreviations only in all capitals (EUR, not eur or Eur), tagged as NATO is
+TOP	<Y>	Liam (2026-12-21): the ISO 4217 currency codes are accepted as abbreviations only in all capitals (EUR, not eur or Eur), tagged as NATO is
+TRY	<Y>	Liam (2026-12-21): the ISO 4217 currency codes are accepted as abbreviations only in all capitals (EUR, not eur or Eur), tagged as NATO is
+TTD	<Y>	Liam (2026-12-21): the ISO 4217 currency codes are accepted as abbreviations only in all capitals (EUR, not eur or Eur), tagged as NATO is
+TWD	<Y>	Liam (2026-12-21): the ISO 4217 currency codes are accepted as abbreviations only in all capitals (EUR, not eur or Eur), tagged as NATO is
+TZS	<Y>	Liam (2026-12-21): the ISO 4217 currency codes are accepted as abbreviations only in all capitals (EUR, not eur or Eur), tagged as NATO is
+UAH	<Y>	Liam (2026-12-21): the ISO 4217 currency codes are accepted as abbreviations only in all capitals (EUR, not eur or Eur), tagged as NATO is
+UGX	<Y>	Liam (2026-12-21): the ISO 4217 currency codes are accepted as abbreviations only in all capitals (EUR, not eur or Eur), tagged as NATO is
+USD	<Y>	Liam (2026-12-21): the ISO 4217 currency codes are accepted as abbreviations only in all capitals (EUR, not eur or Eur), tagged as NATO is
+UYU	<Y>	Liam (2026-12-21): the ISO 4217 currency codes are accepted as abbreviations only in all capitals (EUR, not eur or Eur), tagged as NATO is
+UZS	<Y>	Liam (2026-12-21): the ISO 4217 currency codes are accepted as abbreviations only in all capitals (EUR, not eur or Eur), tagged as NATO is
+VES	<Y>	Liam (2026-12-21): the ISO 4217 currency codes are accepted as abbreviations only in all capitals (EUR, not eur or Eur), tagged as NATO is
+VND	<Y>	Liam (2026-12-21): the ISO 4217 currency codes are accepted as abbreviations only in all capitals (EUR, not eur or Eur), tagged as NATO is
+VUV	<Y>	Liam (2026-12-21): the ISO 4217 currency codes are accepted as abbreviations only in all capitals (EUR, not eur or Eur), tagged as NATO is
+WST	<Y>	Liam (2026-12-21): the ISO 4217 currency codes are accepted as abbreviations only in all capitals (EUR, not eur or Eur), tagged as NATO is
+XAF	<Y>	Liam (2026-12-21): the ISO 4217 currency codes are accepted as abbreviations only in all capitals (EUR, not eur or Eur), tagged as NATO is
+XCD	<Y>	Liam (2026-12-21): the ISO 4217 currency codes are accepted as abbreviations only in all capitals (EUR, not eur or Eur), tagged as NATO is
+XOF	<Y>	Liam (2026-12-21): the ISO 4217 currency codes are accepted as abbreviations only in all capitals (EUR, not eur or Eur), tagged as NATO is
+XPF	<Y>	Liam (2026-12-21): the ISO 4217 currency codes are accepted as abbreviations only in all capitals (EUR, not eur or Eur), tagged as NATO is
+YER	<Y>	Liam (2026-12-21): the ISO 4217 currency codes are accepted as abbreviations only in all capitals (EUR, not eur or Eur), tagged as NATO is
+ZAR	<Y>	Liam (2026-12-21): the ISO 4217 currency codes are accepted as abbreviations only in all capitals (EUR, not eur or Eur), tagged as NATO is
+ZMW	<Y>	Liam (2026-12-21): the ISO 4217 currency codes are accepted as abbreviations only in all capitals (EUR, not eur or Eur), tagged as NATO is
+ZWL	<Y>	Liam (2026-12-21): the ISO 4217 currency codes are accepted as abbreviations only in all capitals (EUR, not eur or Eur), tagged as NATO is
+
+armtha	<A pl="n" gnt="n"><A pl="n" gnt="y" gnd="f"><A pl="n" gnt="y" gnd="m"><A pl="y" gnt="n">	FGB (teanglann.ie/en/fgb/armtha): armtha, var. pp. of armáil; accepted (Liam, 2026-12-21)
+harmtha	<A pl="n" gnt="n"><A pl="n" gnt="y" gnd="f"><A pl="n" gnt="y" gnd="m"><A pl="y" gnt="n">	FGB (teanglann.ie/en/fgb/armtha): armtha, var. pp. of armáil; accepted (Liam, 2026-12-21); the form tagged as armáilte is
+b'armtha	<A pl="n" gnt="n"><A pl="n" gnt="y" gnd="f"><A pl="n" gnt="y" gnd="m"><A pl="y" gnt="n">	FGB (teanglann.ie/en/fgb/armtha): armtha, var. pp. of armáil; accepted (Liam, 2026-12-21); the form tagged as armáilte is
+líomhnaithe	<A pl="n" gnt="n"><A pl="n" gnt="y" gnd="f"><A pl="n" gnt="y" gnd="m"><A pl="y" gnt="n">	Liam (2026-12-21): líomhnaithe accepted as an adjective (no dictionary lists it; focloir.ie/ga and teanglann have no entry); tagged as líomhanta
+sceidealaithe	<N pl="n" gnt="y" gnd="m"><A pl="n" gnt="n"><A pl="n" gnt="y" gnd="f"><A pl="n" gnt="y" gnd="m"><A pl="y" gnt="n">	Liam (2026-12-21): teanglann.ie/ga/gram/sceidealaigh gives the verbal adjective sceidealaithe (verbal noun sceidealú); tagged as líomhanta
+
+neamhchomhlíonadh	<N pl="n" gnt="n" gnd="m">	CO17 2.1.7, 10.2.12: neamh + chomhlíonadh, tagged as the word list tags neamh-chomhlíonadh
+neamhchomhlíonta	<N pl="n" gnt="y" gnd="m">	CO17 2.1.7, 10.2.12: neamh + chomhlíonta (genitive), tagged as the word list tags neamh-chomhlíonta
+neamh-chomhlíonadh	=neamhchomhlíonadh	CO17 2.1.7 and 10.2.12: neamh- takes no hyphen before a consonant and lenites the root (neamh + chomhlíonadh); the hyphenated form is not one of the cases (a)-(f) (Liam, 2026-12-21)
+neamh-chomhlíonta	=neamhchomhlíonta	CO17 2.1.7 and 10.2.12: neamh- takes no hyphen before a consonant and lenites the root (neamh + chomhlíonadh); the hyphenated form is not one of the cases (a)-(f) (Liam, 2026-12-21)
+neamh-aire	=neamhaire	CO17 2.1.7 (a)-(f) do not license a hyphen after neamh- before a vowel; CO17 writes neamhaird, neamhionannas, neamhaiceanta, neamhní (Liam, 2026-12-21)
+neamh-aireach	=neamhaireach	CO17 2.1.7 (a)-(f) do not license a hyphen after neamh- before a vowel; CO17 writes neamhaird, neamhionannas, neamhaiceanta, neamhní (Liam, 2026-12-21)
+neamh-aistear	=neamhaistear	CO17 2.1.7 (a)-(f) do not license a hyphen after neamh- before a vowel; CO17 writes neamhaird, neamhionannas, neamhaiceanta, neamhní (Liam, 2026-12-21)
+neamh-amhrasach	=neamhamhrasach	CO17 2.1.7 (a)-(f) do not license a hyphen after neamh- before a vowel; CO17 writes neamhaird, neamhionannas, neamhaiceanta, neamhní (Liam, 2026-12-21)
+neamh-aireacha	=neamhaireacha	CO17 2.1.7 (a)-(f) do not license a hyphen after neamh- before a vowel; CO17 writes neamhaird, neamhionannas, neamhaiceanta, neamhní (Liam, 2026-12-21)
+neamh-airigh	=neamhairigh	CO17 2.1.7 (a)-(f) do not license a hyphen after neamh- before a vowel; CO17 writes neamhaird, neamhionannas, neamhaiceanta, neamhní (Liam, 2026-12-21)
+neamh-airí	=neamhairí	CO17 2.1.7 (a)-(f) do not license a hyphen after neamh- before a vowel; CO17 writes neamhaird, neamhionannas, neamhaiceanta, neamhní (Liam, 2026-12-21)
+neamh-aistearach	=neamhaistearach	CO17 2.1.7 (a)-(f) do not license a hyphen after neamh- before a vowel; CO17 writes neamhaird, neamhionannas, neamhaiceanta, neamhní (Liam, 2026-12-21)
+neamh-aistearacha	=neamhaistearacha	CO17 2.1.7 (a)-(f) do not license a hyphen after neamh- before a vowel; CO17 writes neamhaird, neamhionannas, neamhaiceanta, neamhní (Liam, 2026-12-21)
+neamh-aistearaigh	=neamhaistearaigh	CO17 2.1.7 (a)-(f) do not license a hyphen after neamh- before a vowel; CO17 writes neamhaird, neamhionannas, neamhaiceanta, neamhní (Liam, 2026-12-21)
+neamh-aistearaí	=neamhaistearaí	CO17 2.1.7 (a)-(f) do not license a hyphen after neamh- before a vowel; CO17 writes neamhaird, neamhionannas, neamhaiceanta, neamhní (Liam, 2026-12-21)
+neamh-aistir	=neamhaistir	CO17 2.1.7 (a)-(f) do not license a hyphen after neamh- before a vowel; CO17 writes neamhaird, neamhionannas, neamhaiceanta, neamhní (Liam, 2026-12-21)
+neamh-aistreach	=neamhaistreach	CO17 2.1.7 (a)-(f) do not license a hyphen after neamh- before a vowel; CO17 writes neamhaird, neamhionannas, neamhaiceanta, neamhní (Liam, 2026-12-21)
+neamh-aistreacha	=neamhaistreacha	CO17 2.1.7 (a)-(f) do not license a hyphen after neamh- before a vowel; CO17 writes neamhaird, neamhionannas, neamhaiceanta, neamhní (Liam, 2026-12-21)
+neamh-aistrigh	=neamhaistrigh	CO17 2.1.7 (a)-(f) do not license a hyphen after neamh- before a vowel; CO17 writes neamhaird, neamhionannas, neamhaiceanta, neamhní (Liam, 2026-12-21)
+neamh-aistrí	=neamhaistrí	CO17 2.1.7 (a)-(f) do not license a hyphen after neamh- before a vowel; CO17 writes neamhaird, neamhionannas, neamhaiceanta, neamhní (Liam, 2026-12-21)
+neamh-altach	=neamhaltach	CO17 2.1.7 (a)-(f) do not license a hyphen after neamh- before a vowel; CO17 writes neamhaird, neamhionannas, neamhaiceanta, neamhní (Liam, 2026-12-21)
+neamh-altacha	=neamhaltacha	CO17 2.1.7 (a)-(f) do not license a hyphen after neamh- before a vowel; CO17 writes neamhaird, neamhionannas, neamhaiceanta, neamhní (Liam, 2026-12-21)
+neamh-altaigh	=neamhaltaigh	CO17 2.1.7 (a)-(f) do not license a hyphen after neamh- before a vowel; CO17 writes neamhaird, neamhionannas, neamhaiceanta, neamhní (Liam, 2026-12-21)
+neamh-altaí	=neamhaltaí	CO17 2.1.7 (a)-(f) do not license a hyphen after neamh- before a vowel; CO17 writes neamhaird, neamhionannas, neamhaiceanta, neamhní (Liam, 2026-12-21)
+neamh-amhrasacha	=neamhamhrasacha	CO17 2.1.7 (a)-(f) do not license a hyphen after neamh- before a vowel; CO17 writes neamhaird, neamhionannas, neamhaiceanta, neamhní (Liam, 2026-12-21)
+neamh-amhrasaigh	=neamhamhrasaigh	CO17 2.1.7 (a)-(f) do not license a hyphen after neamh- before a vowel; CO17 writes neamhaird, neamhionannas, neamhaiceanta, neamhní (Liam, 2026-12-21)
+neamh-amhrasaí	=neamhamhrasaí	CO17 2.1.7 (a)-(f) do not license a hyphen after neamh- before a vowel; CO17 writes neamhaird, neamhionannas, neamhaiceanta, neamhní (Liam, 2026-12-21)
+neamh-idirdhealaitheach	=neamhidirdhealaitheach	CO17 2.1.7 (a)-(f) do not license a hyphen after neamh- before a vowel; CO17 writes neamhaird, neamhionannas, neamhaiceanta, neamhní (Liam, 2026-12-21)
+neamh-idirdhealaitheacha	=neamhidirdhealaitheacha	CO17 2.1.7 (a)-(f) do not license a hyphen after neamh- before a vowel; CO17 writes neamhaird, neamhionannas, neamhaiceanta, neamhní (Liam, 2026-12-21)
+neamh-idirdhealaithigh	=neamhidirdhealaithigh	CO17 2.1.7 (a)-(f) do not license a hyphen after neamh- before a vowel; CO17 writes neamhaird, neamhionannas, neamhaiceanta, neamhní (Liam, 2026-12-21)
+neamh-idirdhealaithí	=neamhidirdhealaithí	CO17 2.1.7 (a)-(f) do not license a hyphen after neamh- before a vowel; CO17 writes neamhaird, neamhionannas, neamhaiceanta, neamhní (Liam, 2026-12-21)
+neamh-incháilithe	=neamhincháilithe	CO17 2.1.7 (a)-(f) do not license a hyphen after neamh- before a vowel; CO17 writes neamhaird, neamhionannas, neamhaiceanta, neamhní (Liam, 2026-12-21)
+neamh-inchúlghairthe	=neamhinchúlghairthe	CO17 2.1.7 (a)-(f) do not license a hyphen after neamh- before a vowel; CO17 writes neamhaird, neamhionannas, neamhaiceanta, neamhní (Liam, 2026-12-21)
+sceidealú	<N pl="n" gnt="n" gnd="m"><N pl="n" gnt="y" gnd="m">	Liam (2026-12-21): teanglann.ie/ga/gram/sceidealaigh and focloir.ie/ga give sceidealú as the verbal noun of sceidealaigh; tagged as the word list tags scrúdú
+sceidealadh	=sceidealú	Liam (2026-12-21): sceidealú is the verbal noun (teanglann.ie/ga/gram/sceidealaigh); sceidealadh is the old form
+foirmeálta	<A pl="n" gnt="n"><A pl="n" gnt="y" gnd="f"><A pl="n" gnt="y" gnd="m"><A pl="y" gnt="n">	FGB (teanglann.ie/ga/gram/foirmeálta) and focloir.ie (foirmeálta, adj3; an equivalent of formal): foirmeálta, 3rd declension
+fhoirmeálta	<A pl="n" gnt="n"><A pl="n" gnt="y" gnd="f"><A pl="n" gnt="y" gnd="m"><A pl="y" gnt="n">	FGB (teanglann.ie/ga/gram/foirmeálta) and focloir.ie (foirmeálta, adj3; an equivalent of formal): foirmeálta, 3rd declension; lenited, tagged as foirmeálta
+dearbhóir	<N pl="n" gnt="n" gnd="m">	FGB (teanglann.ie/ga/gram/dearbhóir): dearbhóir, m3, gen. dearbhóra, pl. dearbhóirí (nom. and gen.)
+dearbhóra	<N pl="n" gnt="y" gnd="m">	FGB (teanglann.ie/ga/gram/dearbhóir): dearbhóir, m3, gen. dearbhóra, pl. dearbhóirí (nom. and gen.)
+dearbhóirí	<N pl="y" gnt="n" gnd="m"><N pl="y" gnt="y" gnd="m">	FGB (teanglann.ie/ga/gram/dearbhóir): dearbhóir, m3, gen. dearbhóra, pl. dearbhóirí (nom. and gen.)
+dhearbhóir	<N pl="n" gnt="n" gnd="m">	FGB (teanglann.ie/ga/gram/dearbhóir): dearbhóir, m3, gen. dearbhóra, pl. dearbhóirí (nom. and gen.); lenited, tagged as the word list tags siopadóir/shiopadóir
+dhearbhóra	<N pl="n" gnt="y" gnd="m">	FGB (teanglann.ie/ga/gram/dearbhóir): dearbhóir, m3, gen. dearbhóra, pl. dearbhóirí (nom. and gen.); lenited
+dhearbhóirí	<N pl="y" gnt="n" gnd="m"><N pl="y" gnt="y" gnd="m">	FGB (teanglann.ie/ga/gram/dearbhóir): dearbhóir, m3, gen. dearbhóra, pl. dearbhóirí (nom. and gen.); lenited
+ndearbhóir	<N pl="n" gnt="n" gnd="m">	FGB (teanglann.ie/ga/gram/dearbhóir): dearbhóir, m3, gen. dearbhóra, pl. dearbhóirí (nom. and gen.); eclipsed
+ndearbhóirí	<N pl="y" gnt="n" gnd="m"><N pl="y" gnt="y" gnd="m">	FGB (teanglann.ie/ga/gram/dearbhóir): dearbhóir, m3, gen. dearbhóra, pl. dearbhóirí (nom. and gen.); eclipsed
+uilig	<R><A pl="n" gnt="n">	FGB (teanglann.ie, Liam 2026-12-21): uilig = uile 2, 4(a), the adjective and adverb senses of uile
+iarrthach	<A pl="n" gnt="n">	FGB (teanglann.ie/en/fgb/iarrthach, Liam 2026-12-21): iarratach, a1, "asking, petitioning", variant iarr(a)thach; the nominative singular only, as the entry gives no other form
+uisceach	<A pl="n" gnt="n">	FGB (teanglann.ie/en/fgb/uisceach, Liam 2026-12-21): uisceach, a1, = uisciúil; the nominative singular only, as the entry gives no other form
+inchánach	<A pl="n" gnt="n">	Liam (2026-12-21): in- + cánach (cánach is an alternate of cáin, f); a compound adjective "taxable", not a participle of cáin
+inchánacha	<A pl="y" gnt="n">	Liam (2026-12-21): in- + cánach (cánach is an alternate of cáin, f); a compound adjective "taxable", not a participle of cáin; the plural, formed as the regular plural of an adjective in -ach
+for	=	Liam (2026-12-21): for is English in real text; the Old Irish form (ar) is not offered as a fix
+aontachas	<N pl="n" gnt="n" gnd="m">	FGB (teanglann.ie/ga/gram/aontachas): aontachas, m1, gen. aontachais; no plural shown, so none tagged
+aontachais	<N pl="n" gnt="y" gnd="m">	FGB (teanglann.ie/ga/gram/aontachas): aontachas, m1, gen. aontachais; no plural shown, so none tagged
+Bealarúis	<N pl="n" gnt="n" gnd="f">	focloir.ie (Belarus): an Bhealarúis, fem2, "príomhchathair na Bealarúise"; Bílearúis is the old form (Liam, 2026-12-21)
+Bealarúise	<N pl="n" gnt="y" gnd="f">	focloir.ie (Belarus): an Bhealarúis, fem2, "príomhchathair na Bealarúise"; Bílearúis is the old form (Liam, 2026-12-21); the form tagged as the word list tags the same form of Bílearúis
+Bhealarúis	<N pl="n" gnt="n" gnd="f">	focloir.ie (Belarus): an Bhealarúis, fem2, "príomhchathair na Bealarúise"; Bílearúis is the old form (Liam, 2026-12-21); the form tagged as the word list tags the same form of Bílearúis
+Bhealarúise	<N pl="n" gnt="y" gnd="f">	focloir.ie (Belarus): an Bhealarúis, fem2, "príomhchathair na Bealarúise"; Bílearúis is the old form (Liam, 2026-12-21); the form tagged as the word list tags the same form of Bílearúis
+mBealarúis	<N pl="n" gnt="n" gnd="f">	focloir.ie (Belarus): an Bhealarúis, fem2, "príomhchathair na Bealarúise"; Bílearúis is the old form (Liam, 2026-12-21); the form tagged as the word list tags the same form of Bílearúis
+mBealarúise	<N pl="n" gnt="y" gnd="f">	focloir.ie (Belarus): an Bhealarúis, fem2, "príomhchathair na Bealarúise"; Bílearúis is the old form (Liam, 2026-12-21); the form tagged as the word list tags the same form of Bílearúis
+Bílearúis	=Bealarúis	Liam (2026-12-21): Bílearúis is the old form; focloir.ie (Belarus) gives an Bhealarúis, na Bealarúise
+Bílearúise	=Bealarúise	Liam (2026-12-21): Bílearúis is the old form; focloir.ie (Belarus) gives an Bhealarúis, na Bealarúise
+Bhílearúis	=Bhealarúis	Liam (2026-12-21): Bílearúis is the old form; focloir.ie (Belarus) gives an Bhealarúis, na Bealarúise
+Bhílearúise	=Bhealarúise	Liam (2026-12-21): Bílearúis is the old form; focloir.ie (Belarus) gives an Bhealarúis, na Bealarúise
+mBílearúis	=mBealarúis	Liam (2026-12-21): Bílearúis is the old form; focloir.ie (Belarus) gives an Bhealarúis, na Bealarúise
+mBílearúise	=mBealarúise	Liam (2026-12-21): Bílearúis is the old form; focloir.ie (Belarus) gives an Bhealarúis, na Bealarúise
+bairr	<N pl="n" gnt="y" gnd="m"><N pl="y" gnt="n" gnd="m">	Liam (2026-12-21): also the nominative plural of barr, crop (Sentence Bank: na bairr a chur); focloir.ie (crop) gives barr masc1, first declension; FGB barr1 gives npl. barra
+bhairr	<N pl="n" gnt="y" gnd="m"><N pl="y" gnt="n" gnd="m">	Liam (2026-12-21): also the nominative plural of barr, crop (Sentence Bank: na bairr a chur); focloir.ie (crop) gives barr masc1, first declension; FGB barr1 gives npl. barra; tagged as the word list tags fhir
+mbairr	<N pl="n" gnt="y" gnd="m"><N pl="y" gnt="n" gnd="m">	Liam (2026-12-21): also the nominative plural of barr, crop (Sentence Bank: na bairr a chur); focloir.ie (crop) gives barr masc1, first declension; FGB barr1 gives npl. barra; tagged as the word list tags bhfir
+bomaite	<N pl="n" gnt="n" gnd="m"><N pl="n" gnt="y" gnd="m">	FGB: "bomaite, m. = nóiméad." (eile.json: non-standard for nóiméad)
+bomaití	<N pl="y" gnt="n" gnd="m"><N pl="y" gnt="y" gnd="m">	FGB: "bomaite, m. = nóiméad." plural, as the grammar database gives it; (eile.json: non-standard for nóiméad)
+bhomaite	<N pl="n" gnt="n" gnd="m"><N pl="n" gnt="y" gnd="m">	FGB: "bomaite, m. = nóiméad." lenited; (eile.json: non-standard for nóiméad)
+bhomaití	<N pl="y" gnt="n" gnd="m"><N pl="y" gnt="y" gnd="m">	FGB: "bomaite, m. = nóiméad." lenited plural; (eile.json: non-standard for nóiméad)
+mbomaite	<N pl="n" gnt="n" gnd="m"><N pl="n" gnt="y" gnd="m">	FGB: "bomaite, m. = nóiméad." eclipsed; (eile.json: non-standard for nóiméad)
+mbomaití	<N pl="y" gnt="n" gnd="m"><N pl="y" gnt="y" gnd="m">	FGB: "bomaite, m. = nóiméad." eclipsed plural; (eile.json: non-standard for nóiméad)

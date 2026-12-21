@@ -183,6 +183,8 @@ DECADE <B><Z>ANYNFC</Z>ANYTHING</B>:<N pl="n" gnt="n" gnd="f">
 <B>[Aa]ma</B>:<N pl="n" gnt="y" gnd="m">
 <B>[Aa]s</B> <T>na</T>:<S>
 <B>[Aa]s</B> an:<S>
+# as + the possessive (Thit sí as a seasamh) or a + a verbal noun: the preposition
+<B>[Aa]s</B> [Aa]:<S>
 <B>[Aa]s</B> <N>ANYTHING</N>:<S>
 # "in ann" is now handled in comhshuite; do before "an": "an ann no nach ann?"
 #<S>[Ii]n</S> <B>ann</B>:<N pl="n" gnt="n">
@@ -207,6 +209,10 @@ DECADE <B><Z>ANYNFC</Z>ANYTHING</B>:<N pl="n" gnt="n" gnd="f">
 # see resolutions of chuir,mhaith below; very slow without this done first
 # and no good with capital A...
 <B>an</B> chuir|ní|mh?ói?r:<T>
+# The copula's question form, before its predicate and a subject pronoun that ends the clause
+# (An Éireannach tú? An mic léinn sibh? An saoránaigh Mheiriceá sibh?).
+CLAUSESTART <B>[Aa]n</B> ANYTHING COPULASUBJECT CLAUSEEND:<V cop="y">
+CLAUSESTART <B>[Aa]n</B> ANYTHING ANYTHING COPULASUBJECT CLAUSEEND:<V cop="y">
 <B>[Aa]n</B> <[^V]>ANYTHING</[^V]>:<T>
 <S>ANYTHING</S> <B>[Aa]n</B>:<T>
 <B>[Aa]nuas</B>:<R>
@@ -596,8 +602,8 @@ CLAUSESTART <B>[Ss]é</B> <N>ANYTHING</N>:<A pl="n" gnt="n">
 #############################################################
 # Brill transformations (not associated to particular words)#
 #############################################################
-# Tá an ghlóir...
-<[^ACNRSY]>ANYTHING</[^ACNRSY]> [Aa]n <B>[Gg]hlóir</B>:<N pl="n" gnt="n" gnd="f">
+# Tá an ghlóir...; Déantar an cháis seo ar fheirm (cáis, cheese, not the genitive of cás)
+<[^ACNRSY]>ANYTHING</[^ACNRSY]> [Aa]n <B>([Gg]hlóir|[Cc]háis)</B>:<N pl="n" gnt="n" gnd="f">
 # exceptions to next
 [Aa]n <B>([Cc]háil|[CcMm]hoill|[Cc]hoir|[Gg]hráin)</B>:<N pl="n" gnt="n" gnd="f">
 # ar cheannaireacht an pháirtí => genitive
@@ -638,6 +644,11 @@ RFORMCONJ <B><Z>ANYPASTAUT</Z>ANYTHING</B>:<V p="n" t="caite">
 [Aa]r <B><Z>ANYPASTIMPER</Z>ANYTHING</B>:!<V p="y" t="ord">
 # lots of exceptions to this like "ar teitheadh/crochadh" are in comhshuite!
 [Aa]r <B><Z>ANYPASTAUT</Z>UNLENITED</B>:<V p="n" t="caite">
+# After ar, a lenited word that may be a past verb or a noun, followed by the article and a noun read
+# only as the nominative singular: a noun after the preposition ar would have its genitive after it
+# (ar dhoras an tí), so the word is the verb and ar the particle (An cuimhin leat an lá ar thit an
+# crann?, CO17 11.3.1(g)).
+[Aa]r <B><Z>PERSONALPAST</Z>LENITED</B> <T>[Aa]n</T> <NCS>ANYTHING</NCS>:<V p="y" t="caite">
 <S>[Gg]o dtí</S> <B><Z>NMONE</Z>ANYTHING</B>:<N pl="y" gnt="n" gnd="m">
 <S>COMPOUND</S> <B><Z>NMONE</Z>ANYTHING</B>:<N pl="n" gnt="y" gnd="m">
 # all the top rules output by Brill algorithm look like these first four!
@@ -713,6 +724,15 @@ GENITIVEPREP <T>na</T> <B><Z>ANYNFGPL</Z>ANYTHING</B>:<N pl="y" gnt="y" gnd="f">
 <A pl="y" gnt="n">ANYTHING</A> <B><Z>AWITHPL</Z>ANYTHING</B>:<A pl="y" gnt="n">
 <A pl="n" gnt="y" gnd="f">ANYTHING</A> <B><Z>AWITHGSF</Z>UNPPLIKE</B>:<A pl="n" gnt="y" gnd="f">
 <A pl="n" gnt="y" gnd="m">ANYTHING</A> <B><Z>AWITHGSM</Z>UNPPLIKE</B>:<A pl="n" gnt="y" gnd="m">
+# After a noun and na (the noun may still be ambiguous with an adjective: colpaí), a feminine
+# noun that may be the genitive singular or the nominative plural
+# (mná, of bean), followed by an adjective with no plural form: the adjective is singular, so it
+# agrees with a genitive singular (hata na mná bige, CO17 4.2.2; teach na mná bige, 4.7), not with
+# a nominative plural (na mná beaga, 4.7). The adjective is settled first (it may also be a noun:
+# bige; the noun is matched as any word with only noun readings), then the noun before it.
+<[AN]>ANYTHING</[AN]> <T>[Nn]a</T> <N>ANYTHING</N> <B><Z>ONLYSGADJGSF</Z>ANYTHING</B>:<A pl="n" gnt="y" gnd="f">
+<[AN]>ANYTHING</[AN]> <T>[Nn]a</T> <N>ANYTHING</N> <B><Z>ONLYSGADJ</Z>ANYTHING</B>:<A pl="n" gnt="n">
+<[AN]>ANYTHING</[AN]> <T>[Nn]a</T> <B><Z>ANYNFG</Z>ANYTHING</B> <A pl="n" gnt="n">ANYTHING</A>:<N pl="n" gnt="y" gnd="f">
 # le haghaidh béile Polainéisigh
 <B><Z>ANYNMG</Z>ANYTHING</B> <A pl="n" gnt="y" gnd="m">ANYTHING</A>:<N pl="n" gnt="y" gnd="m">
 <B><Z>ANYNFG</Z>ANYTHING</B> <A pl="n" gnt="y" gnd="f">ANYTHING</A>:<N pl="n" gnt="y" gnd="f">
@@ -913,6 +933,12 @@ a <B><Z>ADHWORD</Z>UNLENITED</B>:<V p="n" t="caite">
 ANYTHING <B>[Aa]r</B> <V>ANYTHING</V>:<U>
 # ar éirigh é?
 <B>[Aa]r</B> <V>ANYTHING</V>:<Q>
+# The copula's relative ar, which lenites (CO17 7.2.4: an bhean ar mhór aici do chabhair), before an
+# irregular comparative (4.8.2), which has the form of the feminine genitive (Baile ar mhó líon na
+# gcanálacha ná líon na sráideanna). Not other comparative forms, which may be plural nouns that the
+# word list has only as adjectives (ar cheimicí, ar thrámaí).
+[Aa]r <B><Z>ANYWITHGSF</Z>IRREGCOMPARATIVE</B>:<A pl="n" gnt="y" gnd="f">
+<B>[Aa]r</B> <A pl="n" gnt="y" gnd="f">IRREGCOMPARATIVE</A>:<V cop="y">
 <B>[Aa]r</B>:<S>
 # safe to do this now that 'ar' is handled
 <B>ANYTHING</B> <P>SUBJECTPRONOUN</P>:!<[^V][^<]*>

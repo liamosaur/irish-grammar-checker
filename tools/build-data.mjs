@@ -117,6 +117,13 @@ for (const [i, line] of fs.readFileSync(localLexicon, 'utf8').replace(/\r/g, '')
   // new, and the reason must cite its source.
   if (tags.startsWith('=')) {
     const forms = tags.slice(1).trim();
+    // a bare = takes the word out of the non-standard table with no replacement: the word is then
+    // unknown, as any other, instead of being offered a fix that does not fit (for, English in real text)
+    if (!forms) {
+      if (!Object.hasOwn(eile, word)) throw new Error(`${where}: ${word} is not in the non-standard table; a bare = has nothing to remove`);
+      delete eile[word];
+      continue;
+    }
     if (lex.some((tier) => Object.hasOwn(tier, word))) corrections[word] = '';
     else if (Object.hasOwn(eile, word)) delete eile[word];
     else if (!SOURCE.test(reason)) throw new Error(`${where}: ${word} is in neither the word list nor the non-standard table; its reason must start with its source (focloir.ie, FGB, CO17, or Liam (date))`);

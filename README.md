@@ -1,7 +1,7 @@
 # Irish Grammar Checker
 
-A grammar checker for Irish that runs entirely in your browser: your text never
-leaves your device. It marks words and phrases that look wrong, such as a missing
+A grammar checker for Irish that runs entirely in your browser (or in the Android
+app): your text never leaves your device. It marks words and phrases that look wrong, such as a missing
 or unnecessary mutation, a noun that should be in the genitive, a repeated word or
 a non-standard spelling, says why, and where it can, offers a one-click fix.
 
@@ -15,6 +15,15 @@ Oifigiúil (2017), and each note explains its rule. The word list is extended wi
 
 Not affiliated with or endorsed by Kevin P. Scannell, Foras na Gaeilge or the
 Houses of the Oireachtas.
+
+## Android app
+
+`irish.grammar` is an Android app (in `android/`) that wraps the same checker in a thin Kotlin
+shell, with no internet permission. Besides the full checker, it opens as a sheet over other apps:
+select Irish text and choose Irish Grammar from the menu (or use Share, or open a text file with
+it), apply a fix, and press Replace to put the corrected text back. It is in Google Play closed
+testing, so it is pre-release and not yet generally available; the app's About screen links to the
+tagged source of each release (`android-v<version>`), as the GPL requires.
 
 ## Feedback
 
@@ -32,10 +41,13 @@ npm test          # tests, including comparison with recorded output of the orig
 npm run build     # static site in dist/
 ```
 
+For the app: `cd android && ./gradlew assembleDebug` (JDK 17 and the Android SDK; Gradle builds
+the site in app mode into the APK's assets).
+
 The built site is plain static files, so it can be hosted anywhere. It is
 deployed on Cloudflare Workers as static assets (build command `npm run build`,
 deploy command `npx wrangler deploy`, configured in `wrangler.jsonc`), with
-Cloudflare Web Analytics for a cookieless visit count.
+Cloudflare Web Analytics for a cookieless visit count (the app has none).
 
 | Branch | Site |
 |---|---|
@@ -51,7 +63,8 @@ each served at `<branch>.grammar.irish`.
 | | |
 |---|---|
 | `src/` | the checker itself, ported from the Perl `Lingua::GA::Gramadoir` |
-| `web/` | the website; interface text is in `web/strings/en.ts` |
+| `web/` | the website (and the app's page); interface text is in `web/strings/en.ts` |
+| `android/` | the Android app: a Kotlin shell around the site built in app mode |
 | `data/` | the rules and word lists, generated from the original sources |
 | `grammar/` | the grammar rules, our modified copies of the original rule files, and our word-list corrections |
 | `tools/` | scripts that build `data/` and compare with the Perl engine (see [tools/README.md](tools/README.md)) |
