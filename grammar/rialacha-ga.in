@@ -978,6 +978,14 @@ DECADE <NP>ANYTHING</NP>:UATHA @singular-after-number
 AFTERMANNERNOUN <H>[Aa]</H> <VPAST>ANYTHING</VPAST>:WEAKBACHOIRAR
   <H>[Aa]</H> <VPAST>PASTNORFORM</VPAST>:OK
   <H>[Aa]</H> <VPAST>PASTNORFORMLEN</VPAST>:OK
+# The converse after other nouns: the relative is direct (a) when the noun is the subject or object of
+# the verb (CO17 11.2.1(a), (b): Sin é an fear a shocróidh an cluiche). The indirect ar needs a pronoun
+# in the clause that refers back to the noun (11.3.1(a)-(e): Sin í an bhean ar phóg Gearóid í; Ba
+# bhean óg an bhean ar ghoid an gadaí a carr), except after a noun of time or manner (11.3.1(g), (h):
+# An cuimhin leat an lá ar thit an crann?). Reported only when the clause ends at the article and noun
+# after the verb, where no such pronoun can follow; a hint, since the pronoun may be what is missing.
+AFTERHEADNOUN [Aa]r <VPAST>LENITED</VPAST> <T>[Aa]n</T> <NCS>ANYTHING</NCS> CLAUSEEND:WEAKBACHOIRA @relative-ar-pronoun
+  <N>TIMEORMANNER</N> <E>[Aa]r <VPAST>LENITED</VPAST> <T>[Aa]n</T> <NCS>ANYTHING</NCS></E>:OK
 # rule below, analogue of "cár", "níor", etc. (CB p.132 #5)
 # does not hold in general because "a" can also be the direct relative
 # conjunction, CB p. 132 #8; so can't have it with <U>a</U>...

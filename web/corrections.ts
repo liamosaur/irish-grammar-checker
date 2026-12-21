@@ -4,7 +4,7 @@
 /** Rules whose message quotes the word that should replace the flagged one. */
 // MIMHOIRF quotes only the root (buntaiste, buntáiste); the engine offers the corrected word as a
 // suggestion instead (míbhuntáiste).
-export const QUOTES_REPLACEMENT = new Set(['MICHEART', 'BACHOIR', 'WEAKBACHOIRAR', 'WEAKBACHOIRMA', 'WEAKGURAB', 'CAIGHDEAN', 'IONADAI', 'INPHRASE', 'COMHSEIMHIU']);
+export const QUOTES_REPLACEMENT = new Set(['MICHEART', 'BACHOIR', 'WEAKBACHOIRAR', 'WEAKBACHOIRA', 'WEAKBACHOIRMA', 'WEAKGURAB', 'CAIGHDEAN', 'IONADAI', 'INPHRASE', 'COMHSEIMHIU']);
 
 /** Messages whose quoted alternatives are shown joined by "or" (/Bruiséil/ or /Bruiséile/). */
 export const OR_JOINED = new Set(['CAIGHDEAN', 'IONADAI', 'CAIGHMOIRF', 'DROCHMHOIRF']);

@@ -100,6 +100,10 @@ const cases: Case[] = [
   { section: '4.2.2', text: 'Chonaic mé colpaí na mná beag.', rule: 'GENITIVE', words: 'na mná beag', fixed: null, reviewed: true },
   { section: '4.2.2', text: 'Chonaic mé colpaí na mná bheag.', rule: 'NISEIMHIU', words: 'bheag', fixed: 'Chonaic mé colpaí na mná beag.', reviewed: true },
   { section: '4.7', text: 'Tá teach na mná mór ar díol.', rule: 'GENITIVE', words: 'na mná mór', fixed: null, reviewed: true },
+  // the direct relative a when the noun is the subject or object of the verb: ar with no pronoun in
+  // the clause referring back to the noun (a hint)
+  { section: '11.2.1(a)', text: 'Sin an fear ar bhris an fhuinneog.', rule: 'WEAKBACHOIRA', words: 'ar bhris an fhuinneog', fixed: 'Sin an fear a bhris an fhuinneog.' },
+  { section: '11.2.1(b)', text: 'Sin é an dán ar chum an file.', rule: 'WEAKBACHOIRA', words: 'ar chum an file', fixed: 'Sin é an dán a chum an file.' },
   // a noun joined to a verbal noun by a stays nominative (3.3.2(a)); the genitive otherwise
   { section: '3.3.2(a)', text: 'Tharla sé le linn an chluiche a imirt.', rule: 'NISEIMHIU', words: 'an chluiche', fixed: 'Tharla sé le linn an cluiche a imirt.' },
   { section: '10.2.1', text: 'Tharla sé le linn an cluiche.', rule: 'SEIMHIU', words: 'an cluiche', fixed: 'Tharla sé le linn an chluiche.' },

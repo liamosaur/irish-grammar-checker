@@ -207,6 +207,9 @@ s/ANYWITHPLADJ/(?:<[^>]+>)*<A pl="y" gnt="n".>(?:<[^>]+>)*/g;
 # the feminine genitive singular, and any.
 s/ONLYSGADJGSF/(?:<N[^>]+>)*(?:<A pl="n" gnt="n".>)?<A pl="n" gnt="y" gnd="f".>(?:<A pl="n" gnt="y" gnd="m".>)?(?:<[^A][^>]*>)*/g;
 s/ONLYSGADJ/(?:<N[^>]+>)*(?:<A pl="n"[^>]+>)+(?:<[^A][^>]*>)*/g;
+# Nouns of time and manner, after which the indirect relative ar needs no pronoun in the clause
+# (CO17 11.3.1(g), (h)), as written after the article.
+s/TIMEORMANNER/(?:h?[Áá]it|[Bb]h?ealach|g?[Cc]h?aoi|[Cc]h?úis|[Dd]h?óigh|[Ff]h?áth|[Rr]éasún|t?[Ss]h?lí|[Tt]reo|[Ll]á|h?[Uu]air|t-am|[Aa]m|[Tt]ráth|[Bb]h?liain|h?[Oo]íche|[Mm]h?aidin|[Tt]ráthnóna|t?[Ss]h?eachtain|[Mm]h?í|[Nn]óiméad)/g;
 s/AWITHCOMMON/(?:<N pl="n" gnt="n" gnd=".".>)?(?:<N pl="n" gnt="y" gnd=".".>)?(?:<N pl="y" gnt="n" gnd=".".>)?<A pl="n" gnt="n".>(?:<A[^>]*>)*/g;
 s/ANYWITHCOMMONH/(?:<[^>]+>)*<A pl="n" gnt="n" h="y".>(?:<[^>]+>)*/g;
 s/ANYWITHCOMMON/(?:<[^>]+>)*<A pl="n" gnt="n".>(?:<[^>]+>)*/g;

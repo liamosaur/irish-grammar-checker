@@ -638,6 +638,11 @@ RFORMCONJ <B><Z>ANYPASTAUT</Z>ANYTHING</B>:<V p="n" t="caite">
 [Aa]r <B><Z>ANYPASTIMPER</Z>ANYTHING</B>:!<V p="y" t="ord">
 # lots of exceptions to this like "ar teitheadh/crochadh" are in comhshuite!
 [Aa]r <B><Z>ANYPASTAUT</Z>UNLENITED</B>:<V p="n" t="caite">
+# After ar, a lenited word that may be a past verb or a noun, followed by the article and a noun read
+# only as the nominative singular: a noun after the preposition ar would have its genitive after it
+# (ar dhoras an tí), so the word is the verb and ar the particle (An cuimhin leat an lá ar thit an
+# crann?, CO17 11.3.1(g)).
+[Aa]r <B><Z>PERSONALPAST</Z>LENITED</B> <T>[Aa]n</T> <NCS>ANYTHING</NCS>:<V p="y" t="caite">
 <S>[Gg]o dtí</S> <B><Z>NMONE</Z>ANYTHING</B>:<N pl="y" gnt="n" gnd="m">
 <S>COMPOUND</S> <B><Z>NMONE</Z>ANYTHING</B>:<N pl="n" gnt="y" gnd="m">
 # all the top rules output by Brill algorithm look like these first four!
@@ -713,7 +718,8 @@ GENITIVEPREP <T>na</T> <B><Z>ANYNFGPL</Z>ANYTHING</B>:<N pl="y" gnt="y" gnd="f">
 <A pl="y" gnt="n">ANYTHING</A> <B><Z>AWITHPL</Z>ANYTHING</B>:<A pl="y" gnt="n">
 <A pl="n" gnt="y" gnd="f">ANYTHING</A> <B><Z>AWITHGSF</Z>UNPPLIKE</B>:<A pl="n" gnt="y" gnd="f">
 <A pl="n" gnt="y" gnd="m">ANYTHING</A> <B><Z>AWITHGSM</Z>UNPPLIKE</B>:<A pl="n" gnt="y" gnd="m">
-# After a noun and na (the noun may still be ambiguous with an adjective: colpaí), a feminine noun that may be the genitive singular or the nominative plural
+# After a noun and na (the noun may still be ambiguous with an adjective: colpaí), a feminine
+# noun that may be the genitive singular or the nominative plural
 # (mná, of bean), followed by an adjective with no plural form: the adjective is singular, so it
 # agrees with a genitive singular (hata na mná bige, CO17 4.2.2; teach na mná bige, 4.7), not with
 # a nominative plural (na mná beaga, 4.7). The adjective is settled first (it may also be a noun:
