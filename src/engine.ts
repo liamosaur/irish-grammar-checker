@@ -777,7 +777,8 @@ export class Gramadoir {
 
   /** Notes an abbreviation (see abbreviationWords); returns '' so it can be put before its tag. */
   private abbreviation(word: string): string {
-    if (this.abbreviationWords.size > 200000) this.abbreviationWords.clear(); // far beyond the tag memo, which is what keeps an abbreviation tagged
+    // cleared together with the tag memo, so that no memoised abbreviation outlives its entry in the set
+    if (this.abbreviationWords.size > 200000) { this.abbreviationWords.clear(); this.memo.clear(); }
     this.abbreviationWords.add(word);
     return '';
   }
@@ -1096,7 +1097,7 @@ export class Gramadoir {
         }
         // A capitalised word inside a sentence that matches a lower-case old form (Demir: dem) is a name:
         // no fix, unless the fix is itself capitalised (Bealarúis: Bílearúis). Liam, 2026-12-21.
-        if (this.opts.rareNeedsMatch && /^CAIGHDEAN\{[a-záéíóú]/.test(msgm[1]) && /^[A-ZÁÉÍÓÚ]/.test(errortext) && /\S/.test(plain.slice(0, Math.max(0, offset)))) continue;
+        if (this.opts.rareNeedsMatch && /^CAIGHDEAN\{[a-záéíóú]/.test(msgm[1]) && /^[A-ZÁÉÍÓÚ]/.test(errortext) && /[\p{L}\p{N}]/u.test(plain.slice(0, Math.max(0, offset)))) continue;
         if (this.opts.rareNeedsMatch && /^NEAMHCHOIT\b/.test(msgm[1])) {
           // a capital after the first word is a name (Applus Car Testing Service), not a slip
           const midSentence = /\S/.test(plain.slice(0, Math.max(0, offset)));

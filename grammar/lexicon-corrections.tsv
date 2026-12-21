@@ -21,6 +21,7 @@
 # unknown word, with no fix offered (for: English in real text, not the Old Irish form of ar).
 #
 # Reference: CO17 = Gramadach na Gaeilge: An Caighdeán Oifigiúil, 2017.
+
 # A preposition or conjunction fused with the copula (CO17 7.3.2, 7.3.3, Táblaí
 # 7O-7R). The word list has most of these as the copula (inarb, lenarb, darb,
 # faoinarbh, sularbh, ...) but these only as rare words, so they were reported
@@ -30,6 +31,7 @@ faoinarb	<V cop="y">	CO17 Tábla 7O: Is ábhar é sin faoinarb éasca labhairt.
 trínarb	<V cop="y">	CO17 Tábla 7O: Cén fhoirmle atá agat trínarb éasca an cheist a fhreagairt?
 trínarbh	<V cop="y">	CO17 Tábla 7P: Dúnadh an tollán trínarbh fhéidir tiomáint.
 sularb	<V cop="y">	CO17 Tábla 7Q: Sularb eol di é a bheith ann, beidh an cat imithe.
+
 # cabar (rafter), masculine: gen. sg. and nom. pl. cabair, gen. pl. cabar (as in
 # BuNaMo). All its forms were rare words (CO17 10.2.8: Is ar na cabair tí a
 # bhíonn meáchan an dín uile). Tagged like abar / abair.
@@ -39,6 +41,7 @@ gcabar	<N pl="n" gnt="n" gnd="m"><N pl="y" gnt="y" gnd="m">	cabar, eclipsed
 cabair	<N pl="n" gnt="y" gnd="m"><N pl="y" gnt="n" gnd="m">	CO17 10.2.8: na cabair tí
 chabair	<N pl="n" gnt="y" gnd="m"><N pl="y" gnt="n" gnd="m">	cabair, lenited
 gcabair	<N pl="n" gnt="y" gnd="m"><N pl="y" gnt="n" gnd="m">	cabair, eclipsed
+
 # The demonstrative eo, like seo and siúd a pronoun (CO17 7.2.1B(c)(iii), 7.2.5A(b),
 # 10.13.2: B'eo amach é; Ní heo é an rud atá le déanamh). Both were rare words,
 # so Ní eo é was reported only as rare, not as missing h.
@@ -48,9 +51,11 @@ heo	<P h="y">	CO17 10.13.2: Ní heo é an rud atá le déanamh.
 # comharsana?). eile.json had both as non-standard forms of siúd.
 iúd	<P>	CO17 8.6.2
 hiúd	<P h="y">	CO17 10.13.2: ní hiúd
+
 # h before the autonomous form after ná (CO17 10.14.1: Ná hóltar sa Dánlann).
 # hóltar was a rare word; tagged as óltar is.
 hóltar	<V p="n" t="láith"><V p="n" t="ord">	CO17 10.14.1: Ná hóltar sa Dánlann.
+
 # Standard words that data/eile.json lists only as non-standard forms. Tags as the
 # dictionary gives them (Foclóir Gaeilge-Béarla, teanglann.ie); no more than it
 # states.
@@ -77,6 +82,7 @@ b'ardteist	<N pl="n" gnt="n" gnd="f">	mutated form, tagged as the word list tags
 # chlocharacha are left as they are (CO17 9.3.7: achar na ndeich ngairdín chlocharacha).
 clocharach	<A pl="n" gnt="n">	FGB: "clocharach, a1. Stony, ridged with stone."
 chlocharach	<A pl="n" gnt="n">	mutated form, tagged as the word list tags the same form of salach (shalach)
+
 # Emphatic forms (CO17 8.3.1, 8.3.4: mo chuidse; a cuidse) that the word list has as rare
 # words, found there before the morphology could read them as the noun + suffix
 # (grammar/morph-ga.txt, level -2). Tagged as the word they are formed from.
@@ -200,8 +206,10 @@ cuala	=chuala	CO17 Tábla 5Q: chuala mé (the past of clois is lenited). The tab
 feice	=bhfeice, fheice	CO17 Tábla 5T: go bhfeice tú (the subjunctive of feic); both mutated forms, as the table has faca: bhfaca, fhaca. The table gave feac (FGB feac1: Var f, gs. feice, spade), a far rarer word than the verb.
 cuaigh	=chuaigh	CO17 Tábla 5X: chuaigh mé (the past of téigh is lenited). Without this a spelling rule read it as cuach.
 daingniúcháin	=daingnithe	teanglann (grammar database) daingniú: gs. and pl. daingnithe; FGB daingniú1 gives daingniúchán as a variant (Var: ~chán m), of which this is the gs. and pl. The table gave the headword daingniú.
+
 # Abbreviations
 etc	<Y>	Liam (2026-11-23): not flagged; tagged as the word list tags srl
+
 # póna (pound, enclosure), m4: the word list has it only as a rare word, so it was reported
 # as uncommon (an póna madraí); its plural pónaí only as the singular noun pónaí
 póna	<N pl="n" gnt="n" gnd="m"><N pl="n" gnt="y" gnd="m">	teanglann.ie/en/gram/póna: m4, gs póna, pl pónaí; tagged as cóta
@@ -210,10 +218,12 @@ bpóna	<N pl="n" gnt="n" gnd="m"><N pl="n" gnt="y" gnd="m">	teanglann.ie/en/gram
 pónaí	<N pl="n" gnt="n" gnd="m"><N pl="n" gnt="y" gnd="m"><N pl="y" gnt="n" gnd="m"><N pl="y" gnt="y" gnd="m">	teanglann.ie/en/gram/póna, /pónaí: pl of póna, and pónaí m4 sg; tagged as cótaí and as the singular
 phónaí	<N pl="n" gnt="n" gnd="m"><N pl="n" gnt="y" gnd="m"><N pl="y" gnt="n" gnd="m"><N pl="y" gnt="y" gnd="m">	teanglann.ie/en/gram/póna, /pónaí: pl of póna, and pónaí m4 sg; tagged as cótaí and as the singular
 bpónaí	<N pl="n" gnt="n" gnd="m"><N pl="n" gnt="y" gnd="m"><N pl="y" gnt="n" gnd="m"><N pl="y" gnt="y" gnd="m">	teanglann.ie/en/gram/póna, /pónaí: pl of póna, and pónaí m4 sg; tagged as cótaí and as the singular
+
 # díreach is also an adverb, "just, exactly" (díreach ag an doras, díreach i ndiaidh): the word
 # list had it only as an adjective, so before a preposition it was checked as one (5 lá díreach
 # i ndiaidh). grammar/aonchiall-ga.in picks the adverb before a preposition.
 díreach	<A pl="n" gnt="n"><R>	FGB díreach2 a1, sense 2: "(As adv.) Just, exact(ly)" (~ ag an doras)
+
 # páirtnéireacht (partnership of a couple: páirtnéireacht shibhialta), f3, is a standard word; the
 # plural is left out, as the dictionary gives none.
 páirtnéireacht	<N pl="n" gnt="n" gnd="f">	focloir.ie: páirtnéireacht, f3 (of a couple); the word list had it only as a non-standard form of páirtíocht; tagged as páirtíocht
