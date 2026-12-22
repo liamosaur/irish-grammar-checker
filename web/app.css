@@ -4,7 +4,7 @@
 .app #load-detail, .app #load-first { display: none; }
 
 /* The sheet over another app: the text and its notes, and a button that puts the text back. */
-.sheet .top, .sheet .foot, .sheet #example { display: none; }
+.sheet .top, .sheet .foot, .sheet #example, .sheet #clear-results { display: none; }
 /* The app sizes the sheet to the page's content (android/, SheetActivity), so the page doesn't fill the
    screen: body and main take only the height of what they hold. */
 .sheet { min-height: 0; }

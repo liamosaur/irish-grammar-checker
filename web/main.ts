@@ -193,7 +193,8 @@ function updateCount() {
   else if (statusEl.textContent === t('editor.long')) setStatus('');
 }
 input.addEventListener('input', updateCount);
-$('clear').addEventListener('click', () => { input.value = ''; updateCount(); setStatus(''); input.focus(); });
+function clearText() { input.value = ''; updateCount(); setStatus(''); input.focus(); }
+$('clear').addEventListener('click', clearText);
 
 // ----------------------------------------------------------------- results
 
@@ -475,6 +476,7 @@ function backToEditor(focus: boolean) {
   if (focus) input.focus();
 }
 $('edit').addEventListener('click', () => { setStatus(''); backToEditor(true); });
+$('clear-results').addEventListener('click', () => { backToEditor(false); clearText(); });
 
 // -------------------------------------------------------------------- go
 

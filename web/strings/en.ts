@@ -35,6 +35,7 @@ export const en = {
   /* unreviewed */ 'btn.clear': 'Clear',
   /* unreviewed */ 'btn.cancel': 'Cancel',
   /* unreviewed */ 'btn.edit': 'Edit text',
+  /* unreviewed */ 'btn.clearText': 'Clear text',
   /* unreviewed */ 'btn.close': 'Close',
   /* unreviewed */ 'btn.replace': 'Replace',
   // The Android app (android/): written into its string resources by tools/android-web.mjs.
