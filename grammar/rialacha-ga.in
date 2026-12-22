@@ -1425,8 +1425,11 @@ INITIALMBAPOST:NIURU
 # CO17 10.2.13 (Ba mhian liom dul ann), 7.3.2 (lenarbh áil liom imirt): after these copula
 # predicates and the prepositional pronoun the verbal noun follows with no ag (Is maith liom dul ar
 # scoil). Ag is used with a verbal noun after a pronoun or noun object (Is maith liom é ag canadh).
+# obair is used like a verbal noun after ag (FGB obair 6) but is named here, not listed in
+# grammar/verbal-nouns.tsv: VERBALNOUN would also excuse the genitive it needs as a noun (cuid oibre).
 #. Is maith liom ag dul ar scoil.
 <V cop="y">ANYTHING</V> <[AN]>COPPREDVN</[AN]> <O>COPPREDPRON</O> <S>ag</S> <N>VERBALNOUN</N>:NOAGVN @copula-vn-no-ag
+<V cop="y">ANYTHING</V> <[AN]>COPPREDVN</[AN]> <O>COPPREDPRON</O> <S>ag</S> <N>obair</N>:NOAGVN @copula-vn-no-ag
 # CB p.5 #17, note pronoun exception CB p.114
 #. Ba eol duit go hiomlán m'anam.
 # Before a noun or adjective beginning with a vowel or f, ba becomes b', and

@@ -218,6 +218,8 @@ const cases: Case[] = [
   { section: '10.2.13, 7.3.2', text: 'Ní féidir liom ag obair anocht.', rule: 'NOAGVN', words: 'Ní féidir liom ag obair', fixed: 'Ní féidir liom obair anocht.' },
   { section: '10.2.13, 7.3.2', text: 'Ba cheart dom ag dul abhaile.', rule: 'NOAGVN', words: 'Ba cheart dom ag dul', fixed: 'Ba cheart dom dul abhaile.' },
   { section: '10.2.13, 7.3.2', text: 'Is gá dóibh ag fanacht anseo.', rule: 'NOAGVN', words: 'Is gá dóibh ag fanacht', fixed: 'Is gá dóibh fanacht anseo.' },
+  // obair is a noun after cuid, and takes the genitive (the sentence is made up)
+  { section: '1.5.1(a)', text: 'Tá a chuid obair déanta.', rule: 'WEAKGENITIVE', words: 'chuid obair', fixed: null },
   // a short object pronoun after a prepositional pronoun or time adverb (a hint: usage, not CO17)
   { section: 'usage', text: 'An dtabharfaidh tú é dúinn?', rule: 'WEAKPRONOUNORDER', words: 'dtabharfaidh tú é dúinn', fixed: 'An dtabharfaidh tú dúinn é?' },
   { section: 'usage', text: 'Déan é anois.', rule: 'WEAKPRONOUNORDER', words: 'Déan é anois', fixed: 'Déan anois é.' },
