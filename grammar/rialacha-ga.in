@@ -1410,6 +1410,11 @@ INITIALMBAPOST:NIURU
 #. Ba maith liom fios a thabhairt anois daoibh.
 #. Dúirt daoine go mba ceart an poll a dhúnadh suas ar fad.
 <V cop="y">m?[Bb]a</V> <[AN]>UNLENITED</[AN]>:SEIMHIU @copula-lenition
+# CO17 10.2.13 (Ba mhian liom dul ann), 7.3.2 (lenarbh áil liom imirt): after these copula
+# predicates and the prepositional pronoun the verbal noun follows with no ag (Is maith liom dul ar
+# scoil). Ag is used with a verbal noun after a pronoun or noun object (Is maith liom é ag canadh).
+#. Is maith liom ag dul ar scoil.
+<V cop="y">ANYTHING</V> <[AN]>COPPREDVN</[AN]> <O>COPPREDPRON</O> <S>ag</S> <N>VERBALNOUN</N>:NOAGVN @copula-vn-no-ag
 # CB p.5 #17, note pronoun exception CB p.114
 #. Ba eol duit go hiomlán m'anam.
 # Before a noun or adjective beginning with a vowel or f, ba becomes b', and

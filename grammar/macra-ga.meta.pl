@@ -268,6 +268,15 @@ s/NIHNOUNS/(?:áibhéil|ionadh|iontas|ualach|acmhainn|áil|aitheanta|aithnid|éa
 # CO17 10.12.2(a), (b): the adjectives amháin, aon, ionann, iondúil, the adverbs amhlaidh, annamh,
 # and the adjective of the copula phrases eagal do/le, oircheas do.
 s/NIHADJS/(?:amháin|aon|ionann|iondúil|amhlaidh|annamh|eagal|oircheas)/g;
+# The predicates of the copula that take a prepositional pronoun (with le or do) and then a verbal
+# noun with no ag (CO17 10.2.13: Ba mhian liom dul ann; 7.3.2: lenarbh áil liom imirt), with any
+# mutation after the copula: the predicates of liking and wanting (is maith, is fearr, is breá,
+# is fuath, is gráin, is aoibhinn, is mian, is toil, is áil liom), of ability and memory (is féidir,
+# is cuimhin liom), and of necessity, worth and difficulty (is gá, is éigean, is ceart, is cóir,
+# is fiú, is deacair, is furasta, is éasca, is mithid, is cuma dom). COPPREDPRON: the pronouns of
+# le and do, plain and emphatic. (grammar/rialacha-ga.in)
+s/COPPREDVN/(?:mh?aith|mh?ian|fh?earr|bh?reá|fh?uath|gh?ráin|h?aoibhinn|th?oil|h?áil|fh?éidir|ch?uimhin|ch?uma|gh?á|h?éigean|ch?eart|ch?óir|fh?iú|dh?eacair|fh?urasta|h?éasca|mh?ithid)/g;
+s/COPPREDPRON/(?:liom|liomsa|leat|leatsa|leis|leisean|léi|léise|linn|linne|libh|libhse|leo|leosan|dom|domsa|duit|duitse|dó|dósan|di|dise|dúinn|dúinne|daoibh|daoibhse|dóibh|dóibhsean)/g;
 # The multiples of ten from fiche to nócha, with any initial mutation (CO17
 # 9.3.9). (grammar/rialacha-ga.in, grammar/aonchiall-ga.in)
 s/DECADE/(?:(?:bh)?[Ff]iche|d?[Tt]h?ríocha|n?[Dd]h?aichead|g?[Cc]h?aoga|[Ss]easca|[Ss]eachtó|h?[Oo]chtó|n?[Nn]ócha)/g;

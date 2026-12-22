@@ -211,6 +211,13 @@ const cases: Case[] = [
   { section: '6.1.1(d)', text: 'Cén caoi a bhfuil tú?', rule: 'SEIMHIU', words: 'Cén caoi', fixed: 'Cén chaoi a bhfuil tú?' },
   // a lenited noun opening a clause before the article: a noun used for the verb (a hint)
   { section: '5.1.7', text: 'Thuairisc an fear go raibh sé tinn.', rule: 'WEAKNOUNVERB', words: 'Thuairisc an', fixed: null },
+  // ag between a copula predicate with a prepositional pronoun and its verbal noun (the sentences are made up)
+  { section: '10.2.13, 7.3.2', text: 'Is maith liom ag dul ar scoil.', rule: 'NOAGVN', words: 'Is maith liom ag dul', fixed: 'Is maith liom dul ar scoil.' },
+  { section: '10.2.13, 7.3.2', text: 'Ba mhaith liom ag dul ar scoil.', rule: 'NOAGVN', words: 'Ba mhaith liom ag dul', fixed: 'Ba mhaith liom dul ar scoil.' },
+  { section: '10.2.13, 7.3.2', text: 'Is fearr liom ag imirt peile.', rule: 'NOAGVN', words: 'Is fearr liom ag imirt', fixed: 'Is fearr liom imirt peile.' },
+  { section: '10.2.13, 7.3.2', text: 'Ní féidir liom ag obair anocht.', rule: 'NOAGVN', words: 'Ní féidir liom ag obair', fixed: 'Ní féidir liom obair anocht.' },
+  { section: '10.2.13, 7.3.2', text: 'Ba cheart dom ag dul abhaile.', rule: 'NOAGVN', words: 'Ba cheart dom ag dul', fixed: 'Ba cheart dom dul abhaile.' },
+  { section: '10.2.13, 7.3.2', text: 'Is gá dóibh ag fanacht anseo.', rule: 'NOAGVN', words: 'Is gá dóibh ag fanacht', fixed: 'Is gá dóibh fanacht anseo.' },
   { section: '6.1.1(f)', text: 'Ba ghá dóibh dréimire níos fearr a fáil.', rule: 'SEIMHIU', words: 'níos fearr a fáil', fixed: 'Ba ghá dóibh dréimire níos fearr a fháil.' },
   { section: '7.3.4', text: 'Murar comhalta cláraithe é, ní raibh aon seans aige.', rule: 'SEIMHIU', words: 'Murar comhalta', fixed: 'Murar chomhalta cláraithe é, ní raibh aon seans aige.' },
   { section: '7.3.5', text: "Dá b'fhear saibhir é, thabharfadh sé síntiús.", rule: 'URU', words: "Dá b'fhear", fixed: "Dá mb'fhear saibhir é, thabharfadh sé síntiús." },

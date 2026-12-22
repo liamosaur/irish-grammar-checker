@@ -84,6 +84,7 @@ NOHYPHEN	unreviewed	No hyphen between t and a capital vowel: /an tAlbanach/, /an
 MUID	unreviewed	The ending already gives the subject: use the synthetic form or muid, not both (/táimid/ or /tá muid/; CO17 5.1.10)
 WEAKSEIMHIUVOC	unreviewed	Usually lenited here: the vocative (/a dhaoine uaisle/, /a fheara/), but not if a is the possessive her (Seán, a mac)
 WEAKNOUNVERB	unreviewed	A lenited noun opening a clause before the article: if a verb is meant, use the verb (/Thuairiscigh an Chomhairle/, not /Thuairisc an Chomhairle/)
+NOAGVN	reviewed	Possibly unnecessary /ag/: after a copula phrase like this the verbal noun usually follows directly (/Ba mhian liom dul ann/)
 # Cornish language (not used for Irish)
 NESSATREYLYANS	inherited	Second (soft) mutation missing
 TRESSATREYLYANS	inherited	Third (breathed) mutation missing

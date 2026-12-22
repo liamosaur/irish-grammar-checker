@@ -2,3 +2,4 @@
 # in the rules. One per line, tab-separated: the verbal noun (unmutated) and the source (a
 # dictionary entry or CO17 section). Built into data/verbal-nouns-extra.json by tools/build-data.mjs.
 amúchadh	focloir.ie: the verbal noun of amúch
+obair	FGB obair 6: used in the manner of a verbal noun, intransitively, with ag (Tá sé ag obair)

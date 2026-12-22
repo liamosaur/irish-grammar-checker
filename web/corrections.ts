@@ -400,6 +400,12 @@ export function proposeFix(rule: string, flagged: string, before = '', unit?: st
     const words = flagged.trim().split(/\s+/);
     return words.length > 1 && words.every((w) => w.toLowerCase() === words[0].toLowerCase()) ? words[0] : null;
   }
+  // "Unnecessary ag" between a copula phrase and its verbal noun (Is maith liom ag dul ->
+  // Is maith liom dul; grammar/rialacha-ga.in, NOAGVN): drop ag, the verbal noun stays as it is.
+  if (rule === 'NOAGVN') {
+    const m = /^([\s\S]*\S)\s+ag(\s+\S+\s*)$/i.exec(flagged);
+    return m ? m[1] + m[2] : null;
+  }
   // "Prefix h missing" and "Unnecessary lenition": the change goes on the last word
   // that can take it. That is the last word for most rules, but some flag a phrase
   // with that word inside it ("Ní aithne go haontíos", "Ní uair chairde",
