@@ -72,7 +72,7 @@ export interface Plan {
 export function planReplacement(line: string, range: { y: number; from: number; to: number }, replacement: string): Plan | null {
   const chars = Array.from(line);
   if (range.from < 0 || range.to <= range.from || range.to > chars.length) return null;
-  const sa = planSa(chars, range, replacement) ?? planMa(chars, range, replacement) ?? planSan(chars, range, replacement);
+  const sa = planIrregular(chars, range, replacement) ?? planSa(chars, range, replacement) ?? planMa(chars, range, replacement) ?? planSan(chars, range, replacement);
   if (sa) return sa;
   const tokens: { from: number; to: number }[] = [];
   for (let i = range.from; i < range.to; i++) {
@@ -175,6 +175,18 @@ export function keepMutation(original: string, replacement: string): string {
   if (!m || mutationOf(replacement) || lc(m.plain[0]) !== lc(replacement[0])) return replacement;
   if (allCaps(m.plain)) return replacement; // an abbreviation (na gCE): not a word to mutate
   return m.apply(replacement) ?? replacement;
+}
+
+/**
+ * A particle and irregular verb replaced together ("níor rinne" -> "ní dhearna", both words, even
+ * where the verb offered looks nothing like the one written). Null unless both are two words and
+ * the replacement's verb is a form of one of these verbs.
+ */
+function planIrregular(chars: string[], range: { y: number; from: number; to: number }, replacement: string): Plan | null {
+  const flagged = chars.slice(range.from, range.to).join('');
+  const phrase = /^(?:(?:a|an|ní|go|nach|cá|dá|mura|sula|ina|faoina|lena|óna|trína) (?:n-|n(?=d)|bh(?=f))?(?:raibh|rabh|fuil|dh?earn|dh?each|fh?ac|fh?aigh|fh?uair|fh?uar|dh?úirt|dh?úr|íos)|níl(?:im|imid|tear)?$)/i;
+  if (!/^\S+\s+\S+$/.test(flagged) || !phrase.test(replacement)) return null;
+  return { range, word: matchCase(flagged, replacement) };
 }
 
 /**

@@ -993,7 +993,19 @@ DECADE <NP>ANYTHING</NP>:UATHA @singular-after-number
 <U>[Aa]</U> <V p="y" t="caite">([Mm][^hH']ANYTHING|UNLENITEDS)</V>:SEIMHIU
 #  catch now for better message than rule that follows
 #  "Cén fáth a bhí tú" would give "BACHOIR{ar}" otherwise
-<H>[Aa]</H> <VPAST>ABSPASTVERB</VPAST>:RELATIVE
+<H>[Aa]</H> <V>IRREGINDEP</V>:IRREGFORM @verb-irregular
+# CO17 5.4: the particle and the form of an irregular verb go together (an bhfaca, ní dhearna,
+# an bhfuair), so a wrong one of either is one error, answered with the whole phrase
+# (src/irregular.ts). Before the rules on the particle, lenition and eclipsis, which would each
+# report a part. First the particles that take the dependent form, with an independent one;
+# then the particles of the regular past, which these verbs do not take.
+[Aa]n|[Cc]á|[Dd]á|[Nn]ach|[Nn]í <V>IRREGINDEP</V>:IRREGFORM @verb-irregular
+<C>NONRFORMCONJ</C> <V>IRREGINDEP</V>:IRREGFORM @verb-irregular
+<S>NONRFORMPREP</S> <V>IRREGINDEP</V>:IRREGFORM @verb-irregular
+[Aa]r|[Cc]ár|[Dd]ár|[Nn]ár|[Nn]íor <V>IRREGANY</V>:IRREGFORM @verb-irregular
+  [Nn]?[Uu]air <E>[Aa]r <V>IRREGANY</V></E>:OK
+<C>RFORMCONJ</C> <V>IRREGANY</V>:IRREGFORM @verb-irregular
+<S>RFORMPREP</S> <V>IRREGANY</V>:IRREGFORM @verb-irregular
 # After áit, fáth, caoi and the like used adverbially the clause is indirect (ar + past),
 # but direct when the noun is the object of the verb (CO17 11.3.1(h) and its Nóta: Cén
 # fáth ar imigh siad?; Cad é an áit a cheannaigh sé?). The words cannot tell which: a hint.
@@ -4794,23 +4806,12 @@ AFTERTEN <D>a</D> <A>ceithre</A>:BACHOIR{a ceathair}
 [Uu]air [Aa]r:BACHOIR{uair a} @uair-direct
   <E>[Uu]air [Aa]r</E> <[^V]>ANYTHING</[^V]>:OK
 # CB p.132 #3; dependent forms of verb <=> dependent clause
-#  keep these near bottom so "níor fhacthas/raibh" gives "BACHOIR{ní}"
-#  instead of silly "no need for relative form"
 #. An oíche sin, sular chuaigh sé a chodladh, chuir sé litir fhada dom.
-<C>RFORMCONJ</C> <VPAST>ABSPASTVERB</VPAST>:RELATIVE
 #. Tá mioneolas faoinar rinne sé ansin.
-<S>RFORMPREP</S> <VPAST>ABSPASTVERB</VPAST>:RELATIVE
 #. Níor rinneadh a leithéid le fada agus ní raibh aon slat tomhais acu.
-[Aa]r|[Cc]ár|[Nn]ár|[Nn]íor <VPAST>ABSPASTVERB</VPAST>:RELATIVE
-# after nuair and uair the rule above reports ar itself (an uair ar chuamar: a chuamar)
-  [Nn]?[Uu]air <E>[Aa]r <VPAST>ABSPASTVERB</VPAST></E>:OK
 #. Teastaíonn uaidh an scéal a insint sula ngeobhaidh sé bás.
-<C>NONRFORMCONJ</C> <V>ABSNONPASTVERB</V>:RELATIVE
 #. Tá folúntas sa chomhlacht ina tá mé ag obair faoi láthair.
-<S>NONRFORMPREP</S> <V>ABSNONPASTVERB</V>:RELATIVE
 #. Ní gheobhaidh an mealltóir nathrach aon táille.
-#  apparently  " a gheobh*" is OK as direct relative
-[Aa]n|[Cc]á|[Dd]á|[Nn]ach|[Nn]í <V>ABSNONPASTVERB</V>:RELATIVE
 #  next three are the converse rules; dependent forms "in phrase" only
 #. Má dhearna sí praiseach de, thosaigh sí arís go bhfuair sí ceart é.
 #. Nuair a raibh mé óg.

@@ -87,10 +87,10 @@ cp <tmp>/rules/aonchiall.json <tmp>/rules/rialacha.json data/legacy-0.70/rules/
   except for spelling suggestions; for those, see `perl-wsl.sh`.
 - `make-golden.ts`, `make-golden-spelling.ts`: record new Perl output as test fixtures.
 - `drift.mjs`: agreement with the expected output in upstream `ga/triail.xml`
-  (currently 460 of 479 sentences identical). Some differences are intended (*an-scanradh*, a regular prefix formation, is not reported): the
+  (currently 452 of 479 sentences identical). Some differences are intended (*an-scanradh*, a regular prefix formation, is not reported): the
   rules in `grammar/` follow *An Caighdeán Oifigiúil* where upstream does not
   (e.g. *Ní hamháin*, *in 1982*, *mórsheisear iníonacha*, *chuig an banaltra*, *leis an farraige*, *thar an cuid*
-  (the dative rule, not the nominative feminine one), *ar fail* (*fáil*, not lenition), and *ag an tsiopa*, the
+  (the dative rule, not the nominative feminine one), *ar fail* (*fáil*, not lenition), *sular chuaigh* (irregular verbs: the message gives particle and verb together, *sula ndeachaigh*), and *ag an tsiopa*, the
   dative of Córas an tSéimhithe), and a phrase taken as one word can widen a reported span (*ón cur i gcéill*).
 - `browser-smoke.mjs`: checks a sentence in the built site in headless Edge or Chrome.
 

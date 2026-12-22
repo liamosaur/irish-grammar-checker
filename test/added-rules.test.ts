@@ -273,8 +273,20 @@ const cases: Case[] = [
   // nach before the autonomous past (nár craoladh); an eclipsed form is the past habitual
   { section: '11.6.2(a)', text: 'Sin é an stáisiún nach craoladh an clár.', rule: 'BACHOIR', words: 'nach craoladh', fixed: 'Sin é an stáisiún nár craoladh an clár.' },
   // the dependent form after fáth, which the interjected clause exception leaves alone
-  { section: '11.3.1(h)', text: 'Cén fáth a chuaigh siad ann?', rule: 'RELATIVE', words: 'a chuaigh', fixed: null },
-  // a hint after áit, fáth, caoi ...: ar unless the noun is the verb's object
+  { section: '11.3.1(h)', text: 'Cén fáth a chuaigh siad ann?', rule: 'BACHOIR', words: 'a chuaigh', fixed: 'Cén fáth a ndeachaigh siad ann?' },
+  // irregular verbs: the particle and the verb are corrected together
+  { section: '5.4', text: 'an chonaic tú mo mhadra?', rule: 'BACHOIR', words: 'an chonaic', fixed: 'an bhfaca tú mo mhadra?' },
+  { section: '5.4', text: 'ar chonaic tú mo mhadra?', rule: 'BACHOIR', words: 'ar chonaic', fixed: 'an bhfaca tú mo mhadra?' },
+  { section: '5.4', text: 'Ar bhfaca tú mo mhadra?', rule: 'BACHOIR', words: 'Ar bhfaca', fixed: 'An bhfaca tú mo mhadra?' },
+  { section: '5.4', text: 'Níor chonaic mé é.', rule: 'BACHOIR', words: 'Níor chonaic', fixed: 'Ní fhaca mé é.' },
+  { section: '5.4', text: 'Ní rinne sé é.', rule: 'BACHOIR', words: 'Ní rinne', fixed: 'Ní dhearna sé é.' },
+  { section: '5.4', text: 'Dúirt sé gur chuaigh siad abhaile.', rule: 'BACHOIR', words: 'gur chuaigh', fixed: 'Dúirt sé go ndeachaigh siad abhaile.' },
+  { section: '5.4', text: 'Cá bhí tú?', rule: 'BACHOIR', words: 'Cá bhí', fixed: 'Cá raibh tú?' },
+  { section: '5.4', text: 'Ar fuair tú é?', rule: 'BACHOIR', words: 'Ar fuair', fixed: 'An bhfuair tú é?' },
+  { section: '5.4', text: 'An gheobhaidh tú é?', rule: 'BACHOIR', words: 'An gheobhaidh', fixed: 'An bhfaighidh tú é?' },
+  { section: '5.4', text: 'Ní gheobhaidh sé é.', rule: 'BACHOIR', words: 'Ní gheobhaidh', fixed: 'Ní bhfaighidh sé é.' },
+  { section: '5.4', text: 'An tá tú ann?', rule: 'BACHOIR', words: 'An tá', fixed: 'An bhfuil tú ann?' },
+  { section: '5.4', text: 'Ní táim ann.', rule: 'BACHOIR', words: 'Ní táim', fixed: 'Nílim ann.' },
   { section: '11.3.1(h)', text: 'Cén áit a chuir tú é?', rule: 'WEAKBACHOIRAR', words: 'a chuir', fixed: 'Cén áit ar chuir tú é?' },
   // Citizens Information: a noun after the article that depends on the noun before it, in the
   // nominative instead of the genitive (CO17 1.5.1, 1.5.2); a hint; its fix (the genitive) is tested in test/forms.test.ts

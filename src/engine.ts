@@ -4,6 +4,7 @@
 // All text inside the engine is "Latin-1 safe": every UTF-16 unit is < 256,
 // matching the Perl engine which transcodes input to iso-8859-1.
 
+import { irregularPhrase } from './irregular.ts';
 import type { GramadoirData, GrammarError, MorphRuleJson, RuleJson } from './types.ts';
 import { keepMinority, markDatives } from './datives.ts';
 import { applyRules, compileRule, type CompiledRule } from './rules.ts';
@@ -1103,6 +1104,12 @@ export class Gramadoir {
           const midSentence = /\S/.test(plain.slice(0, Math.max(0, offset)));
           fada = midSentence && /^[A-ZÁÉÍÓÚ]/.test(errortext) ? [] : this.commonerNearMisses(errortext);
           if (!fada.length) continue;
+        }
+        // IRREGFORM (grammar/rialacha-ga.in): the message gives the particle and verb that go together.
+        if (msgm[1] === 'IRREGFORM') {
+          const phrase = irregularPhrase(errortext, !/\p{L}/u.test(plain.slice(0, Math.max(0, offset)).split(/[.,;:!?]/).pop()!));
+          if (phrase === null) continue;
+          msgm[1] = `BACHOIR{${phrase}}`;
         }
         if (this.opts.namedParts) msgm[1] = this.tidyParts(msgm[1], errortext);
         if (!this.opts.derivedWords && /^(MOIRF|MOIRFREIMIR)\{/.test(msgm[1])) continue;
