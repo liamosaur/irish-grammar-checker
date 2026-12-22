@@ -110,6 +110,25 @@ cp <tmp>/rules/aonchiall.json <tmp>/rules/rialacha.json data/legacy-0.70/rules/
   not a verdict; and a wrong word the checker accepts counts as ok. `--out fixes.tsv` writes
   every fix with its later steps.
 
+## Performance
+
+`npm run perf` (`tools/perf.ts`, under a minute) compares the working tree with the
+baseline commit in `test/perf.json`: loading, the first check, checking speed, a long
+unpunctuated sentence, memory and download size. Both run on the same machine and the
+same text, and it exits with an error when a figure is over its budget. It is not part
+of `node --test`, which runs files in parallel and would upset the timings; close other
+heavy work while it runs.
+
+`node tools/perf.ts --rules` names the slow rules (those of `rialacha-ga.in` only;
+tagging is not broken down). `--ref HEAD` measures the uncommitted changes alone.
+When a slowdown is worth its cost, commit and run `node tools/perf.ts --accept` to move
+the baseline. The baseline should otherwise stay put, so that small slowdowns add up
+against the budget.
+
+`node tools/perf-phone.ts` measures the same on an Android phone over adb: the baseline and
+the working tree in the phone's Chrome, and the installed debug build of the app. It only
+reports; there are no budgets.
+
 ## Reasons
 
 `grammar/reasons.tsv` explains why a rule applies, with its section of *An Caighdeán Oifigiúil*

@@ -1,0 +1,4 @@
+{
+  "baseline": "fe24332e3632ffff3b0d96f6aa986c58b3e91862",
+  "budget": { "load": 15, "first": 15, "check": 10, "long": 15, "memory": 10, "size": 5 }
+}
