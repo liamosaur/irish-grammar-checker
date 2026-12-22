@@ -223,6 +223,9 @@ const cases: Case[] = [
   // a short object pronoun after a prepositional pronoun or time adverb (a hint: usage, not CO17)
   { section: 'usage', text: 'An dtabharfaidh tú é dúinn?', rule: 'WEAKPRONOUNORDER', words: 'dtabharfaidh tú é dúinn', fixed: 'An dtabharfaidh tú dúinn é?' },
   { section: 'usage', text: 'Déan é anois.', rule: 'WEAKPRONOUNORDER', words: 'Déan é anois', fixed: 'Déan anois é.' },
+  { section: '7.2.1', text: 'B\'é Seán é.', rule: 'WEAKCOPULAB', words: 'B\'é', fixed: 'Ba é Seán é.' },
+  { section: '7.2.1', text: 'B\'iad na daoine iad.', rule: 'WEAKCOPULAB', words: 'B\'iad', fixed: 'Ba iad na daoine iad.' },
+  { section: '7.2.1', text: 'B\'ann a tharla sé.', rule: 'WEAKCOPULAB', words: 'B\'ann', fixed: 'Ba ann a tharla sé.' },
   { section: '6.1.1(f)', text: 'Ba ghá dóibh dréimire níos fearr a fáil.', rule: 'SEIMHIU', words: 'níos fearr a fáil', fixed: 'Ba ghá dóibh dréimire níos fearr a fháil.' },
   { section: '7.3.4', text: 'Murar comhalta cláraithe é, ní raibh aon seans aige.', rule: 'SEIMHIU', words: 'Murar comhalta', fixed: 'Murar chomhalta cláraithe é, ní raibh aon seans aige.' },
   { section: '7.3.5', text: "Dá b'fhear saibhir é, thabharfadh sé síntiús.", rule: 'URU', words: "Dá b'fhear", fixed: "Dá mb'fhear saibhir é, thabharfadh sé síntiús." },

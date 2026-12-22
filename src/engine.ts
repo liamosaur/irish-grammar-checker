@@ -92,6 +92,12 @@ export interface GramadoirOptions {
    */
   hyphenFix?: boolean;
   /**
+   * Report b' written for ba before a pronoun, preposition or adverb (b'é, b'ann), which CO17
+   * 7.2.1B(b) writes in full, as a hint of its own (WEAKCOPULAB) rather than as a non-standard or
+   * unknown word. On by default; the Perl library does not, so the parity tests turn it off.
+   */
+  shortCopula?: boolean;
+  /**
    * Leave alone a word with a digit in it that is not in the word list (9rn, 2km, CO2, RFA1): the
    * unknown-word messages only ever flagged times, units and form codes. On by default; the Perl
    * library flags them, so the parity tests turn it off.
@@ -212,7 +218,7 @@ export class Gramadoir {
   private inCompound = false;
 
   constructor(data: GramadoirData, opts: GramadoirOptions = {}) {
-    this.opts = { unigramTagging: true, fixSpelling: false, datives: false, hyphenFix: true, skipDigitWords: true, abbreviations: true, fadaSuggestions: true, capsNoNearMiss: true, prefixSuggestions: true, compoundLenition: true, nonStandardCompounds: false, namedParts: true, rareNeedsMatch: true, derivedWords: false, pluralHint: true, ...opts };
+    this.opts = { unigramTagging: true, fixSpelling: false, datives: false, hyphenFix: true, skipDigitWords: true, abbreviations: true, fadaSuggestions: true, capsNoNearMiss: true, prefixSuggestions: true, compoundLenition: true, nonStandardCompounds: false, namedParts: true, rareNeedsMatch: true, derivedWords: false, pluralHint: true, shortCopula: true, ...opts };
     this.focail = data.lexicon.map(toMap);
     this.eile = toMap(data.eile);
     this.earraidi = toMap(data.earraidi);
@@ -1085,6 +1091,10 @@ export class Gramadoir {
 
         const msgm = /^<E msg="(.+?)"(?: r="([^"]+)")?( fix="n")?>$/.exec(thiserror);
         if (!msgm) continue;
+        // CO17 7.2.1B(b): ba, not b', before these; B'in, b'eo, b'iúd and b' before a noun or
+        // adjective are standard and not listed.
+        const short = this.opts.shortCopula ? /^(m?)b['’](é|í|ea|éard|eisean|ise|iad|iadsan|ann|anseo|ansin|as|ar)$/i.exec(errortext) : null;
+        if (short) msgm[1] = `WEAKCOPULAB{${short[1] ? 'mba' : 'ba'}_${short[2].toLowerCase()}}`;
         const sugg = /^MOLADH\{(.*)\}$/.exec(msgm[1]);
         const unknown = !sugg && this.opts.fixSpelling && /^(GRAM|ANAITHNID)\b/.test(msgm[1]);
         let fada = unknown && this.opts.fadaSuggestions ? this.fadaNearMisses(errortext) : [];

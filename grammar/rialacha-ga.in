@@ -5694,6 +5694,9 @@ háirithe:INPHRASE{go háirithe}
   <E><N>ANYTHING</N> <NCS>ANYTHING</NCS></E> <R>ANYTHING</R>:OK
 # de or do shortened before a vowel (16 bliana d'aois: CO17 10.2.5(a))
   <E><N>ANYTHING</N> <NCS>[DdBbMm]'ANYTHING</NCS></E>:OK
+# bliain keeps the form it takes with numbers (scór bliain, na céadta bliain; FGB bliain: "pl. form with
+# numerals -ana"; CO17 9.3 asks for the genitive plural of other nouns here: na céadta daoine)
+  <E><N>([Cc]h?éadta|[Gg]céadta|[Mm]h?ílte|[Ss]h?cór|[Mm]h?illiúi?n)</N> <NCS>bliain</NCS></E>:OK
 # numbers and words of quantity, which have forms of their own after them (9.3.9: fiche bliain;
 # meáchan fiche leabhar mór; 9.4.2, 9.4.3: moltaí bheirt chumadóirí; 9.5: an t-ochtú cuid; 9.3.1:
 # dhá mhí dhéag; an t-aon eisceacht; ceachtar dlíodóir; cúpla eisceacht)
