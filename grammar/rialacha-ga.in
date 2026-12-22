@@ -4743,6 +4743,13 @@ CLAUSESTART [Bb]í <P>([Mm]é|[Ss]é|[Ss]í|[Ss]iad|[Ss]inn|[Mm]uid|[Ss]ibh|[Mm]
 # A lenited noun opening a clause before the article is usually a noun used for the verb, whose
 # past is lenited there (Thuairisc an Chomhairle for Thuairiscigh): a hint, as the verb meant is unknown
 CLAUSESTART <N>LENITED</N> <T>ANYTHING</T>:WEAKNOUNVERB
+# A short object pronoun usually comes after a prepositional pronoun or a time adverb (Thug sé
+# dom é; Déan anois é). A hint: usage, not a CO17 rule. Marked only straight after a verb or its
+# subject pronoun, where é, í, iad is the object (not the copula: Is mór an onóir é dom).
+<V p="[yn]" t="ANYTHING">ANYTHING</V> <P>([Mm]é|[Tt]ú|[Ss]é|[Ss]í|[Ss]inn|[Mm]uid|[Ss]ibh|[Ss]iad)</P> <P>(é|í|iad)</P> <O>ANYTHING</O>:WEAKPRONOUNORDER
+<V p="[yn]" t="ANYTHING">ANYTHING</V> <P>([Mm]é|[Tt]ú|[Ss]é|[Ss]í|[Ss]inn|[Mm]uid|[Ss]ibh|[Ss]iad)</P> <P>(é|í|iad)</P> (anois|inniu|amárach|anocht|inné|aréir|arís|láithreach):WEAKPRONOUNORDER
+<V p="[yn]" t="ANYTHING">ANYTHING</V> <P>(é|í|iad)</P> <O>ANYTHING</O>:WEAKPRONOUNORDER
+<V p="[yn]" t="ANYTHING">ANYTHING</V> <P>(é|í|iad)</P> (anois|inniu|amárach|anocht|inné|aréir|arís|láithreach):WEAKPRONOUNORDER
 # a + bí is the relative with the past (an t-airgead a bhí aige; Maidin sách fuar a bhí ann): no
 # imperative follows a; bí is read as a noun here
 <[DGU]>[Aa]</[DGU]> <[NV]>[Bb]í</[NV]>:SEIMHIU @verb-after-a-ma

@@ -218,6 +218,9 @@ const cases: Case[] = [
   { section: '10.2.13, 7.3.2', text: 'Ní féidir liom ag obair anocht.', rule: 'NOAGVN', words: 'Ní féidir liom ag obair', fixed: 'Ní féidir liom obair anocht.' },
   { section: '10.2.13, 7.3.2', text: 'Ba cheart dom ag dul abhaile.', rule: 'NOAGVN', words: 'Ba cheart dom ag dul', fixed: 'Ba cheart dom dul abhaile.' },
   { section: '10.2.13, 7.3.2', text: 'Is gá dóibh ag fanacht anseo.', rule: 'NOAGVN', words: 'Is gá dóibh ag fanacht', fixed: 'Is gá dóibh fanacht anseo.' },
+  // a short object pronoun after a prepositional pronoun or time adverb (a hint: usage, not CO17)
+  { section: 'usage', text: 'An dtabharfaidh tú é dúinn?', rule: 'WEAKPRONOUNORDER', words: 'dtabharfaidh tú é dúinn', fixed: 'An dtabharfaidh tú dúinn é?' },
+  { section: 'usage', text: 'Déan é anois.', rule: 'WEAKPRONOUNORDER', words: 'Déan é anois', fixed: 'Déan anois é.' },
   { section: '6.1.1(f)', text: 'Ba ghá dóibh dréimire níos fearr a fáil.', rule: 'SEIMHIU', words: 'níos fearr a fáil', fixed: 'Ba ghá dóibh dréimire níos fearr a fháil.' },
   { section: '7.3.4', text: 'Murar comhalta cláraithe é, ní raibh aon seans aige.', rule: 'SEIMHIU', words: 'Murar comhalta', fixed: 'Murar chomhalta cláraithe é, ní raibh aon seans aige.' },
   { section: '7.3.5', text: "Dá b'fhear saibhir é, thabharfadh sé síntiús.", rule: 'URU', words: "Dá b'fhear", fixed: "Dá mb'fhear saibhir é, thabharfadh sé síntiús." },

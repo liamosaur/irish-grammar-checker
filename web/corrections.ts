@@ -478,6 +478,11 @@ export function proposeFix(rule: string, flagged: string, before = '', unit?: st
     const m = /^(\s*a\s+)(\S+)([\s\S]*)$/i.exec(flagged);
     if (m) { const changed = lenite(m[2]); return changed === null ? null : m[1] + changed + m[3]; }
   }
+  // A hint: the object pronoun goes after the word that follows it (é dúinn -> dúinn é).
+  if (rule === 'WEAKPRONOUNORDER') {
+    const m = /^([\s\S]*\s)(é|í|iad)(\s+)(\S+)(\s*)$/i.exec(flagged);
+    return m ? m[1] + m[4] + m[3] + m[2] + m[5] : null;
+  }
   const inside = rule === 'PREFIXH' ? hPrefix : rule === 'NISEIMHIU' ? unlenite : null;
   if (inside) {
     const words = [...flagged.matchAll(/\S+/g)];
