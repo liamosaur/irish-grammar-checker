@@ -35,8 +35,8 @@ const macros = parseMacros(macraSrc);
 if (macros.some(([f, t]) => /[^\u0000-ÿ]/.test(f + t))) throw new Error('grammar/macra-ga.meta.pl: a macro with a character outside Latin-1');
 
 // Words that the rules may use besides the macros: filled in below (CLAUSESTART ... VNLATER)
-// or by src/engine.ts when the rules load (VERBALNOUN, VNPLAIN).
-const PLACEHOLDERS = ['CLAUSESTART', 'CLAUSEEND', 'AFTERFEMNAME', 'AFTERNOUNANDGEN', 'AFTERNOUNANDADJS', 'AFTERTEN', 'AFTERMANNERNOUN', 'AFTERHEADNOUN', 'AFTEROBJECTVERB', 'AFTERCOPULA', 'VNLATER', 'VERBALNOUN', 'VNPLAIN'];
+// or by src/engine.ts when the rules load (VERBALNOUN, VNPLAIN, PASTSTEM).
+const PLACEHOLDERS = ['CLAUSESTART', 'CLAUSEEND', 'AFTERFEMNAME', 'AFTERNOUNANDGEN', 'AFTERNOUNANDADJS', 'AFTERTEN', 'AFTERMANNERNOUN', 'AFTERHEADNOUN', 'AFTEROBJECTVERB', 'AFTERCOPULA', 'VNLATER', 'VERBALNOUN', 'VNPLAIN', 'PASTSTEM', 'AFTERCONJ'];
 
 // The rule files: grammar/<name>-ga.in (UTF-8; rules in Latin-1, comments in anything).
 // tools/upstream-diff.mjs lists the changes since the An Gramadóir commit they came from.
@@ -169,6 +169,8 @@ console.table(Object.fromEntries(Object.entries(extracted).map(([name, { rules }
 // AFTERNOUNANDADJS, a first word, matches after the same nouns and one or more adjectives, with or
 // without commas between them: every adjective in the list agrees with the noun, and a vowel-initial
 // one can't show lenition (seirbhís ghairmiúil, éifeachtach, chúirtéiseach; CO17 4.2).
+// AFTERCONJ, a first word, matches after ach or agus, which open a clause; the conjunction is kept
+// out of the mark.
 // AFTERTEN, a first word, matches after one of the tens (fiche ... nócha), kept out of the mark
 // (fiche a dhá: only a dhá is marked, CO17 9.3.10(c)(ii)).
 // AFTERMANNERNOUN, a first word, matches after one of the nouns of CO17 11.3.1(h)
@@ -206,6 +208,7 @@ const ADJ = '(?:<E[^>]*>)?<A[^>]*>[^<]+</A>(?:</E>)?';
 const BIVERB_RE = macros.find(([f]) => f === 'BIVERB')[1];
 const STARTS = {
   CLAUSESTART: '(?<=(?:<line>|[.,;:!?("\']) )',
+  AFTERCONJ: '(?<=<[A-Z][^>]*>(?:[Aa]ch|[Aa]gus)</[A-Z]> )',
   AFTERFEMNAME: '(?<=<N pl="n" gnt="n" gnd="f">[^<]+</N> <E[^>]*><X>[A-ZÁÉÍÓÚ][^<]*</X></E> )',
   AFTERNOUNANDGEN: `(?<=${LENITINGNOUN} (?:<E[^>]*>)?<N[^>]* gnt="y"[^>]*>[^<]+</N>(?:</E>)? )`,
   AFTERNOUNANDADJS: `(?<=${LENITINGNOUN}(?:</E>)? (?:${ADJ},? )+)`,
@@ -288,6 +291,8 @@ for (const row of fs.readFileSync(path.join(here, '..', 'grammar', 'messages.tsv
   used.add(id);
   for (const name of ids.split('=')) messageReasons[name] = id;
 }
+// Forms of a rule's reason that web/reasons.ts picks between by the correction.
+if (used.has('verb-irregular')) for (const form of ['past', 'particle', 'tense']) used.add(`verb-irregular-${form}`);
 for (const id of Object.keys(reasons)) if (!used.has(id)) problems.push(`grammar/reasons.tsv: ${id} is not used by any rule`);
 if (problems.length) throw new Error(`${problems.length} problems in grammar/:\n${problems.join('\n')}`);
 fs.mkdirSync(path.join(outDir, 'rules'), { recursive: true });

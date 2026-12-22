@@ -4,7 +4,7 @@
 /** Rules whose message quotes the word that should replace the flagged one. */
 // MIMHOIRF quotes only the root (buntaiste, buntáiste); the engine offers the corrected word as a
 // suggestion instead (míbhuntáiste).
-export const QUOTES_REPLACEMENT = new Set(['MICHEART', 'BACHOIR', 'WEAKBACHOIRAR', 'WEAKBACHOIRA', 'WEAKBACHOIRMA', 'WEAKGURAB', 'WEAKCOPULAB', 'CAIGHDEAN', 'IONADAI', 'INPHRASE', 'COMHSEIMHIU']);
+export const QUOTES_REPLACEMENT = new Set(['MICHEART', 'BACHOIR', 'WEAKBACHOIRAR', 'WEAKBACHOIRA', 'WEAKBACHOIRMA', 'WEAKGURAB', 'WEAKCOPULAB', 'CAIGHDEAN', 'IONADAI', 'INPHRASE', 'COMHSEIMHIU', 'WEAKTEIGH']);
 
 /** Messages whose quoted alternatives are shown joined by "or" (/Bruiséil/ or /Bruiséile/). */
 export const OR_JOINED = new Set(['CAIGHDEAN', 'IONADAI', 'CAIGHMOIRF', 'DROCHMHOIRF']);
@@ -184,8 +184,8 @@ export function keepMutation(original: string, replacement: string): string {
  */
 function planIrregular(chars: string[], range: { y: number; from: number; to: number }, replacement: string): Plan | null {
   const flagged = chars.slice(range.from, range.to).join('');
-  const phrase = /^(?:(?:a|an|ní|go|nach|cá|dá|mura|sula|ina|faoina|lena|óna|trína) (?:n-|n(?=d)|bh(?=f))?(?:raibh|rabh|fuil|dh?earn|dh?each|fh?ac|fh?aigh|fh?uair|fh?uar|dh?úirt|dh?úr|íos)|níl(?:im|imid|tear)?$)/i;
-  if (!/^\S+\s+\S+$/.test(flagged) || !phrase.test(replacement)) return null;
+  const phrase = /^(?:(?:a|an|ní|go|nach|cá|dá|mura|sula|ina|faoina|lena|óna|trína) (?:n-|n(?=d)|bh(?=f))?(?:raibh|rabh|fuil|dh?earn|dh?each|fh?ac|fh?aigh|fh?uair|fh?uar|dh?úirt|dh?úr|íos)|níl(?:im|imid|tear)?$|(?:ar|níor|gur|nár|cár|dár|murar|sular|inar|faoinar|lenar|ónar|trínar) (?:thug|tháinig|rug|chuala)$|(?:bhí|rinne|chonaic|fuair|chuaigh|dúirt|thug|tháinig|rug|chuala) (?:mé|tú|sé|sí|muid|sibh|siad)(?: (?:é|í|iad))?$)/i;
+  if (!/^\S+(?:\s+\S+){1,2}$/.test(flagged) || !phrase.test(replacement)) return null;
   return { range, word: matchCase(flagged, replacement) };
 }
 
@@ -541,6 +541,8 @@ export interface NoteLike { rule: string; msg: string; suggestions: string[]; fi
 export function quotedOptions(v: NoteLike, line?: string): string[] {
   if (!QUOTES_REPLACEMENT.has(v.rule) || v.noFix) return [];
   const all = [...v.msg.matchAll(/\/([^/]+)\//g)].flatMap((m) => quotedParts(m[1]).filter((p) => p.option).map((p) => p.text));
+  // WEAKTEIGH names the verb found before the replacement, which alone is offered
+  if (v.rule === 'WEAKTEIGH') return all.slice(-1);
   if (line === undefined || !v.range) return all;
   const chars = Array.from(line);
   const flagged = chars.slice(v.range.from, v.range.to).join('').trim().toLowerCase();

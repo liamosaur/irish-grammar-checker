@@ -1006,6 +1006,37 @@ DECADE <NP>ANYTHING</NP>:UATHA @singular-after-number
   [Nn]?[Uu]air <E>[Aa]r <V>IRREGANY</V></E>:OK
 <C>RFORMCONJ</C> <V>IRREGANY</V>:IRREGFORM @verb-irregular
 <S>RFORMPREP</S> <V>IRREGANY</V>:IRREGFORM @verb-irregular
+# thar is read as the preposition, which cannot follow níor
+[Nn]íor thar:IRREGFORM @verb-irregular
+# téigh with its h after a particle that takes a dependent form is no form of either verb
+[Aa]n|[Cc]á|[Dd]á|[Nn]ach|[Nn]í <V>[Tt]héigh</V>:IRREGFORM @verb-irregular
+<C>NONRFORMCONJ</C> <V>[Tt]héigh</V>:IRREGFORM @verb-irregular
+# After a past particle, théigh is correct for "heated", but is what a learner writes for "went"
+# by treating téigh as regular: a hint
+[Aa]r|[Cc]ár|[Dd]ár|[Nn]ár|[Nn]íor <V>[Tt]héigh</V>:WEAKTEIGH @verb-irregular
+<C>RFORMCONJ</C> <V>[Tt]héigh</V>:WEAKTEIGH @verb-irregular
+<S>RFORMPREP</S> <V>[Tt]héigh</V>:WEAKTEIGH @verb-irregular
+# The same without a particle: the basic form, opening a clause before its subject, used as a
+# past tense (dhéan mé, tar sé), or following ach or agus. With its h it cannot be the imperative,
+# so any subject shows it
+CLAUSESTART <V>([Bb]í|[Dd]héan|[Ff]heic|[Ff]haigh|[Tt]habhair|[Bb]heir|[Cc]hlois)</V> (mé|tú|sé|sí|muid|sibh|siad):IRREGPAST @verb-irregular
+AFTERCONJ <V>([Bb]í|[Dd]héan|[Ff]heic|[Ff]haigh|[Tt]habhair|[Bb]heir|[Cc]hlois)</V> (mé|tú|sé|sí|muid|sibh|siad):IRREGPAST @verb-irregular
+# Without the h, mé, muid and sibh may be the object of an imperative (tabhair mé abhaile), so
+# only the subject forms show it, except with tar and abair, which take no such object, or
+# where a second pronoun is the object (déan mé é)
+CLAUSESTART <V>([Dd]éan|[Ff]eic|[Ff]aigh|[Tt]abhair|[Bb]eir|[Cc]lois|[Aa]bair|[Tt]ar|[Tt]éigh)</V> (tú|sé|sí|siad):IRREGPAST @verb-irregular
+  <E><V>ANYTHING</V> tú</E> féin:OK
+AFTERCONJ <V>([Dd]éan|[Ff]eic|[Ff]aigh|[Tt]abhair|[Bb]eir|[Cc]lois|[Aa]bair|[Tt]ar|[Tt]éigh)</V> (tú|sé|sí|siad):IRREGPAST @verb-irregular
+  <E><V>ANYTHING</V> tú</E> féin:OK
+CLAUSESTART <V>([Tt]ar|[Aa]bair)</V> (mé|muid|sibh):IRREGPAST @verb-irregular
+AFTERCONJ <V>([Tt]ar|[Aa]bair)</V> (mé|muid|sibh):IRREGPAST @verb-irregular
+CLAUSESTART <V>([Dd]éan|[Ff]eic|[Ff]aigh|[Tt]abhair|[Bb]eir|[Cc]lois)</V> (mé|muid|sibh) (é|í|iad):IRREGPAST @verb-irregular
+AFTERCONJ <V>([Dd]éan|[Ff]eic|[Ff]aigh|[Tt]abhair|[Bb]eir|[Cc]lois)</V> (mé|muid|sibh) (é|í|iad):IRREGPAST @verb-irregular
+CLAUSESTART <V>[Tt]éigh</V> (mé|muid|sibh):IRREGPAST @verb-irregular
+AFTERCONJ <V>[Tt]éigh</V> (mé|muid|sibh):IRREGPAST @verb-irregular
+# Correct for the verb to heat: a hint, as after a particle
+CLAUSESTART <V>[Tt]héigh</V> (mé|tú|sé|sí|muid|sibh|siad):WEAKTEIGH @verb-irregular
+AFTERCONJ <V>[Tt]héigh</V> (mé|tú|sé|sí|muid|sibh|siad):WEAKTEIGH @verb-irregular
 # After áit, fáth, caoi and the like used adverbially the clause is indirect (ar + past),
 # but direct when the noun is the object of the verb (CO17 11.3.1(h) and its Nóta: Cén
 # fáth ar imigh siad?; Cad é an áit a cheannaigh sé?). The words cannot tell which: a hint.
@@ -1579,7 +1610,9 @@ INITIALMBAPOST:NIURU
 <N pl="y" gnt="n" gnd="f">[Cc]haoirigh</NP> <A pl="y" gnt="n">LENITED</A>:NIDARASEIMHIU
 # CB p.132 #4
 #. Cár fág tú eisean?
+# A past tense missing its h (níor buail) is left to the lenition rule below each of these
 <Q>[Cc]ár</Q> <VNOTPAST>ANYTHING</VNOTPAST>:BACHOIR{cá}
+  <Q>[Cc]ár</Q> <VNOTPAST>PASTSTEM</VNOTPAST>:OK
 # CB p.133 #12.a
 <Q>[Cc]ár</Q> <VPAST>PASTNORFORMLEN</VPAST>:BACHOIR{cá}
 # CB p.19 #13, p.132 #5
@@ -1740,6 +1773,7 @@ g?[Cc]h?eathair:INPHRASE{a ceathair, faoi cheathair}
 <U>[Cc]ha</U> INITIALVOWELORF:BACHOIR{chan}
 # OD cha, compare CB p.132 #4 rules
 <U>[Cc]har</U> <VNOTPAST>ANYTHING</VNOTPAST>:BACHOIR{cha}
+  <U>[Cc]har</U> <VNOTPAST>PASTSTEM</VNOTPAST>:OK
 # by analogy
 <U>[Cc]har</U> <VPAST>PASTNORFORMLEN</VPAST>:BACHOIR{cha}
 # by analogy
@@ -2014,6 +2048,7 @@ g?[Cc]h?úig <NP>ANYTHING</NP>:UATHA @singular-after-number
   <D>[Dd]ár</D> <A pl="n" gnt="n">[Dd]há</A>:OK
 # CB p.132 #4
 [Dd]ár <VNOTPAST>ANYTHING</VNOTPAST>:BACHOIR{dá}
+  [Dd]ár <VNOTPAST>PASTSTEM</VNOTPAST>:OK
 # CB p.133 #12.a
 [Dd]ár <VPAST>PASTNORFORMLEN</VPAST>:BACHOIR{dá}
 # CB p.132 #5 (unlenited "~ dúirt" trapped by previous rule)
@@ -2441,6 +2476,7 @@ dhó:IONADAI{dó}
   <S>[Ff]aoina</S> <V>ABSNONPASTVERB</V>:OK
 # CB p.132 #4
 <S>[Ff]aoinar</S> <VNOTPAST>ANYTHING</VNOTPAST>:BACHOIR{faoina}
+  <S>[Ff]aoinar</S> <VNOTPAST>PASTSTEM</VNOTPAST>:OK
 # CB p.133 #12.a
 <S>[Ff]aoinar</S> <VPAST>PASTNORFORMLEN</VPAST>:BACHOIR{faoina}
 # CB p.132 #5 (unlenited "~ dúirt" trapped by previous rule)
@@ -2671,6 +2707,7 @@ dhó:IONADAI{dó}
 # CB p.132 #4
 #. Ba mhaith liom gur bhfágann daoine óga an scoil agus iad ullmhaithe.
 <C>[Gg]ur</C> <VNOTPAST>ANYTHING</VNOTPAST>:BACHOIR{go}
+  <C>[Gg]ur</C> <VNOTPAST>PASTSTEM</VNOTPAST>:OK
 # A root form after gur is a past tense without its lenition (gur tuig sé: the SEIMHIU rule
 # below), not the imperative; except for the irregular verbs, whose imperative is not the past
 # stem (CO17 5.4): the next rule reports those.
@@ -2843,6 +2880,7 @@ dhó:IONADAI{dó}
   <S>[Ii]na</S> <V>ABSNONPASTVERB</V>:OK
 # CB p.132 #4
 <S>[Ii]nar</S> <VNOTPAST>ANYTHING</VNOTPAST>:BACHOIR{ina}
+  <S>[Ii]nar</S> <VNOTPAST>PASTSTEM</VNOTPAST>:OK
 # CB p.133 #12.a
 <S>[Ii]nar</S> <VPAST>PASTNORFORMLEN</VPAST>:BACHOIR{ina}
 # CB p.132 #5 (unlenited "~ dúirt" trapped by previous rule)
@@ -3012,6 +3050,7 @@ dhó:IONADAI{dó}
 # CB p.132 #4
 #. Cuir alt eile lenar bhfuil scríofa agat i gCeist a trí.
 <S>[Ll]enar</S> <VNOTPAST>ANYTHING</VNOTPAST>:BACHOIR{lena}
+  <S>[Ll]enar</S> <VNOTPAST>PASTSTEM</VNOTPAST>:OK
 # CB p.133 #12.a
 <S>[Ll]enar</S> <VPAST>PASTNORFORMLEN</VPAST>:BACHOIR{lena}
 # CB p.132 #5 (unlenited "~ dúirt" trapped by previous rule)
@@ -3194,6 +3233,7 @@ dhó:IONADAI{dó}
 # CB p.132 #4
 #. Murar chruthaítear lá agus oíche... teilgim uaim sliocht Iacóib.
 <C>[Mm]urar</C> <VNOTPAST>ANYTHING</VNOTPAST>:BACHOIR{mura}
+  <C>[Mm]urar</C> <VNOTPAST>PASTSTEM</VNOTPAST>:OK
 # CB p.133 #12.a
 <C>[Mm]urar</C> <VPAST>PASTNORFORMLEN</VPAST>:BACHOIR{mura}
 # CB p.19 #13, p.132 #5
@@ -3322,6 +3362,7 @@ dhó:IONADAI{dó}
 <N pl="n" gnt="n" gnd="m">[Nn]aonúr</N> <N pl="n" gnt="n" gnd="f">m?bh?ean</N>:BACHOIR{ban}
 # CB p.132 #4 (implicit), OD nach/nár
 [Nn]ár <VNOTPASTSUBJ>ANYTHING</VNOTPASTSUBJ>:BACHOIR{nach}
+  [Nn]ár <VNOTPASTSUBJ>PASTSTEM</VNOTPASTSUBJ>:OK
 # As for gur: a root form after nár is a past tense without its lenition (Nár pós sé riamh?),
 # except for the irregular verbs (CO17 5.4).
   <E>[Nn]ár <V p="y" t="ord">ANYTHING</V></E>:OK
@@ -3441,6 +3482,7 @@ dhó:IONADAI{dó}
   <T>[Nn]a</T> <E><N pl="n" gnt="y" gnd="f">ANYTHING</N></E>:OK
 # CB p.132 #4
 [Nn]íor <VNOTPAST>ANYTHING</VNOTPAST>:BACHOIR{ní}
+  [Nn]íor <VNOTPAST>PASTSTEM</VNOTPAST>:OK
 # CB p.133 #12.a
 #. "Tá," ar sise, "ach níor fhacthas é sin."
 [Nn]íor <VPAST>PASTNORFORMLEN</VPAST>:BACHOIR{ní}
@@ -3618,6 +3660,7 @@ h?[Oo]cht <N>ANYTHING</N> <N pl="n" gnt="n">[Dd]h?éag</N> <A>UNLENITED</A>:SEIM
 # CB p.132 #4
 #. Seo teaghlach ag a bhfuil go leor fadhbanna agus ónar dteastaíonn tacaíocht atá dírithe.
 <S>[Óó]nar</S> <VNOTPAST>ANYTHING</VNOTPAST>:BACHOIR{óna}
+  <S>[Óó]nar</S> <VNOTPAST>PASTSTEM</VNOTPAST>:OK
 # CB p.133 #12.a
 <S>[Óó]nar</S> <VPAST>PASTNORFORMLEN</VPAST>:BACHOIR{óna}
 # CB p.132 #5 (unlenited "~ dúirt" trapped by previous rule)
@@ -3996,6 +4039,7 @@ h?[Oo]cht <N>ANYTHING</N> <N pl="n" gnt="n">[Dd]h?éag</N> <A>UNLENITED</A>:SEIM
   <C>[Ss]ula</C> <R>i bhfad</R>:OK
 # CB p.132 #4
 <C>[Ss]ular</C> <VNOTPAST>ANYTHING</VNOTPAST>:BACHOIR{sula}
+  <C>[Ss]ular</C> <VNOTPAST>PASTSTEM</VNOTPAST>:OK
 # CB p.133 #12.a
 <C>[Ss]ular</C> <VPAST>PASTNORFORMLEN</VPAST>:BACHOIR{sula}
 # CB p.19 #13, p.132 #5
@@ -4173,6 +4217,7 @@ d?[Tt]h?rí <N>ANYTHING</N> <N pl="n" gnt="n">[Dd]h?éag</N> <A>UNLENITED</A>:SE
 # CB p.132 #4
 #. Is mar a chéile an próiseas trínar ndéantar é seo.
 <S>[Tt]rínar</S> <VNOTPAST>ANYTHING</VNOTPAST>:BACHOIR{trína}
+  <S>[Tt]rínar</S> <VNOTPAST>PASTSTEM</VNOTPAST>:OK
 # CB p.133 #12.a
 <S>[Tt]rínar</S> <VPAST>PASTNORFORMLEN</VPAST>:BACHOIR{trína}
 # CB p.132 #5 (unlenited "~ dúirt" trapped by previous rule)

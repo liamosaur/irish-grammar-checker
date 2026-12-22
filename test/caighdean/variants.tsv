@@ -1271,12 +1271,12 @@ wrong	h-	hard → ard	chomh	Bhí an crann crónghiúise chomh ard le foirgneamh 
 	lenition	bheirinn → beirinn		beirinn	bheirinn	5	Tábla 5O	90	0	-
 	lenition	bheirteá → beirteá		beirteá	bheirteá	5	Tábla 5O	90	0	-
 	lenition	bheirtí → beirtí		beirtí	bheirtí	5	Tábla 5O	90	0	-
-	lenition	bhí → bí		bí mé	bhí mé	5	Tábla 5P	91	0	flagged:SEIMHIU
-	lenition	bhí → bí		bí sé	bhí sé	5	Tábla 5P	91	0	flagged:SEIMHIU
-	lenition	bhí → bí		bí sí	bhí sí	5	Tábla 5P	91	0	flagged:SEIMHIU
-	lenition	bhí → bí		bí siad	bhí siad	5	Tábla 5P	91	0	flagged:SEIMHIU
-	lenition	bhí → bí		bí sibh	bhí sibh	5	Tábla 5P	91	0	flagged:SEIMHIU
-	lenition	bhí → bí		bí tú	bhí tú	5	Tábla 5P	91	0	-
+	lenition	bhí → bí		bí mé	bhí mé	5	Tábla 5P	91	0	flagged:BACHOIR
+	lenition	bhí → bí		bí sé	bhí sé	5	Tábla 5P	91	0	flagged:BACHOIR
+	lenition	bhí → bí		bí sí	bhí sí	5	Tábla 5P	91	0	flagged:BACHOIR
+	lenition	bhí → bí		bí siad	bhí siad	5	Tábla 5P	91	0	flagged:BACHOIR
+	lenition	bhí → bí		bí sibh	bhí sibh	5	Tábla 5P	91	0	flagged:BACHOIR
+	lenition	bhí → bí		bí tú	bhí tú	5	Tábla 5P	91	0	flagged:BACHOIR
 	lenition	bhí → bí		bí an dáréag ann	bhí an dáréag ann	9	9.4.2	154	0	flagged:SEIMHIU
 	lenition	Bhí → Bí		Bí aithne mhaith agam ar an Seabhac	Bhí aithne mhaith agam ar an Seabhac	1	1.1.2	1	0	flagged:SEIMHIU
 	lenition	Bhí → Bí		Bí an Béarla go maith aici.	Bhí an Béarla go maith aici.	1	1.1.5(n)	5	0	flagged:SEIMHIU
@@ -1284,7 +1284,7 @@ wrong	h-	hard → ard	chomh	Bhí an crann crónghiúise chomh ard le foirgneamh 
 	lenition	Bhí → Bí		Bí an tSionainn le feiceáil ón eitleán.	Bhí an tSionainn le feiceáil ón eitleán.	1	1.1.5(h)	3	0	flagged:SEIMHIU
 	lenition	Bhí → Bí		Bí an tUachtarán Mhic Róibín le feiceáil sa ghrianghraf.	Bhí an tUachtarán Mhic Róibín le feiceáil sa ghrianghraf.	1	1.1.5(c)	2	0	flagged:SEIMHIU
 	lenition	Bhí → Bí		Bí mála an duine ag na páistí scoile.	Bhí mála an duine ag na páistí scoile.	1	1.1.5(k)	4	0	flagged:SEIMHIU
-	lenition	Bhí → Bí		Bí mé ag caint leis Dé Céadaoin seo caite.	Bhí mé ag caint leis Dé Céadaoin seo caite.	1	1.1.5(e)	2	0	flagged:SEIMHIU
+	lenition	Bhí → Bí		Bí mé ag caint leis Dé Céadaoin seo caite.	Bhí mé ag caint leis Dé Céadaoin seo caite.	1	1.1.5(e)	2	0	flagged:BACHOIR
 	lenition	Bhí → Bí		Bí ocras orm	Bhí ocras orm	1	1.1.5(l)	5	0	flagged:SEIMHIU
 	lenition	Bhí → Bí		Bí a gcairde ag beannú a bpósta.	Bhí a gcairde ag beannú a bpósta.	3	3.3.4	48	0	-
 	lenition	Bhí → Bí		Bí an eagraíocht ag cur tionscadail chun cinn.	Bhí an eagraíocht ag cur tionscadail chun cinn.	3	3.3.5	48	0	flagged:SEIMHIU
@@ -1292,22 +1292,22 @@ wrong	h-	hard → ard	chomh	Bhí an crann crónghiúise chomh ard le foirgneamh 
 	lenition	Bhí → Bí		Bí bus fhoireann Chorcaí ann.	Bhí bus fhoireann Chorcaí ann.	3	3.3.1	44	0	flagged:SEIMHIU
 	lenition	Bhí → Bí		Bí gach duine den teaghlach i láthair.	Bhí gach duine den teaghlach i láthair.	3	3.1.2	37	0	flagged:SEIMHIU
 	lenition	Bhí → Bí		Bí gach ríomhaire de chuid na cuideachta briste.	Bhí gach ríomhaire de chuid na cuideachta briste.	3	3.1.11	41	0	flagged:SEIMHIU
-	lenition	Bhí → Bí		Bí mé ar an Earagail inné.	Bhí mé ar an Earagail inné.	3	3.1.3	38	0	flagged:SEIMHIU
+	lenition	Bhí → Bí		Bí mé ar an Earagail inné.	Bhí mé ar an Earagail inné.	3	3.1.3	38	0	flagged:BACHOIR
 	lenition	Bhí → Bí		Bí na fir shlándála ar tí na doirse a dhúnadh.	Bhí na fir shlándála ar tí na doirse a dhúnadh.	3	3.3.2	45	0	flagged:SEIMHIU
 	lenition	Bhí → Bí		Bí na léirsitheoirí ag diúltú imeacht.	Bhí na léirsitheoirí ag diúltú imeacht.	3	3.3.4	47	0	flagged:SEIMHIU
 	lenition	Bhí → Bí		Bí scata báid iascaigh sa chuan.	Bhí scata báid iascaigh sa chuan.	3	3.3.11	53	0	flagged:SEIMHIU
-	lenition	Bhí → Bí		Bí sé ag cur báistí i gCorcaigh.	Bhí sé ag cur báistí i gCorcaigh.	3	3.3.5	49	0	flagged:SEIMHIU
-	lenition	Bhí → Bí		Bí sé ag cur báistí.	Bhí sé ag cur báistí.	3	3.3.5	49	0	flagged:SEIMHIU
-	lenition	Bhí → Bí		Bí sé ag moladh scannáin a mbeadh spéis agam iontu.	Bhí sé ag moladh scannáin a mbeadh spéis agam iontu.	3	3.3.9	51	0	flagged:SEIMHIU
-	lenition	Bhí → Bí		Bí sé i mbéal an phobail de thoradh amhrán dar teideal An Dreoilín.	Bhí sé i mbéal an phobail de thoradh amhrán dar teideal An Dreoilín.	3	3.3.10	52	0	flagged:SEIMHIU
-	lenition	Bhí → Bí		Bí sí ag glanadh a bróg peile.	Bhí sí ag glanadh a bróg peile.	3	3.1.2	37	0	flagged:SEIMHIU
-	lenition	Bhí → Bí		Bí sí ann ar feadh tamaill le cailíní eile ón gceantar.	Bhí sí ann ar feadh tamaill le cailíní eile ón gceantar.	3	3.3.12	54	0	flagged:SEIMHIU
-	lenition	Bhí → Bí		Bí sí i mbun an chur i láthair nuair a theip ar an ríomhaire.	Bhí sí i mbun an chur i láthair nuair a theip ar an ríomhaire.	3	3.3.1	45	0	flagged:SEIMHIU
-	lenition	Bhí → Bí		Bí sí i mbun cur i láthair nuair a theip ar an teilgeoir.	Bhí sí i mbun cur i láthair nuair a theip ar an teilgeoir.	3	3.3.3	47	0	flagged:SEIMHIU
-	lenition	Bhí → Bí		Bí siad ag díbirt cuid mhór acu.	Bhí siad ag díbirt cuid mhór acu.	3	3.3.2	46	0	flagged:SEIMHIU
-	lenition	Bhí → Bí		Bí siad ag gabháil fhoinn sa teach.	Bhí siad ag gabháil fhoinn sa teach.	3	3.3.5	49	0	flagged:SEIMHIU
-	lenition	Bhí → Bí		Bí siad ag gabháil fhoinn.	Bhí siad ag gabháil fhoinn.	3	3.3.5	49	0	flagged:SEIMHIU
-	lenition	Bhí → Bí		Bí siad i mbun ceoil ar an tsráid.	Bhí siad i mbun ceoil ar an tsráid.	3	3.3.12	54	0	flagged:SEIMHIU
+	lenition	Bhí → Bí		Bí sé ag cur báistí i gCorcaigh.	Bhí sé ag cur báistí i gCorcaigh.	3	3.3.5	49	0	flagged:BACHOIR
+	lenition	Bhí → Bí		Bí sé ag cur báistí.	Bhí sé ag cur báistí.	3	3.3.5	49	0	flagged:BACHOIR
+	lenition	Bhí → Bí		Bí sé ag moladh scannáin a mbeadh spéis agam iontu.	Bhí sé ag moladh scannáin a mbeadh spéis agam iontu.	3	3.3.9	51	0	flagged:BACHOIR
+	lenition	Bhí → Bí		Bí sé i mbéal an phobail de thoradh amhrán dar teideal An Dreoilín.	Bhí sé i mbéal an phobail de thoradh amhrán dar teideal An Dreoilín.	3	3.3.10	52	0	flagged:BACHOIR
+	lenition	Bhí → Bí		Bí sí ag glanadh a bróg peile.	Bhí sí ag glanadh a bróg peile.	3	3.1.2	37	0	flagged:BACHOIR
+	lenition	Bhí → Bí		Bí sí ann ar feadh tamaill le cailíní eile ón gceantar.	Bhí sí ann ar feadh tamaill le cailíní eile ón gceantar.	3	3.3.12	54	0	flagged:BACHOIR
+	lenition	Bhí → Bí		Bí sí i mbun an chur i láthair nuair a theip ar an ríomhaire.	Bhí sí i mbun an chur i láthair nuair a theip ar an ríomhaire.	3	3.3.1	45	0	flagged:BACHOIR
+	lenition	Bhí → Bí		Bí sí i mbun cur i láthair nuair a theip ar an teilgeoir.	Bhí sí i mbun cur i láthair nuair a theip ar an teilgeoir.	3	3.3.3	47	0	flagged:BACHOIR
+	lenition	Bhí → Bí		Bí siad ag díbirt cuid mhór acu.	Bhí siad ag díbirt cuid mhór acu.	3	3.3.2	46	0	flagged:BACHOIR
+	lenition	Bhí → Bí		Bí siad ag gabháil fhoinn sa teach.	Bhí siad ag gabháil fhoinn sa teach.	3	3.3.5	49	0	flagged:BACHOIR
+	lenition	Bhí → Bí		Bí siad ag gabháil fhoinn.	Bhí siad ag gabháil fhoinn.	3	3.3.5	49	0	flagged:BACHOIR
+	lenition	Bhí → Bí		Bí siad i mbun ceoil ar an tsráid.	Bhí siad i mbun ceoil ar an tsráid.	3	3.3.12	54	0	flagged:BACHOIR
 	lenition	Bhí → Bí		Bí an traein folamh.	Bhí an traein folamh.	4	4.11	67	0	flagged:SEIMHIU
 	lenition	Bhí → Bí		Bí boladh an aráin dhoinn ar fud an tí.	Bhí boladh an aráin dhoinn ar fud an tí.	4	4.4.1	61	0	flagged:SEIMHIU
 	lenition	Bhí → Bí		Bí gach duine i bhfabhar an fheachtais thionsclaíoch.	Bhí gach duine i bhfabhar an fheachtais thionsclaíoch.	4	4.4.1	60	0	flagged:SEIMHIU
@@ -1315,22 +1315,22 @@ wrong	h-	hard → ard	chomh	Bhí an crann crónghiúise chomh ard le foirgneamh 
 	lenition	Bhí → Bí		Bí orthu an fhéile a chur ar siúl ag deireadh an tsamhraidh fhliuch.	Bhí orthu an fhéile a chur ar siúl ag deireadh an tsamhraidh fhliuch.	4	4.4.1	60	0	-
 	lenition	Bhí → Bí		Bí sciorta, cóta agus scaif ghorm uirthi.	Bhí sciorta, cóta agus scaif ghorm uirthi.	4	4.2.1	57	0	flagged:SEIMHIU
 	lenition	Bhí → Bí		Bí an seomra suite sé mhéadar ar fad.	Bhí an seomra suite sé mhéadar ar fad.	6	6.1.1(h)	108	0	flagged:SEIMHIU
-	lenition	Bhí → Bí		Bí muid gann i mbainne.	Bhí muid gann i mbainne.	6	6.1.1(i)	108	0	flagged:SEIMHIU
+	lenition	Bhí → Bí		Bí muid gann i mbainne.	Bhí muid gann i mbainne.	6	6.1.1(i)	108	0	flagged:BACHOIR
 	lenition	Bhí → Bí		Bí na braillíní ní ba ghile ná an sneachta.	Bhí na braillíní ní ba ghile ná an sneachta.	6	6.1.1(f)	108	0	flagged:SEIMHIU
 	lenition	Bhí → Bí		Bí na braillíní níos gile ná an sneachta.	Bhí na braillíní níos gile ná an sneachta.	6	6.1.1(f)	108	0	flagged:SEIMHIU
 	lenition	Bhí → Bí		Bí orm teacht anoir arís.	Bhí orm teacht anoir arís.	6	Tábla 6B	110	0	-
-	lenition	Bhí → Bí		Bí siad duine gearr.	Bhí siad duine gearr.	6	6.1.1(i)	108	0	flagged:SEIMHIU
-	lenition	Bhí → Bí		Bí siad ní ba ghile ná an sneachta.	Bhí siad ní ba ghile ná an sneachta.	6	6.1.1(f)	108	0	flagged:SEIMHIU
-	lenition	Bhí → Bí		Bí sibh beagnach in am.	Bhí sibh beagnach in am.	6	6.1.1(e)	107	0	flagged:SEIMHIU
+	lenition	Bhí → Bí		Bí siad duine gearr.	Bhí siad duine gearr.	6	6.1.1(i)	108	0	flagged:BACHOIR
+	lenition	Bhí → Bí		Bí siad ní ba ghile ná an sneachta.	Bhí siad ní ba ghile ná an sneachta.	6	6.1.1(f)	108	0	flagged:BACHOIR
+	lenition	Bhí → Bí		Bí sibh beagnach in am.	Bhí sibh beagnach in am.	6	6.1.1(e)	107	0	flagged:BACHOIR
 	lenition	Bhí → Bí		Bí fóram ann trínar ghnách leis an bhfoireann ceisteanna a ardú.	Bhí fóram ann trínar ghnách leis an bhfoireann ceisteanna a ardú.	7	7.3.2	127	0	flagged:SEIMHIU
 	lenition	Bhí → Bí		Bí mise den tuairim nár mhiste leis cabhrú leat.	Bhí mise den tuairim nár mhiste leis cabhrú leat.	7	7.2.2	121	0	flagged:SEIMHIU
 	lenition	Bhí → Bí		Bí na milseáin ba dheise ite sular shroich mé an chóisir.	Bhí na milseáin ba dheise ite sular shroich mé an chóisir.	7	7.1.1	114	0	flagged:SEIMHIU
-	lenition	Bhí → Bí		Bí sé i dteannta an dreama ónarb áil leis teitheadh.	Bhí sé i dteannta an dreama ónarb áil leis teitheadh.	7	7.3.2	126	0	flagged:SEIMHIU
+	lenition	Bhí → Bí		Bí sé i dteannta an dreama ónarb áil leis teitheadh.	Bhí sé i dteannta an dreama ónarb áil leis teitheadh.	7	7.3.2	126	0	flagged:BACHOIR
 	lenition	Bhí → Bí		Bí buaite agam murach ise.	Bhí buaite agam murach ise.	8	8.2.5	132	0	-
 	lenition	Bhí → Bí		Bí caipín ar a ceann.	Bhí caipín ar a ceann.	8	8.3.6	135	0	flagged:SEIMHIU
 	lenition	Bhí → Bí		Bí carr ag mo mháthair nuair a bhí sí óg.	Bhí carr ag mo mháthair nuair a bhí sí óg.	8	8.3.6	135	0	flagged:SEIMHIU
 	lenition	Bhí → Bí		Bí hata ar a cheann.	Bhí hata ar a cheann.	8	8.3.6	135	0	flagged:SEIMHIU
-	lenition	Bhí → Bí		Bí sé dár gcuardach.	Bhí sé dár gcuardach.	8	8.3.5	135	0	flagged:SEIMHIU
+	lenition	Bhí → Bí		Bí sé dár gcuardach.	Bhí sé dár gcuardach.	8	8.3.5	135	0	flagged:BACHOIR
 	lenition	Bhí → Bí		Bí an crann crónghiúise chomh hard le foirgneamh tríocha urlár.	Bhí an crann crónghiúise chomh hard le foirgneamh tríocha urlár.	10	10.12.1	195	0	flagged:SEIMHIU
 	lenition	Bhí → Bí		Bí an dá bhronntanas oscailte aici.	Bhí an dá bhronntanas oscailte aici.	10	10.3.3	185	0	flagged:SEIMHIU
 	lenition	Bhí → Bí		Bí an páiste ina dhúiseacht idir meán oíche agus breacadh an lae.	Bhí an páiste ina dhúiseacht idir meán oíche agus breacadh an lae.	10	10.2.5	174	0	flagged:SEIMHIU
@@ -1345,9 +1345,9 @@ wrong	h-	hard → ard	chomh	Bhí an crann crónghiúise chomh ard le foirgneamh 
 	lenition	Bhí → Bí		Bí scéal de chuid Phádraic Uí Chonaire á léamh aici.	Bhí scéal de chuid Phádraic Uí Chonaire á léamh aici.	10	10.2.11	181	0	flagged:SEIMHIU
 	lenition	Bhí → Bí		Bí scíth coicíse de dhíth uirthi tar éis na hoibre.	Bhí scíth coicíse de dhíth uirthi tar éis na hoibre.	10	10.2.7	178	0	flagged:SEIMHIU
 	lenition	Bhí → Bí		Bí scuaine gluaisteán trí mhíle ar fhad sa tranglam tráchta.	Bhí scuaine gluaisteán trí mhíle ar fhad sa tranglam tráchta.	10	10.2.7	176	0	flagged:SEIMHIU
-	lenition	Bhí → Bí		Bí sé ag fanacht ag doras an tí tábhairne.	Bhí sé ag fanacht ag doras an tí tábhairne.	10	10.2.9	180	0	flagged:SEIMHIU
-	lenition	Bhí → Bí		Bí sé i bpriacal a anama.	Bhí sé i bpriacal a anama.	10	10.6.4	189	0	flagged:SEIMHIU
-	lenition	Bhí → Bí		Bí siad ag imirt i gcoinne Scoil Naomh Fionnbarra.	Bhí siad ag imirt i gcoinne Scoil Naomh Fionnbarra.	10	10.2.10	181	0	flagged:SEIMHIU
+	lenition	Bhí → Bí		Bí sé ag fanacht ag doras an tí tábhairne.	Bhí sé ag fanacht ag doras an tí tábhairne.	10	10.2.9	180	0	flagged:BACHOIR
+	lenition	Bhí → Bí		Bí sé i bpriacal a anama.	Bhí sé i bpriacal a anama.	10	10.6.4	189	0	flagged:BACHOIR
+	lenition	Bhí → Bí		Bí siad ag imirt i gcoinne Scoil Naomh Fionnbarra.	Bhí siad ag imirt i gcoinne Scoil Naomh Fionnbarra.	10	10.2.10	181	0	flagged:BACHOIR
 	lenition	Bhí → Bí		Bí iníon na mná sin ar an teilifís aréir.	Bhí iníon na mná sin ar an teilifís aréir.	11	11.3.1(d)	207	0	flagged:SEIMHIU
 	lenition	bhídís → bídís		bídís	bhídís	5	Tábla 5P	91	0	-
 	lenition	bhímis → bímis		bímis	bhímis	5	Tábla 5P	91	0	-
@@ -2892,7 +2892,7 @@ wrong	h-	hard → ard	chomh	Bhí an crann crónghiúise chomh ard le foirgneamh 
 	lenition	tháinig → táinig	ar	Fágadh gan mhaoiniú iad de bharr scéim ar táinig deireadh léi.	Fágadh gan mhaoiniú iad de bharr scéim ar tháinig deireadh léi.	3	3.3.10	52	42	flagged:CAIGHDEAN
 	lenition	tháinig → táinig	ar	An raibh ionadh ar an mbean ar táinig a mac abhaile ón Astráil?	An raibh ionadh ar an mbean ar tháinig a mac abhaile ón Astráil?	11	11.6.1(b)(ii)	211	31	flagged:CAIGHDEAN
 	lenition	tháinig → táinig	ar	Sin é an chúis ar táinig mé.	Sin é an chúis ar tháinig mé.	11	11.3.1(h)	208	18	flagged:CAIGHDEAN
-	lenition	thar → tar	ar	Sin é an comhlacht ar tar a cheann a rinneadh an ráiteas.	Sin é an comhlacht ar thar a cheann a rinneadh an ráiteas.	11	11.3.1(c)	206	22	flagged:SEIMHIU
+	lenition	thar → tar	ar	Sin é an comhlacht ar tar a cheann a rinneadh an ráiteas.	Sin é an comhlacht ar thar a cheann a rinneadh an ráiteas.	11	11.3.1(c)	206	22	flagged:BACHOIR
 	lenition	tharla → tarla	ar	Cén chaoi ar tarla a leithéid?	Cén chaoi ar tharla a leithéid?	11	11.9	218	13	flagged:CAIGHDEAN
 	lenition	tharla → tarla	ar	Cén chaoi is dóigh leat ar tarla a leithéid?	Cén chaoi is dóigh leat ar tharla a leithéid?	11	11.4.3	209	27	flagged:CAIGHDEAN
 	lenition	theach → teach	ar	Thug sé cuairt ar teach a iníne.	Thug sé cuairt ar theach a iníne.	3	3.1.2	38	18	flagged:WEAKSEIMHIU
@@ -3103,12 +3103,12 @@ wrong	h-	hard → ard	chomh	Bhí an crann crónghiúise chomh ard le foirgneamh 
 	lenition	chuige → cuige	Cad	Cad cuige a ndearna tú sin?	Cad chuige a ndearna tú sin?	11	11.9	218	4	-
 	lenition	mhóra → móra	cait	Tá cait móra fhiáine i ngairdín na n-ainmhithe.	Tá cait mhóra fhiáine i ngairdín na n-ainmhithe.	4	4.2.1	57	8	flagged:SEIMHIU
 	lenition	ghlasa → glasa	capaill	na capaill glasa	na capaill ghlasa	1	1.6.1	13	11	flagged:SEIMHIU
-	lenition	cheannaigh → ceannaigh	Cár	Cár ceannaigh tú na hocht n-úll dhearga sin?	Cár cheannaigh tú na hocht n-úll dhearga sin?	10	10.12.3	195	4	flagged:BACHOIR
-	lenition	chuir → cuir	Cár	Cár cuir tú é?	Cár chuir tú é?	8	8.5.4	139	4	flagged:BACHOIR
-	lenition	fhág → fág	Cár	Cár fág tú eochair an chairr?	Cár fhág tú eochair an chairr?	1	1.5.1	11	4	flagged:BACHOIR
-	lenition	fhág → fág	Cár	Cár fág sé hata an fhir mhóir?	Cár fhág sé hata an fhir mhóir?	4	4.4.1	60	4	flagged:BACHOIR
-	lenition	fhág → fág	Cár	Cár fág sé a charr?	Cár fhág sé a charr?	10	10.2.3	172	4	flagged:BACHOIR
-	lenition	ghortaigh → gortaigh	Cár	Cár gortaigh sé é féin?	Cár ghortaigh sé é féin?	10	10.4.2	187	4	flagged:BACHOIR
+	lenition	cheannaigh → ceannaigh	Cár	Cár ceannaigh tú na hocht n-úll dhearga sin?	Cár cheannaigh tú na hocht n-úll dhearga sin?	10	10.12.3	195	4	flagged:SEIMHIU
+	lenition	chuir → cuir	Cár	Cár cuir tú é?	Cár chuir tú é?	8	8.5.4	139	4	flagged:SEIMHIU
+	lenition	fhág → fág	Cár	Cár fág tú eochair an chairr?	Cár fhág tú eochair an chairr?	1	1.5.1	11	4	flagged:SEIMHIU
+	lenition	fhág → fág	Cár	Cár fág sé hata an fhir mhóir?	Cár fhág sé hata an fhir mhóir?	4	4.4.1	60	4	flagged:SEIMHIU
+	lenition	fhág → fág	Cár	Cár fág sé a charr?	Cár fhág sé a charr?	10	10.2.3	172	4	flagged:SEIMHIU
+	lenition	ghortaigh → gortaigh	Cár	Cár gortaigh sé é féin?	Cár ghortaigh sé é féin?	10	10.4.2	187	4	flagged:SEIMHIU
 	lenition	thairbhe → tairbhe	Cár	Cár tairbhe duit é?	Cár thairbhe duit é?	7	7.3.1	126	4	flagged:SEIMHIU
 	lenition	Phóil → Póil	carr	An bhfaca tú carr Póil Mhic Cearáin?	An bhfaca tú carr Phóil Mhic Cearáin?	10	10.2.11	182	18	-
 	lenition	chomh → comh	Cé	Cé comh minic a bhíonn cóisir agaibh sa teach?	Cé chomh minic a bhíonn cóisir agaibh sa teach?	11	11.9	217	3	flagged:CAIGHDEAN
@@ -3171,7 +3171,7 @@ wrong	h-	hard → ard	chomh	Bhí an crann crónghiúise chomh ard le foirgneamh 
 	lenition	fhiáine → fiáine	chat	dhá chéad ochtó is dhá chat fiáine	dhá chéad ochtó is dhá chat fhiáine	9	9.3.11	153	28	flagged:SEIMHIU
 	lenition	Chorcaí → Corcaí	chathair	Tá tithe aici ar fud Bhaile Átha Cliath agus chathair Corcaí.	Tá tithe aici ar fud Bhaile Átha Cliath agus chathair Chorcaí.	10	10.2.6	175	54	flagged:WEAKSEIMHIUGEN
 	lenition	mhór → mór	chathair	ón chathair mór	ón chathair mhór	1	1.7.3	16	12	flagged:SEIMHIU
-	lenition	Bhí → Bí	chathaoir.	Dhíol siad an chathaoir. Bí mé ag moladh í a choimeád.	Dhíol siad an chathaoir. Bhí mé ag moladh í a choimeád.	11	11.3.1(b)	205	25	flagged:SEIMHIU
+	lenition	Bhí → Bí	chathaoir.	Dhíol siad an chathaoir. Bí mé ag moladh í a choimeád.	Dhíol siad an chathaoir. Bhí mé ag moladh í a choimeád.	11	11.3.1(b)	205	25	flagged:BACHOIR
 	lenition	bháid → báid	chéad	seol an chéad báid ghoirm	seol an chéad bháid ghoirm	9	9.5.5	163	14	flagged:SEIMHIU
 	lenition	bhean → bean	chéad	an chéad bean	an chéad bhean	9	9.5.1	160	9	flagged:SEIMHIU
 	lenition	bhean → bean	chéad	an chéad bean mhór	an chéad bhean mhór	9	9.5.5	163	9	flagged:SEIMHIU
@@ -3317,7 +3317,7 @@ wrong	h-	hard → ard	chomh	Bhí an crann crónghiúise chomh ard le foirgneamh 
 	lenition	bhrí → brí	dar	dar brí na mionn	dar bhrí na mionn	2	2.1.3(b)	22	4	-
 	lenition	chríoch → críoch	dar	Baineann na ráitis airgeadais leis an mbliain dar críoch an 31 Nollaig 2014.	Baineann na ráitis airgeadais leis an mbliain dar chríoch an 31 Nollaig 2014.	1	1.1.5(g)	3	50	-
 	lenition	chríoch → críoch	dar	Cuireadh iniúchadh i gcrích don bhliain dar críoch an 8 Márta 1998.	Cuireadh iniúchadh i gcrích don bhliain dar chríoch an 8 Márta 1998.	7	7.3.2	127	44	-
-	lenition	chuir → cuir	dár	Gach duine dár cuir tú in aithne dom.	Gach duine dár chuir tú in aithne dom.	10	10.4.2	187	15	flagged:BACHOIR
+	lenition	chuir → cuir	dár	Gach duine dár cuir tú in aithne dom.	Gach duine dár chuir tú in aithne dom.	10	10.4.2	187	15	flagged:SEIMHIU
 	lenition	chlúitigh → clúitigh	dáréag	airgead an dáréag clúitigh	airgead an dáréag chlúitigh	9	9.4.2	156	18	flagged:SEIMHIU
 	lenition	bháid → báid	de	trí cinn is tríocha de báid mhóra	trí cinn is tríocha de bháid mhóra	9	9.3.10	152	23	flagged:SEIMHIU
 	lenition	bháid → báid	de	tríocha a trí de báid mhóra	tríocha a trí de bháid mhóra	9	9.3.10	152	17	flagged:SEIMHIU
@@ -3717,8 +3717,8 @@ wrong	h-	hard → ard	chomh	Bhí an crann crónghiúise chomh ard le foirgneamh 
 	lenition	bhfuilimid → bfuilimid	go	go bfuilimid	go bhfuilimid	5	Tábla 5P	91	3	flagged:DROCHMHOIRF
 	lenition	bhfuiltear → bfuiltear	go	go bfuiltear	go bhfuiltear	5	Tábla 5P	91	3	flagged:DROCHMHOIRF
 	lenition	mhóra → móra	goirt	na goirt móra	na goirt mhóra	4	4.2.5	58	9	flagged:SEIMHIU
-	lenition	Bhí → Bí	gúna.	Cheannaigh sí an gúna. Bí mé á iarraidh.	Cheannaigh sí an gúna. Bhí mé á iarraidh.	11	11.2.1(c)	204	23	flagged:SEIMHIU
-	lenition	Bhí → Bí	gúna.	Cheannaigh sí an gúna. Bí mé ag iarraidh é a fháil.	Cheannaigh sí an gúna. Bhí mé ag iarraidh é a fháil.	11	11.3.1(b)	205	23	flagged:SEIMHIU
+	lenition	Bhí → Bí	gúna.	Cheannaigh sí an gúna. Bí mé á iarraidh.	Cheannaigh sí an gúna. Bhí mé á iarraidh.	11	11.2.1(c)	204	23	flagged:BACHOIR
+	lenition	Bhí → Bí	gúna.	Cheannaigh sí an gúna. Bí mé ag iarraidh é a fháil.	Cheannaigh sí an gúna. Bhí mé ag iarraidh é a fháil.	11	11.3.1(b)	205	23	flagged:BACHOIR
 	lenition	cheart → ceart	gur	Dúirt Eoin gur ceart é a dhíol.	Dúirt Eoin gur cheart é a dhíol.	7	7.2.2	120	15	-
 	lenition	chóir → cóir	gur	D’ainneoin an méid a d’impigh sí air, níor dhóigh leis gur cóir an madra a choinneáil.	D’ainneoin an méid a d’impigh sí air, níor dhóigh leis gur chóir an madra a choinneáil.	7	7.2.2	119	59	-
 	lenition	fhlaithiúil → flaithiúil	gur	Cheapamar gur flaithiúil an duine ab ea é.	Cheapamar gur fhlaithiúil an duine ab ea é.	7	7.2.2	120	14	-
@@ -4100,13 +4100,13 @@ wrong	h-	hard → ard	chomh	Bhí an crann crónghiúise chomh ard le foirgneamh 
 	lenition	ghlacfar → glacfar	Ní	Ní glacfar le haon iarratas tar éis 5 p.m. Dé hAoine.	Ní ghlacfar le haon iarratas tar éis 5 p.m. Dé hAoine.	10	10.12.1	195	3	flagged:SEIMHIU
 	lenition	bheag → beag	Níor	Níor beag an méid a bhí le scrúdú.	Níor bheag an méid a bhí le scrúdú.	7	7.2.5	125	5	flagged:SEIMHIU
 	lenition	bheag → beag	Níor	Níor beag an gaisce é	Níor bheag an gaisce é	10	10.3.6	185	5	flagged:SEIMHIU
-	lenition	bhuail → buail	Níor	Níor buail mé riamh le daoine mar sibh.	Níor bhuail mé riamh le daoine mar sibh.	8	8.2.7	132	5	flagged:BACHOIR
-	lenition	cheannaigh → ceannaigh	níor	Dá mhéad dúil a bhí aici ann, níor ceannaigh sí sa deireadh é.	Dá mhéad dúil a bhí aici ann, níor cheannaigh sí sa deireadh é.	4	4.8.3	66	35	flagged:BACHOIR
-	lenition	cheannaigh → ceannaigh	Níor	Níor ceannaigh siad úlla nárbh úlla dearga iad.	Níor cheannaigh siad úlla nárbh úlla dearga iad.	7	7.2.3	122	5	flagged:BACHOIR
-	lenition	cheannaigh → ceannaigh	Níor	Níor ceannaigh siad úlla nárbh úlla dearga.	Níor cheannaigh siad úlla nárbh úlla dearga.	7	7.2.3	122	5	flagged:BACHOIR
+	lenition	bhuail → buail	Níor	Níor buail mé riamh le daoine mar sibh.	Níor bhuail mé riamh le daoine mar sibh.	8	8.2.7	132	5	flagged:SEIMHIU
+	lenition	cheannaigh → ceannaigh	níor	Dá mhéad dúil a bhí aici ann, níor ceannaigh sí sa deireadh é.	Dá mhéad dúil a bhí aici ann, níor cheannaigh sí sa deireadh é.	4	4.8.3	66	35	flagged:SEIMHIU
+	lenition	cheannaigh → ceannaigh	Níor	Níor ceannaigh siad úlla nárbh úlla dearga iad.	Níor cheannaigh siad úlla nárbh úlla dearga iad.	7	7.2.3	122	5	flagged:SEIMHIU
+	lenition	cheannaigh → ceannaigh	Níor	Níor ceannaigh siad úlla nárbh úlla dearga.	Níor cheannaigh siad úlla nárbh úlla dearga.	7	7.2.3	122	5	flagged:SEIMHIU
 	lenition	cheart → ceart	níor	Murarbh fhíor é, níor ceart a leithéid a rá.	Murarbh fhíor é, níor cheart a leithéid a rá.	10	10.3.6	185	22	flagged:SEIMHIU
 	lenition	chóir → cóir	Níor	Níor cóir pasfhocail múinteora a roinnt leis na daltaí riamh.	Níor chóir pasfhocail múinteora a roinnt leis na daltaí riamh.	10	10.2.8	179	5	flagged:SEIMHIU
-	lenition	dhearmad → dearmad	Níor	Níor dearmad sé thú riamh.	Níor dhearmad sé thú riamh.	8	8.2.2	131	5	flagged:BACHOIR
+	lenition	dhearmad → dearmad	Níor	Níor dearmad sé thú riamh.	Níor dhearmad sé thú riamh.	8	8.2.2	131	5	flagged:SEIMHIU
 	lenition	dhein → dein	níor	níor dein mé	níor dhein mé	5	Tábla 5R	93	5	flagged:CAIGHDEAN
 	lenition	dhein → dein	níor	níor dein sé	níor dhein sé	5	Tábla 5R	93	5	flagged:CAIGHDEAN
 	lenition	dhein → dein	níor	níor dein sí	níor dhein sí	5	Tábla 5R	93	5	flagged:CAIGHDEAN
@@ -4117,15 +4117,15 @@ wrong	h-	hard → ard	chomh	Bhí an crann crónghiúise chomh ard le foirgneamh 
 	lenition	dhochtúir → dochtúir	Níor	Níor dochtúir é	Níor dhochtúir é	10	10.2.13	182	5	flagged:SEIMHIU
 	lenition	dhóigh → dóigh	níor	Cé gur impigh sí air, níor dóigh leis go mba chóir an madra a choinneáil.	Cé gur impigh sí air, níor dhóigh leis go mba chóir an madra a choinneáil.	7	7.2.2	120	27	flagged:SEIMHIU
 	lenition	dhóigh → dóigh	níor	D’ainneoin an méid a d’impigh sí air, níor dóigh leis gur chóir an madra a choinneáil.	D’ainneoin an méid a d’impigh sí air, níor dhóigh leis gur chóir an madra a choinneáil.	7	7.2.2	119	43	flagged:SEIMHIU
-	lenition	dhóigh → dóigh	Níor	Níor dóigh siad aon bhreosla nár ghual é.	Níor dhóigh siad aon bhreosla nár ghual é.	7	7.2.3	122	5	flagged:BACHOIR
-	lenition	dhóigh → dóigh	Níor	Níor dóigh siad aon bhreosla nár ghual.	Níor dhóigh siad aon bhreosla nár ghual.	7	7.2.3	122	5	flagged:BACHOIR
-	lenition	fhéad → féad	Níor	Níor féad mé é a dhéanamh.	Níor fhéad mé é a dhéanamh.	10	10.4.2	187	5	flagged:BACHOIR
-	lenition	fhéad → féad	Níor	Níor féad sé cur síos a dhéanamh ar pé rud a bhí ag cur isteach air.	Níor fhéad sé cur síos a dhéanamh ar pé rud a bhí ag cur isteach air.	10	10.3.2	184	5	flagged:BACHOIR
+	lenition	dhóigh → dóigh	Níor	Níor dóigh siad aon bhreosla nár ghual é.	Níor dhóigh siad aon bhreosla nár ghual é.	7	7.2.3	122	5	flagged:SEIMHIU
+	lenition	dhóigh → dóigh	Níor	Níor dóigh siad aon bhreosla nár ghual.	Níor dhóigh siad aon bhreosla nár ghual.	7	7.2.3	122	5	flagged:SEIMHIU
+	lenition	fhéad → féad	Níor	Níor féad mé é a dhéanamh.	Níor fhéad mé é a dhéanamh.	10	10.4.2	187	5	flagged:SEIMHIU
+	lenition	fhéad → féad	Níor	Níor féad sé cur síos a dhéanamh ar pé rud a bhí ag cur isteach air.	Níor fhéad sé cur síos a dhéanamh ar pé rud a bhí ag cur isteach air.	10	10.3.2	184	5	flagged:SEIMHIU
 	lenition	mhaith → maith	Níor	Níor maith léi go dtarlódh sé sin.	Níor mhaith léi go dtarlódh sé sin.	7	7.2.1	117	5	flagged:SEIMHIU
 	lenition	sheol → seol	Níor	Níor seol mé ach cúig chárta Nollag i mbliana.	Níor sheol mé ach cúig chárta Nollag i mbliana.	10	10.2.4	173	5	flagged:SEIMHIU
 	lenition	tharla → tarla	Níor	Níor tarla aon ní arbh fhiú trácht air.	Níor tharla aon ní arbh fhiú trácht air.	11	11.8.3	215	5	flagged:CAIGHDEAN
 	lenition	thosaigh → tosaigh	Níor	Níor tosaigh an léacht go dtí a cúig a chlog.	Níor thosaigh an léacht go dtí a cúig a chlog.	8	8.3.8	137	5	flagged:SEIMHIU
-	lenition	thrácht → trácht	Níor	Níor trácht sé ar cad a bhí le déanamh.	Níor thrácht sé ar cad a bhí le déanamh.	10	10.5.2	187	5	flagged:BACHOIR
+	lenition	thrácht → trácht	Níor	Níor trácht sé ar cad a bhí le déanamh.	Níor thrácht sé ar cad a bhí le déanamh.	10	10.5.2	187	5	flagged:SEIMHIU
 	lenition	thug → tug	Níor	Níor tug sí de fhreagra orm ach tosú ag gol.	Níor thug sí de fhreagra orm ach tosú ag gol.	10	10.2.5	173	5	flagged:CAIGHDEAN
 	lenition	fhéidir → féidir	níorbh	Ó ba ann dó, níorbh féidir é a shéanadh.	Ó ba ann dó, níorbh fhéidir é a shéanadh.	7	7.3.3	128	20	flagged:SEIMHIU
 	lenition	dheireanacha → deireanacha	nóiméid	na nóiméid deireanacha	na nóiméid dheireanacha	4	4.2.5	58	11	flagged:SEIMHIU
@@ -4341,7 +4341,7 @@ wrong	h-	hard → ard	chomh	Bhí an crann crónghiúise chomh ard le foirgneamh 
 	lenition	bhfeictí → bfeictí	sula	Thiocfadh sí isteach sula bfeictí í.	Thiocfadh sí isteach sula bhfeictí í.	5	5.1.5(b)	70	26	flagged:DROCHMHOIRF
 	lenition	shroich → sroich	sular	Bhí na milseáin ba dheise ite sular sroich mé an chóisir.	Bhí na milseáin ba dheise ite sular shroich mé an chóisir.	7	7.1.1	114	36	flagged:SEIMHIU
 	lenition	tháinig → táinig	sular	Bhí mise anseo sular táinig Seán.	Bhí mise anseo sular tháinig Seán.	10	10.4.2	187	21	flagged:CAIGHDEAN
-	lenition	thosaigh → tosaigh	sular	Chaith sé tréimhse thar sáile sular tosaigh sé ag obair anseo.	Chaith sé tréimhse thar sáile sular thosaigh sé ag obair anseo.	10	10.2.5	175	36	flagged:BACHOIR
+	lenition	thosaigh → tosaigh	sular	Chaith sé tréimhse thar sáile sular tosaigh sé ag obair anseo.	Chaith sé tréimhse thar sáile sular thosaigh sé ag obair anseo.	10	10.2.5	175	36	flagged:SEIMHIU
 	lenition	fhéidir → féidir	Sularbh	Sularbh féidir liom imeacht, dúnadh an geata.	Sularbh fhéidir liom imeacht, dúnadh an geata.	7	7.3.3	128	8	flagged:SEIMHIU
 	lenition	bhean → bean	t-aon	an t-aon bean amháin	an t-aon bhean amháin	9	9.4.3	158	9	flagged:SEIMHIU
 	lenition	bhean → bean	t-aon	an t-aon bean dheas amháin	an t-aon bhean dheas amháin	9	9.4.3	159	9	flagged:SEIMHIU

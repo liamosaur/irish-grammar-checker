@@ -65,7 +65,7 @@ s/IRREGULARPAST/(?:raibh|dtáinig|dtug|ndearnadh|gcuala|bhfuair)/g;
 # that take a dependent form. IRREGANY: every form that cannot follow ar, níor, gur and the other
 # particles of the regular past. The right phrase is worked out in src/irregular.ts.
 s/IRREGINDEP/(?:bhí(?:o[md]ar|othas)?|rinne(?:a[md]ar|adh)?|(?:ch|gc|C|c)onai?c[^<]*|(?:ch|gc|c)ua(?:igh|[md]ar|thas)|(?:n?[Gg]h?|[Gg])eo(?:bh|f)[^<]*|[Tt]á(?:im|imid|thar|tar)?|d'íosf[^<]+)/g;
-s/IRREGANY/(?:bhí(?:o[md]ar|othas)?|rinne(?:a[md]ar|adh)?|(?:ch|gc|C|c)onai?c[^<]*|(?:ch|gc|c)ua(?:igh|[md]ar|thas)|(?:n?[Gg]h?|[Gg])eo(?:bh|f)[^<]*|[Tt]á(?:im|imid|thar|tar)?|d'íosf[^<]+|rai?bh(?:a[md]ar|thas)?|n?[Dd]h?earn(?:a|a[md]ar|adh)|(?:bhf|fh|f)ac(?:a|a[md]ar|thas)|n?[Dd]h?each(?:aigh|a[md]ar|thas)|(?:bhf|fh)uair|(?:bhf|fh)uar(?:thas|a[md]ar)|[Ff]uair|[Ff]uar(?:thas|eamar)|fuaireadar|[Ff]uaireamar|n?[Dd]h?ú(?:irt|ra[md]ar|radh)|(?:bhf|fh)aigh[^<]+)/g;
+s/IRREGANY/(?:[Tt]éigh|[Bb]h?í|[Dd]h?éan|[Ff]h?eic|[Ff]h?aigh|[Tt]h?abhair|[Tt]ar|[Bb]h?eir|[Cc]h?lois|[Aa]bair|bhí(?:o[md]ar|othas)?|rinne(?:a[md]ar|adh)?|(?:ch|gc|C|c)onai?c[^<]*|(?:ch|gc|c)ua(?:igh|[md]ar|thas)|(?:n?[Gg]h?|[Gg])eo(?:bh|f)[^<]*|[Tt]á(?:im|imid|thar|tar)?|d'íosf[^<]+|rai?bh(?:a[md]ar|thas)?|n?[Dd]h?earn(?:a|a[md]ar|adh)|(?:bhf|fh|f)ac(?:a|a[md]ar|thas)|n?[Dd]h?each(?:aigh|a[md]ar|thas)|(?:bhf|fh)uair|(?:bhf|fh)uar(?:thas|a[md]ar)|[Ff]uair|[Ff]uar(?:thas|eamar)|fuaireadar|[Ff]uaireamar|n?[Dd]h?ú(?:irt|ra[md]ar|radh)|(?:bhf|fh)aigh[^<]+)/g;
 s/PASTNORFORMLEN/(?:(?:[Dd]úi?r|[Rr]ai?bh|[Ff]uair|[Ff]hac|[Dd]heach|[Dd]hearna)[^<]*|[Ff]uarthas)/g;
 s/PASTNORFORM/(?:n[Dd]úi?r|[Rr]ai?bh|bh[Ff]uai?r|bh[Ff]ac|n[Dd]each|n[Dd]earna)[^<]*/g;
 s/PASTAFTERNI/(?:bhfuai?r|dúi?r|rai?bh|fhac|dheach|dhearna)[^<]*/g;

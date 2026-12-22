@@ -50,7 +50,10 @@ d-past	reviewed	10.15	/\3/ is a verb in the past tense, the past habitual or the
 verb-after-particle	unreviewed	10.4.2	The verb is lenited after /ní/, /níor/, /ar/, /cár/, /dár/, /gur/, /murar/, /nár/ and /sular/: /ní fhaca sé/, /níor fhéad mé/, /sílim gur thuig sé/.	
 verb-after-a-ma	unreviewed	10.4.1(b)	The verb is lenited after the direct relative /a/ and after /má/ and /ó/ ("since"): /an bhean a ghlanfaidh an áit/, /má bhíonn sé ann/.	
 verb-no-lenition	unreviewed	10.4	In the present, the future and the imperative, a verb is lenited only after a particle that lenites it, such as /ní/, /má/ or the direct relative /a/.	
-verb-irregular	unreviewed	5.4	/bí/, /déan/, /feic/, /téigh/, /faigh/ and /abair/ are irregular: the particle and the form of the verb after it go together, and do not always follow the pattern of other verbs.	
+verb-irregular	reviewed	5.4	The verb /\4/ is irregular. Its past tense is /\5/, but with /\6/ it is /\1/.	
+verb-irregular-past	reviewed	5.4	The verb /\4/ is irregular. Its past tense is /\5/.	
+verb-irregular-particle	reviewed	5.4	The verb /\4/ is irregular. Its past tense is /\5/, and it takes /\6/, not /\7/.	
+verb-irregular-tense	reviewed	5.4	The verb /\4/ is irregular. With /\6/ its \8 is /\1/, not /\5/.	
 verb-relative-eclipsis	unreviewed	10.8.1(a)	The verb is eclipsed after the indirect relative /a/ and after /nach/: /an bhean a dtagann a páistí ar scoil/, /an fear nach gcuirtear cúram air/.	
 verb-eclipsis	unreviewed	10.8	A verb is eclipsed only after the particles that eclipse it: /an/, /cá/, /dá/, /go/, /mura/, /nach/, /sula/ and the indirect relative /a/ (/an mbeidh/, /go bhféadfaidh sé/).	
 relative-a	unreviewed	10.4.1(b), 10.8.1(a)	After the relative particle /a/, the verb is lenited when /a/ is the direct relative (/an bhean a ghlanfaidh an áit/) and eclipsed when it is the indirect relative (/an bhean a dtagann a páistí ar scoil/).	

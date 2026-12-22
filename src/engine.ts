@@ -4,7 +4,7 @@
 // All text inside the engine is "Latin-1 safe": every UTF-16 unit is < 256,
 // matching the Perl engine which transcodes input to iso-8859-1.
 
-import { irregularPhrase } from './irregular.ts';
+import { IRREGULAR_FORMS, irregularPast, irregularPhrase } from './irregular.ts';
 import type { GramadoirData, GrammarError, MorphRuleJson, RuleJson } from './types.ts';
 import { keepMinority, markDatives } from './datives.ts';
 import { applyRules, compileRule, type CompiledRule } from './rules.ts';
@@ -236,7 +236,7 @@ export class Gramadoir {
     this.puremorph = this.morph.filter((m) => m.src.level === -1);
     this.inflect = this.morph.filter((m) => m.src.level === -2);
     this.messages = data.messages;
-    const vn = withVerbalNouns(data.verbalNouns ?? []);
+    const vn = withWordLists(data.verbalNouns ?? [], pastStems(this.focail, this.pos));
     this.aonchiall = data.rules.aonchiall.map(vn).map(compileRule);
     this.comhshuite = data.rules.comhshuite.map(compileRule);
     this.giorr = data.rules.giorr.map(compileRule);
@@ -1116,10 +1116,12 @@ export class Gramadoir {
           if (!fada.length) continue;
         }
         // IRREGFORM (grammar/rialacha-ga.in): the message gives the particle and verb that go together.
-        if (msgm[1] === 'IRREGFORM') {
-          const phrase = irregularPhrase(errortext, !/\p{L}/u.test(plain.slice(0, Math.max(0, offset)).split(/[.,;:!?]/).pop()!));
+        // WEAKTEIGH: a hint giving the same, for a phrase that is also correct.
+        // IRREGPAST: the same with no particle (dhéan mé: rinne mé).
+        if (msgm[1] === 'IRREGFORM' || msgm[1] === 'IRREGPAST' || msgm[1] === 'WEAKTEIGH') {
+          const phrase = irregularPast(errortext) ?? irregularPhrase(errortext, !/\p{L}/u.test(plain.slice(0, Math.max(0, offset)).split(/[.,;:!?]/).pop()!));
           if (phrase === null) continue;
-          msgm[1] = `BACHOIR{${phrase}}`;
+          msgm[1] = `${msgm[1] === 'WEAKTEIGH' ? 'WEAKTEIGH' : 'BACHOIR'}{${phrase}}`;
         }
         if (this.opts.namedParts) msgm[1] = this.tidyParts(msgm[1], errortext);
         if (!this.opts.derivedWords && /^(MOIRF|MOIRFREIMIR)\{/.test(msgm[1])) continue;
@@ -1256,11 +1258,31 @@ export function genitiveAfterAn(word: string): boolean {
 }
 
 /**
- * The rule with the VERBALNOUN placeholder (a word in grammar/*.in) replaced by the verbal nouns,
+ * The regular past tense forms without their lenition (buail, fág, ceannaigh, from bhuail, fhág,
+ * cheannaigh): after níor, cár, dár and the like such a word is a past tense missing its h, not
+ * another tense after the wrong particle.
+ */
+function pastStems(tiers: Map<string, string>[], pos: Map<string, string>): string[] {
+  const past = [...pos].find(([, tag]) => tag === '<V p="y" t="caite">')?.[0];
+  if (past === undefined) return [];
+  const out = new Set<string>();
+  for (const tier of tiers) {
+    for (const [word, codes] of tier) {
+      // lenited words only (h second); this runs over the whole word list at load
+      if (word.charCodeAt(1) !== 104 || !codes.includes(past) || !/^([bcdfgmpt]h|sh)/.test(word)) continue;
+      const plain = word[0] + word.slice(2);
+      if (!IRREGULAR_FORMS.has(plain)) out.add(plain);
+    }
+  }
+  return [...out];
+}
+
+/**
+ * The rule with the PASTSTEM placeholder replaced by the words of pastStems, and the VERBALNOUN placeholder (a word in grammar/*.in) replaced by the verbal nouns,
  * unmutated and lenited (a dhéanamh, a shíniú). The word list cannot say which nouns are verbal
  * nouns, so the list comes from BuNaMo (data/verbal-nouns.json) and is joined in here, at load.
  */
-function withVerbalNouns(words: string[]): (rule: RuleJson) => RuleJson {
+function withWordLists(words: string[], stems: string[]): (rule: RuleJson) => RuleJson {
   const forms = new Set<string>();
   const unlenited = new Set<string>();
   for (const w of words) {
@@ -1277,9 +1299,10 @@ function withVerbalNouns(words: string[]): (rule: RuleJson) => RuleJson {
   const alt = alternation(forms);
   // VNPLAIN: the verbal nouns that take lenition, unlenited (cur, díol, ceannach), for a + VN.
   const altUnlenited = alternation(unlenited);
+  const altStems = alternation(new Set(stems));
   const fix = (r: RuleJson): RuleJson => ({
     ...r,
-    re: r.re.split('VNPLAIN').join(altUnlenited).split('VERBALNOUN').join(alt),
+    re: r.re.split('VNPLAIN').join(altUnlenited).split('VERBALNOUN').join(alt).split('PASTSTEM').join(altStems),
     ...(r.then ? { then: r.then.map(fix) } : {}),
   });
   return fix;

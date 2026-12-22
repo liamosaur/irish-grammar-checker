@@ -2,6 +2,7 @@
 // in English and, once written, Irish, with the section of An Caighdeán Oifigiúil (2017).
 import messageReasons from '../data/rules/message-reasons.json';
 import reasons from '../data/rules/reasons.json';
+import { irregularReason } from '../src/irregular.ts';
 import { currentLocale } from './strings.ts';
 
 export interface Reason {
@@ -32,8 +33,13 @@ function quoted(rule: string | undefined, arg = ''): string {
  * language (English if it has no Irish yet). \1 in the text is the word the rule quotes (`arg`),
  * \0 the flagged words (`words`), \3 the last of them (acmhainn in Ní acmhainn). For a word reported as its parts (PARTS: comh+gnéis,
  * mí+buntaiste (buntáiste)), \1 is the parts joined by " + " and \2 the correct form in brackets.
+ * For an irregular verb \4 is the verb, \5 its past tense (or the form written), \6 and \7 the
+ * particle needed and the one written, \8 the tense.
  */
 export function reasonFor(id: string | undefined, rule?: string, arg?: string, words?: string): { text: string; lang: string; co17?: string } | null {
+  // one rule reason for every irregular verb: the template and its words depend on the correction
+  const irregular = id === 'verb-irregular' && arg !== undefined ? irregularReason(arg, words ?? '') : null;
+  if (irregular) id = irregular.id;
   const r = all[id ?? ''] ?? (rule ? all[byMessage[rule] ?? ''] : undefined);
   if (!r) return null;
   const parts = rule !== undefined && PARTS.has(rule) && arg !== undefined;
@@ -41,6 +47,11 @@ export function reasonFor(id: string | undefined, rule?: string, arg?: string, w
   const main = p ? p[1] : arg;
   const one = parts && main!.includes('+') ? main!.split('+').map((x) => `/${x}/`).join(' + ') : quoted(rule, main);
   const fill = (s: string) => s
+    .replace(/\/\\4\//g, `/${irregular?.verb ?? ''}/`)
+    .replace(/\/\\5\//g, `/${irregular?.form ?? ''}/`)
+    .replace(/\/\\6\//g, `/${irregular?.particle ?? ''}/`)
+    .replace(/\/\\7\//g, `/${irregular?.written ?? ''}/`)
+    .replace(/\\8/g, irregular?.tense ?? '')
     .replace(/\/\\0\//g, `/${words ?? ''}/`)
     .replace(/\/\\1\//g, one)
     .replace(/\/\\2\//g, `/${p ? p[2] : ''}/`)
