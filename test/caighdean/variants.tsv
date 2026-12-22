@@ -119,17 +119,17 @@ verdict	kind	change	before	variant	original	chapter	section	page	at	checker
 	eclipsis	bhfaca → faca	An	An faca tú carr Phóil Mhic Cearáin?	An bhfaca tú carr Phóil Mhic Cearáin?	10	10.2.11	182	3	flagged:CAIGHDEAN
 	eclipsis	bhfaca → faca	An	An faca tú eireaball an tsionnaigh?	An bhfaca tú eireaball an tsionnaigh?	10	10.10.1	192	3	flagged:CAIGHDEAN
 	eclipsis	bhfaca → faca	An	An faca tú an cóta nua a fuair mé?	An bhfaca tú an cóta nua a fuair mé?	11	11.7.1(a)	213	3	flagged:CAIGHDEAN
-	eclipsis	bhfarraige → farraige	an	thar an farraige chiúin	thar an bhfarraige chiúin	1	1.4.1	8	8	flagged:CLAOCHLU
-	eclipsis	bhfasach → fasach	an	leis an fasach cruinn	leis an bhfasach cruinn	1	1.4.1	8	8	flagged:CLAOCHLU
-	eclipsis	bhfear → fear	an	ag an fear maith	ag an bhfear maith	1	1.4.1	8	6	flagged:CLAOCHLU
-	eclipsis	bhfear → fear	an	ag an fear beag	ag an bhfear beag	4	4.7	64	6	flagged:CLAOCHLU
-	eclipsis	bhfear → fear	an	ar an fear beag	ar an bhfear beag	4	4.2.4	58	6	flagged:CLAOCHLU
-	eclipsis	bhfear → fear	an	Labhair leis an fear sin is uncail leat.	Labhair leis an bhfear sin is uncail leat.	7	7.2.3	122	16	flagged:CLAOCHLU
+	eclipsis	bhfarraige → farraige	an	thar an farraige chiúin	thar an bhfarraige chiúin	1	1.4.1	8	8	flagged:URU
+	eclipsis	bhfasach → fasach	an	leis an fasach cruinn	leis an bhfasach cruinn	1	1.4.1	8	8	flagged:URU
+	eclipsis	bhfear → fear	an	ag an fear maith	ag an bhfear maith	1	1.4.1	8	6	flagged:URU
+	eclipsis	bhfear → fear	an	ag an fear beag	ag an bhfear beag	4	4.7	64	6	flagged:URU
+	eclipsis	bhfear → fear	an	ar an fear beag	ar an bhfear beag	4	4.2.4	58	6	flagged:URU
+	eclipsis	bhfear → fear	an	Labhair leis an fear sin is uncail leat.	Labhair leis an bhfear sin is uncail leat.	7	7.2.3	122	16	flagged:URU
 	eclipsis	bhfeiceann → feiceann	An	An feiceann tú an pháirc úd thall?	An bhfeiceann tú an pháirc úd thall?	4	4.10	67	3	flagged:URU
 	eclipsis	bhfeiceann → feiceann	An	An feiceann tú an fear amach?	An bhfeiceann tú an fear amach?	6	6.1.1(j)	108	3	flagged:URU
-	eclipsis	bhféile → féile	an	Cuireadh tús leis an féile seachtaine le hócáid i dteach an Mhéara.	Cuireadh tús leis an bhféile seachtaine le hócáid i dteach an Mhéara.	10	10.2.7	178	21	flagged:CLAOCHLU
-	eclipsis	bhfoireann → foireann	an	Tá siad ag tabhairt aghaidh ar an foireann eile anois.	Tá siad ag tabhairt aghaidh ar an bhfoireann eile anois.	3	3.3.5	48	34	flagged:CLAOCHLU
-	eclipsis	bhfoireann → foireann	an	Bhí fóram ann trínar ghnách leis an foireann ceisteanna a ardú.	Bhí fóram ann trínar ghnách leis an bhfoireann ceisteanna a ardú.	7	7.3.2	127	36	flagged:CLAOCHLU
+	eclipsis	bhféile → féile	an	Cuireadh tús leis an féile seachtaine le hócáid i dteach an Mhéara.	Cuireadh tús leis an bhféile seachtaine le hócáid i dteach an Mhéara.	10	10.2.7	178	21	flagged:URU
+	eclipsis	bhfoireann → foireann	an	Tá siad ag tabhairt aghaidh ar an foireann eile anois.	Tá siad ag tabhairt aghaidh ar an bhfoireann eile anois.	3	3.3.5	48	34	flagged:URU
+	eclipsis	bhfoireann → foireann	an	Bhí fóram ann trínar ghnách leis an foireann ceisteanna a ardú.	Bhí fóram ann trínar ghnách leis an bhfoireann ceisteanna a ardú.	7	7.3.2	127	36	flagged:URU
 	eclipsis	bhfuair → fuair	An	An fuair tú cuid den airgead?	An bhfuair tú cuid den airgead?	3	3.1.10	40	3	flagged:URU
 	eclipsis	bhfuair → fuair	An	An fuair sé barraíocht bia?	An bhfuair sé barraíocht bia?	10	10.2.7	176	3	flagged:URU
 	eclipsis	bhfuair → fuair	An	An fuair tú aon bheart sa phost?	An bhfuair tú aon bheart sa phost?	10	10.2.3	172	3	flagged:URU
@@ -159,52 +159,52 @@ verdict	kind	change	before	variant	original	chapter	section	page	at	checker
 	eclipsis	bhfuil → fuil	An	An fuil a fhios agat cén tráth a bhfoilseofar é?	An bhfuil a fhios agat cén tráth a bhfoilseofar é?	11	11.3.1(g)	208	3	flagged:SEIMHIU
 	eclipsis	bhfuil → fuil	An	An fuil a fhios agat cén tráth a fhoilseofar é?	An bhfuil a fhios agat cén tráth a fhoilseofar é?	11	11.2.1(e)	204	3	flagged:SEIMHIU
 	eclipsis	bhfuil → fuil	An	An fuil aon duine nár tháinig abhaile ón gceolchoirm fós?	An bhfuil aon duine nár tháinig abhaile ón gceolchoirm fós?	11	11.6.2(a)(ii)	212	3	flagged:SEIMHIU
-	eclipsis	bhfuinneog → fuinneog	an	tríd an fuinneog ghorm	tríd an bhfuinneog ghorm	1	1.4.1	8	8	flagged:CLAOCHLU
-	eclipsis	bpáirc → páirc	an	as an páirc chéanna	as an bpáirc chéanna	1	1.4.1	8	6	flagged:CLAOCHLU
+	eclipsis	bhfuinneog → fuinneog	an	tríd an fuinneog ghorm	tríd an bhfuinneog ghorm	1	1.4.1	8	8	flagged:URU
+	eclipsis	bpáirc → páirc	an	as an páirc chéanna	as an bpáirc chéanna	1	1.4.1	8	6	flagged:URU
 	eclipsis	bPiarsach → Piarsach	an	Dán leis an Piarsach is ea A Éin Bhig.	Dán leis an bPiarsach is ea A Éin Bhig.	10	10.3.1	183	12	-
-	eclipsis	bpróiseas → próiseas	an	Tá súil ag na Náisiúin Aontaithe go mbeidh dea-thoradh ar an próiseas.	Tá súil ag na Náisiúin Aontaithe go mbeidh dea-thoradh ar an bpróiseas.	3	3.2.1	42	61	flagged:CLAOCHLU
-	eclipsis	bpróiseas → próiseas	an	Dúirt Séamas Ó hUiginn go raibh sé sásta leis an próiseas.	Dúirt Séamas Ó hUiginn go raibh sé sásta leis an bpróiseas.	10	10.11.5	194	49	flagged:CLAOCHLU
+	eclipsis	bpróiseas → próiseas	an	Tá súil ag na Náisiúin Aontaithe go mbeidh dea-thoradh ar an próiseas.	Tá súil ag na Náisiúin Aontaithe go mbeidh dea-thoradh ar an bpróiseas.	3	3.2.1	42	61	flagged:URU
+	eclipsis	bpróiseas → próiseas	an	Dúirt Séamas Ó hUiginn go raibh sé sásta leis an próiseas.	Dúirt Séamas Ó hUiginn go raibh sé sásta leis an bpróiseas.	10	10.11.5	194	49	flagged:URU
 	eclipsis	dtabharfadh → tabharfadh	An	An tabharfadh sí síob chun na scoile duit?	An dtabharfadh sí síob chun na scoile duit?	5	5.4.5(a)	88	3	-
 	eclipsis	dteastaíonn → teastaíonn	An	An teastaíonn roinnt arán cruithneachta uait?	An dteastaíonn roinnt arán cruithneachta uait?	3	3.3.11	53	3	flagged:URU
-	eclipsis	gcéad → céad	an	ar an céad duine	ar an gcéad duine	9	9.5.1	160	6	flagged:CLAOCHLU
-	eclipsis	gcéad → céad	an	leis an céad cheadúnas	leis an gcéad cheadúnas	9	9.5.1	160	8	flagged:CLAOCHLU
-	eclipsis	gceann → ceann	an	Cad mar gheall ar an ceann seo?	Cad mar gheall ar an gceann seo?	8	8.5.1	139	21	flagged:CLAOCHLU
+	eclipsis	gcéad → céad	an	ar an céad duine	ar an gcéad duine	9	9.5.1	160	6	flagged:URU
+	eclipsis	gcéad → céad	an	leis an céad cheadúnas	leis an gcéad cheadúnas	9	9.5.1	160	8	flagged:URU
+	eclipsis	gceann → ceann	an	Cad mar gheall ar an ceann seo?	Cad mar gheall ar an gceann seo?	8	8.5.1	139	21	flagged:URU
 	eclipsis	gcéanna → céanna	an	mar an céanna	mar an gcéanna	1	1.3.2	7	7	flagged:URU
-	eclipsis	gcnoc → cnoc	an	thar an cnoc bán	thar an gcnoc bán	1	1.4.1	8	8	flagged:CLAOCHLU
-	eclipsis	gCoimisinéir → Coimisinéir	an	chuig an Coimisinéir coinsiasach	chuig an gCoimisinéir coinsiasach	1	1.4.1	8	9	flagged:CLAOCHLU
-	eclipsis	gcomhairle → comhairle	an	Tá oifigigh seirbhísí á lorg ag an comhairle faoi láthair.	Tá oifigigh seirbhísí á lorg ag an gcomhairle faoi láthair.	10	10.2.8	179	35	flagged:CLAOCHLU
-	eclipsis	gcóras → córas	an	Is ag baint leas as an córas atá siad.	Is ag baint leas as an gcóras atá siad.	3	3.3.5	48	23	flagged:CLAOCHLU
-	eclipsis	gcósta → cósta	an	Tá teach acu ar an cósta ó dheas.	Tá teach acu ar an gcósta ó dheas.	6	Tábla 6B	110	19	flagged:CLAOCHLU
-	eclipsis	gcósta → cósta	an	Tá teach acu ar an cósta theas.	Tá teach acu ar an gcósta theas.	6	Tábla 6B	110	19	flagged:CLAOCHLU
-	eclipsis	gcóta → cóta	an	ar an cóta buí	ar an gcóta buí	4	4.7	64	6	flagged:CLAOCHLU
-	eclipsis	gcruinniú → cruinniú	an	Beidh an tAire Airgeadais ag freastal ar an cruinniú.	Beidh an tAire Airgeadais ag freastal ar an gcruinniú.	1	1.1.5(a)	1	44	flagged:CLAOCHLU
-	eclipsis	gcruinniú → cruinniú	an	roimh an cruinniú tábhachtach	roimh an gcruinniú tábhachtach	1	1.4.1	8	9	flagged:CLAOCHLU
-	eclipsis	gcruinniú → cruinniú	an	An raibh an tiománaí tacsaí ag an cruinniú?	An raibh an tiománaí tacsaí ag an gcruinniú?	3	3.1.2	37	34	flagged:CLAOCHLU
-	eclipsis	gcruinniú → cruinniú	an	Is ag léamh gach leasaithe roimh an cruinniú atá sí.	Is ag léamh gach leasaithe roimh an gcruinniú atá sí.	3	3.3.4	48	36	flagged:CLAOCHLU
-	eclipsis	gcuairteoir → cuairteoir	an	Chuir siad fáilte roimh an cuairteoir.	Chuir siad fáilte roimh an gcuairteoir.	10	10.6.1	188	27	flagged:CLAOCHLU
-	eclipsis	gcuideachta → cuideachta	an	ag an cuideachta bheag	ag an gcuideachta bheag	1	1.4.1	8	6	flagged:CLAOCHLU
-	eclipsis	mbád → bád	an	Mheas mé go mba ar an bád a tháinig siad	Mheas mé go mba ar an mbád a tháinig siad	7	7.2.2	120	22	flagged:CLAOCHLU
-	eclipsis	mbád → bád	an	Is ar an bád a chuaigh sí go hÁrainn.	Is ar an mbád a chuaigh sí go hÁrainn.	10	10.11.3	193	9	flagged:CLAOCHLU
-	eclipsis	mbainis → bainis	an	roimh an bainis bheag	roimh an mbainis bheag	1	1.4.1	8	9	flagged:CLAOCHLU
-	eclipsis	mbainis → bainis	an	Bhuail mé le bhur gcairde ag an bainis.	Bhuail mé le bhur gcairde ag an mbainis.	10	10.6.2	188	32	flagged:CLAOCHLU
-	eclipsis	mbáisteach → báisteach	an	leis an báisteach throm	leis an mbáisteach throm	1	1.4.1	8	8	flagged:CLAOCHLU
-	eclipsis	mbean → bean	an	ar an bean shaibhir	ar an mbean shaibhir	1	1.4.1	8	6	flagged:CLAOCHLU
-	eclipsis	mbean → bean	an	chuig an bean ghairmiúil	chuig an mbean ghairmiúil	1	1.4.1	8	9	flagged:CLAOCHLU
-	eclipsis	mbean → bean	an	fairis an bean chairdiúil	fairis an mbean chairdiúil	1	1.4.1	8	10	flagged:CLAOCHLU
-	eclipsis	mbean → bean	an	ag an bean bheag	ag an mbean bheag	4	4.2.2	57	6	flagged:CLAOCHLU
-	eclipsis	mbean → bean	an	ar an bean bheag	ar an mbean bheag	4	4.2.4	58	6	flagged:CLAOCHLU
-	eclipsis	mbean → bean	an	An raibh ionadh ar an bean ar tháinig a mac abhaile ón Astráil?	An raibh ionadh ar an mbean ar tháinig a mac abhaile ón Astráil?	11	11.6.1(b)(ii)	211	22	flagged:CLAOCHLU
-	eclipsis	mbean → bean	an	Cuireadh an t-agallamh ar an bean sin.	Cuireadh an t-agallamh ar an mbean sin.	11	11.3.1(c)	206	29	flagged:CLAOCHLU
-	eclipsis	mbean → bean	an	Tá aithne agam ar an bean a raibh a hiníon ar an teilifís.	Tá aithne agam ar an mbean a raibh a hiníon ar an teilifís.	11	11.6.1(b)(iii)	211	21	flagged:CLAOCHLU
+	eclipsis	gcnoc → cnoc	an	thar an cnoc bán	thar an gcnoc bán	1	1.4.1	8	8	flagged:URU
+	eclipsis	gCoimisinéir → Coimisinéir	an	chuig an Coimisinéir coinsiasach	chuig an gCoimisinéir coinsiasach	1	1.4.1	8	9	flagged:URU
+	eclipsis	gcomhairle → comhairle	an	Tá oifigigh seirbhísí á lorg ag an comhairle faoi láthair.	Tá oifigigh seirbhísí á lorg ag an gcomhairle faoi láthair.	10	10.2.8	179	35	flagged:URU
+	eclipsis	gcóras → córas	an	Is ag baint leas as an córas atá siad.	Is ag baint leas as an gcóras atá siad.	3	3.3.5	48	23	flagged:URU
+	eclipsis	gcósta → cósta	an	Tá teach acu ar an cósta ó dheas.	Tá teach acu ar an gcósta ó dheas.	6	Tábla 6B	110	19	flagged:URU
+	eclipsis	gcósta → cósta	an	Tá teach acu ar an cósta theas.	Tá teach acu ar an gcósta theas.	6	Tábla 6B	110	19	flagged:URU
+	eclipsis	gcóta → cóta	an	ar an cóta buí	ar an gcóta buí	4	4.7	64	6	flagged:URU
+	eclipsis	gcruinniú → cruinniú	an	Beidh an tAire Airgeadais ag freastal ar an cruinniú.	Beidh an tAire Airgeadais ag freastal ar an gcruinniú.	1	1.1.5(a)	1	44	flagged:URU
+	eclipsis	gcruinniú → cruinniú	an	roimh an cruinniú tábhachtach	roimh an gcruinniú tábhachtach	1	1.4.1	8	9	flagged:URU
+	eclipsis	gcruinniú → cruinniú	an	An raibh an tiománaí tacsaí ag an cruinniú?	An raibh an tiománaí tacsaí ag an gcruinniú?	3	3.1.2	37	34	flagged:URU
+	eclipsis	gcruinniú → cruinniú	an	Is ag léamh gach leasaithe roimh an cruinniú atá sí.	Is ag léamh gach leasaithe roimh an gcruinniú atá sí.	3	3.3.4	48	36	flagged:URU
+	eclipsis	gcuairteoir → cuairteoir	an	Chuir siad fáilte roimh an cuairteoir.	Chuir siad fáilte roimh an gcuairteoir.	10	10.6.1	188	27	flagged:URU
+	eclipsis	gcuideachta → cuideachta	an	ag an cuideachta bheag	ag an gcuideachta bheag	1	1.4.1	8	6	flagged:URU
+	eclipsis	mbád → bád	an	Mheas mé go mba ar an bád a tháinig siad	Mheas mé go mba ar an mbád a tháinig siad	7	7.2.2	120	22	flagged:URU
+	eclipsis	mbád → bád	an	Is ar an bád a chuaigh sí go hÁrainn.	Is ar an mbád a chuaigh sí go hÁrainn.	10	10.11.3	193	9	flagged:URU
+	eclipsis	mbainis → bainis	an	roimh an bainis bheag	roimh an mbainis bheag	1	1.4.1	8	9	flagged:URU
+	eclipsis	mbainis → bainis	an	Bhuail mé le bhur gcairde ag an bainis.	Bhuail mé le bhur gcairde ag an mbainis.	10	10.6.2	188	32	flagged:URU
+	eclipsis	mbáisteach → báisteach	an	leis an báisteach throm	leis an mbáisteach throm	1	1.4.1	8	8	flagged:URU
+	eclipsis	mbean → bean	an	ar an bean shaibhir	ar an mbean shaibhir	1	1.4.1	8	6	flagged:URU
+	eclipsis	mbean → bean	an	chuig an bean ghairmiúil	chuig an mbean ghairmiúil	1	1.4.1	8	9	flagged:URU
+	eclipsis	mbean → bean	an	fairis an bean chairdiúil	fairis an mbean chairdiúil	1	1.4.1	8	10	flagged:URU
+	eclipsis	mbean → bean	an	ag an bean bheag	ag an mbean bheag	4	4.2.2	57	6	flagged:URU
+	eclipsis	mbean → bean	an	ar an bean bheag	ar an mbean bheag	4	4.2.4	58	6	flagged:URU
+	eclipsis	mbean → bean	an	An raibh ionadh ar an bean ar tháinig a mac abhaile ón Astráil?	An raibh ionadh ar an mbean ar tháinig a mac abhaile ón Astráil?	11	11.6.1(b)(ii)	211	22	flagged:URU
+	eclipsis	mbean → bean	an	Cuireadh an t-agallamh ar an bean sin.	Cuireadh an t-agallamh ar an mbean sin.	11	11.3.1(c)	206	29	flagged:URU
+	eclipsis	mbean → bean	an	Tá aithne agam ar an bean a raibh a hiníon ar an teilifís.	Tá aithne agam ar an mbean a raibh a hiníon ar an teilifís.	11	11.6.1(b)(iii)	211	21	flagged:URU
 	eclipsis	mbeidh → beidh	An	An beidh siad ag teacht aniar ar cuairt?	An mbeidh siad ag teacht aniar ar cuairt?	6	Tábla 6B	110	3	flagged:URU
 	eclipsis	mbeidh → beidh	An	An beidh cupán tae agat?	An mbeidh cupán tae agat?	10	10.8.2	191	3	flagged:URU
-	eclipsis	mBille → Bille	an	um an Bille fada	um an mBille fada	1	1.4.1	8	6	flagged:CLAOCHLU
+	eclipsis	mBille → Bille	an	um an Bille fada	um an mBille fada	1	1.4.1	8	6	flagged:URU
 	eclipsis	mbíonn → bíonn	An	An bíonn sé ag scríobh leabhair staire?	An mbíonn sé ag scríobh leabhair staire?	3	3.3.9	51	3	flagged:URU
-	eclipsis	mbliain → bliain	an	Baineann na ráitis airgeadais leis an bliain dar chríoch an 31 Nollaig 2014.	Baineann na ráitis airgeadais leis an mbliain dar chríoch an 31 Nollaig 2014.	1	1.1.5(g)	3	38	flagged:CLAOCHLU
-	eclipsis	mbosca → bosca	an	ar an bosca dearg	ar an mbosca dearg	1	1.4.1	8	6	flagged:CLAOCHLU
-	eclipsis	mbuachaill → buachaill	an	leis an buachaill ciúin	leis an mbuachaill ciúin	4	4.7	64	8	flagged:CLAOCHLU
-	eclipsis	mbunscoil → bunscoil	an	Tá carrchlós díreach in aice leis an bunscoil.	Tá carrchlós díreach in aice leis an mbunscoil.	10	10.2.12	182	37	flagged:CLAOCHLU
-	eclipsis	mbus → bus	an	D’imigh siúd leis an bus	D’imigh siúd leis an mbus	8	8.6.1	140	21	flagged:CLAOCHLU
+	eclipsis	mbliain → bliain	an	Baineann na ráitis airgeadais leis an bliain dar chríoch an 31 Nollaig 2014.	Baineann na ráitis airgeadais leis an mbliain dar chríoch an 31 Nollaig 2014.	1	1.1.5(g)	3	38	flagged:URU
+	eclipsis	mbosca → bosca	an	ar an bosca dearg	ar an mbosca dearg	1	1.4.1	8	6	flagged:URU
+	eclipsis	mbuachaill → buachaill	an	leis an buachaill ciúin	leis an mbuachaill ciúin	4	4.7	64	8	flagged:URU
+	eclipsis	mbunscoil → bunscoil	an	Tá carrchlós díreach in aice leis an bunscoil.	Tá carrchlós díreach in aice leis an mbunscoil.	10	10.2.12	182	37	flagged:URU
+	eclipsis	mbus → bus	an	D’imigh siúd leis an bus	D’imigh siúd leis an mbus	8	8.6.1	140	21	flagged:URU
 	eclipsis	ndeachaigh → deachaigh	An	An deachaigh Áine anonn go Sasana inné?	An ndeachaigh Áine anonn go Sasana inné?	6	Tábla 6B	110	3	flagged:NEAMHCHOIT
 	eclipsis	ndeachaigh → deachaigh	An	An deachaigh Áine sall go Sasana inné?	An ndeachaigh Áine sall go Sasana inné?	6	Tábla 6B	110	3	flagged:NEAMHCHOIT
 	eclipsis	ndeachaigh → deachaigh	An	An deachaigh tú soir chucu?	An ndeachaigh tú soir chucu?	6	Tábla 6B	110	3	flagged:NEAMHCHOIT
@@ -214,15 +214,15 @@ verdict	kind	change	before	variant	original	chapter	section	page	at	checker
 	eclipsis	ndearna → dearna	An	An dearna siad an dinnéar?	An ndearna siad an dinnéar?	8	8.2.4	132	3	flagged:URU
 	eclipsis	ndúirt → dúirt	An	An dúirt sé go raibh sé i mbun eagarthóireacht air?	An ndúirt sé go raibh sé i mbun eagarthóireacht air?	3	3.3.10	52	3	flagged:URU
 	eclipsis	ndúirt → dúirt	An	An dúirt sé dada leatsa faoi?	An ndúirt sé dada leatsa faoi?	5	5.4.5(a)	88	3	flagged:URU
-	eclipsis	ngairdín → gairdín	an	tríd an gairdín breá	tríd an ngairdín breá	1	1.4.1	8	8	flagged:CLAOCHLU
-	eclipsis	ngarda → garda	an	fairis an garda béasach	fairis an ngarda béasach	1	1.4.1	8	10	flagged:CLAOCHLU
-	eclipsis	ngarda → garda	an	ag an garda cróga	ag an ngarda cróga	4	4.7	64	6	flagged:CLAOCHLU
-	eclipsis	ngearrliosta → gearrliosta	an	Tá an grúpa ceoil ar an gearrliosta in dhá chomórtas.	Tá an grúpa ceoil ar an ngearrliosta in dhá chomórtas.	10	10.6.4	189	24	flagged:CLAOCHLU
-	eclipsis	ngiúiré → giúiré	an	Cén treoir a tugadh don dáréag ar an giúiré?	Cén treoir a tugadh don dáréag ar an ngiúiré?	10	10.3.3	185	37	flagged:CLAOCHLU
-	eclipsis	ngleann → gleann	an	as an gleann mór	as an ngleann mór	1	1.4.1	8	6	flagged:CLAOCHLU
-	eclipsis	ngnáth → gnáth	an	Tá na fostaithe ag iarraidh tuarastail as an gnáth.	Tá na fostaithe ag iarraidh tuarastail as an ngnáth.	3	3.3.9	51	45	flagged:CLAOCHLU
-	eclipsis	ngníomhaireacht → gníomhaireacht	an	um an gníomhaireacht reachtúil	um an ngníomhaireacht reachtúil	1	1.4.1	8	6	flagged:CLAOCHLU
-	eclipsis	ngnó → gnó	an	leis an gnó a dhéanamh	leis an ngnó a dhéanamh	1	1.3.3	7	8	flagged:CLAOCHLU
+	eclipsis	ngairdín → gairdín	an	tríd an gairdín breá	tríd an ngairdín breá	1	1.4.1	8	8	flagged:URU
+	eclipsis	ngarda → garda	an	fairis an garda béasach	fairis an ngarda béasach	1	1.4.1	8	10	flagged:URU
+	eclipsis	ngarda → garda	an	ag an garda cróga	ag an ngarda cróga	4	4.7	64	6	flagged:URU
+	eclipsis	ngearrliosta → gearrliosta	an	Tá an grúpa ceoil ar an gearrliosta in dhá chomórtas.	Tá an grúpa ceoil ar an ngearrliosta in dhá chomórtas.	10	10.6.4	189	24	flagged:URU
+	eclipsis	ngiúiré → giúiré	an	Cén treoir a tugadh don dáréag ar an giúiré?	Cén treoir a tugadh don dáréag ar an ngiúiré?	10	10.3.3	185	37	flagged:URU
+	eclipsis	ngleann → gleann	an	as an gleann mór	as an ngleann mór	1	1.4.1	8	6	flagged:URU
+	eclipsis	ngnáth → gnáth	an	Tá na fostaithe ag iarraidh tuarastail as an gnáth.	Tá na fostaithe ag iarraidh tuarastail as an ngnáth.	3	3.3.9	51	45	flagged:URU
+	eclipsis	ngníomhaireacht → gníomhaireacht	an	um an gníomhaireacht reachtúil	um an ngníomhaireacht reachtúil	1	1.4.1	8	6	flagged:URU
+	eclipsis	ngnó → gnó	an	leis an gnó a dhéanamh	leis an ngnó a dhéanamh	1	1.3.3	7	8	flagged:URU
 	eclipsis	gcúl → cúl	ar	d'ainneoin an chéim ar cúl	d'ainneoin an chéim ar gcúl	3	3.3.1	45	23	flagged:IONADAI
 	eclipsis	gcúl → cúl	ar	de dheasca an tsracfhéachaint ar cúl	de dheasca an tsracfhéachaint ar gcúl	3	3.3.1	45	33	flagged:IONADAI
 	eclipsis	gcúl → cúl	ar	ar cúl	ar gcúl	10	10.6.4	189	3	flagged:IONADAI
@@ -330,11 +330,11 @@ verdict	kind	change	before	variant	original	chapter	section	page	at	checker
 	eclipsis	n-úll → úll	dhá	ár dhá úll	ár dhá n-úll	8	8.3.3	134	7	flagged:URU
 	eclipsis	n-úll → úll	dhá	bhur dhá úll	bhur dhá n-úll	8	8.3.3	134	9	flagged:URU
 	eclipsis	bhfear → fear	don	don fear	don bhfear	1	1.4.4	10	4	flagged:SEIMHIU
-	eclipsis	bhfilíocht → filíocht	faoin	An rud is deacra faoin filíocht, a léamh mar is cóir.	An rud is deacra faoin bhfilíocht, a léamh mar is cóir.	4	4.8.1	66	23	flagged:CLAOCHLU
-	eclipsis	bhfógra → fógra	faoin	faoin fógra práinneach	faoin bhfógra práinneach	1	1.4.1	8	6	flagged:CLAOCHLU
-	eclipsis	gcóisir → cóisir	faoin	Ná habair dada leis faoin cóisir.	Ná habair dada leis faoin gcóisir.	10	10.14.1	196	26	flagged:CLAOCHLU
-	eclipsis	gcruinniú → cruinniú	faoin	Nár chuala tú faoin cruinniú?	Nár chuala tú faoin gcruinniú?	5	5.4.5(a)	88	20	flagged:CLAOCHLU
-	eclipsis	ngrian → grian	faoin	faoin grian bhreá	faoin ngrian bhreá	1	1.4.1	8	6	flagged:CLAOCHLU
+	eclipsis	bhfilíocht → filíocht	faoin	An rud is deacra faoin filíocht, a léamh mar is cóir.	An rud is deacra faoin bhfilíocht, a léamh mar is cóir.	4	4.8.1	66	23	flagged:URU
+	eclipsis	bhfógra → fógra	faoin	faoin fógra práinneach	faoin bhfógra práinneach	1	1.4.1	8	6	flagged:URU
+	eclipsis	gcóisir → cóisir	faoin	Ná habair dada leis faoin cóisir.	Ná habair dada leis faoin gcóisir.	10	10.14.1	196	26	flagged:URU
+	eclipsis	gcruinniú → cruinniú	faoin	Nár chuala tú faoin cruinniú?	Nár chuala tú faoin gcruinniú?	5	5.4.5(a)	88	20	flagged:URU
+	eclipsis	ngrian → grian	faoin	faoin grian bhreá	faoin ngrian bhreá	1	1.4.1	8	6	flagged:URU
 	eclipsis	bhfuil → fuil	faoina	Cuir ríomhphost chugam faoina fuil socraithe agat.	Cuir ríomhphost chugam faoina bhfuil socraithe agat.	8	8.3.8	137	30	-
 	eclipsis	ndíolann → díolann	faoina	Is é sin an t-ainm faoina díolann sé earraí ar líne.	Is é sin an t-ainm faoina ndíolann sé earraí ar líne.	10	10.8.1	191	26	flagged:URU
 	eclipsis	bhfaca → faca	go	Sílim go faca mé iníon na mná sin ar an teilifís aréir.	Sílim go bhfaca mé iníon na mná sin ar an teilifís aréir.	11	11.3.1(e)	207	9	flagged:CAIGHDEAN
@@ -843,13 +843,13 @@ verdict	kind	change	before	variant	original	chapter	section	page	at	checker
 	eclipsis	n-oíche → oíche	ocht	ocht oíche	ocht n-oíche	9	9.3.1	145	5	flagged:URU
 	eclipsis	n-oíche → oíche	ocht	ocht oíche dhéag	ocht n-oíche dhéag	9	9.3.1	145	5	flagged:URU
 	eclipsis	n-uaire → uaire	ocht	ocht uaire déag	ocht n-uaire déag	9	9.3.2	146	5	flagged:URU
-	eclipsis	bhfear → fear	ón	Ceannaím éadaí ón fear sin.	Ceannaím éadaí ón bhfear sin.	11	11.3.1(c)	206	18	flagged:CLAOCHLU
-	eclipsis	gcaisleán → caisleán	ón	ón caisleán fuar	ón gcaisleán fuar	1	1.4.1	8	3	flagged:CLAOCHLU
-	eclipsis	gcathair → cathair	ón	ón cathair mhór	ón gcathair mhór	1	1.4.1	8	3	flagged:CLAOCHLU
-	eclipsis	gceantar → ceantar	ón	Bhí sí ann ar feadh tamaill le cailíní eile ón ceantar.	Bhí sí ann ar feadh tamaill le cailíní eile ón gceantar.	3	3.3.12	54	47	flagged:CLAOCHLU
-	eclipsis	gceolchoirm → ceolchoirm	ón	An bhfuil aon duine nár tháinig abhaile ón ceolchoirm fós?	An bhfuil aon duine nár tháinig abhaile ón gceolchoirm fós?	11	11.6.2(a)(ii)	212	43	flagged:CLAOCHLU
-	eclipsis	gcomhar → comhar	ón	Is ón comhar creidmheasa a fuair mé an t-airgead.	Is ón gcomhar creidmheasa a fuair mé an t-airgead.	11	11.8.4	216	6	flagged:CLAOCHLU
-	eclipsis	mbrídeach → brídeach	ón	Fuair sé teachtaireacht bhuíochais ón brídeach.	Fuair sé teachtaireacht bhuíochais ón mbrídeach.	10	10.6.1	188	38	flagged:CLAOCHLU
+	eclipsis	bhfear → fear	ón	Ceannaím éadaí ón fear sin.	Ceannaím éadaí ón bhfear sin.	11	11.3.1(c)	206	18	flagged:URU
+	eclipsis	gcaisleán → caisleán	ón	ón caisleán fuar	ón gcaisleán fuar	1	1.4.1	8	3	flagged:URU
+	eclipsis	gcathair → cathair	ón	ón cathair mhór	ón gcathair mhór	1	1.4.1	8	3	flagged:URU
+	eclipsis	gceantar → ceantar	ón	Bhí sí ann ar feadh tamaill le cailíní eile ón ceantar.	Bhí sí ann ar feadh tamaill le cailíní eile ón gceantar.	3	3.3.12	54	47	flagged:URU
+	eclipsis	gceolchoirm → ceolchoirm	ón	An bhfuil aon duine nár tháinig abhaile ón ceolchoirm fós?	An bhfuil aon duine nár tháinig abhaile ón gceolchoirm fós?	11	11.6.2(a)(ii)	212	43	flagged:URU
+	eclipsis	gcomhar → comhar	ón	Is ón comhar creidmheasa a fuair mé an t-airgead.	Is ón gcomhar creidmheasa a fuair mé an t-airgead.	11	11.8.4	216	6	flagged:URU
+	eclipsis	mbrídeach → brídeach	ón	Fuair sé teachtaireacht bhuíochais ón brídeach.	Fuair sé teachtaireacht bhuíochais ón mbrídeach.	10	10.6.1	188	38	flagged:URU
 	eclipsis	bhfuair → fuair	óna	Is é sin an chuideachta óna fuair mé mo théacsleabhair.	Is é sin an chuideachta óna bhfuair mé mo théacsleabhair.	10	10.8.1	191	28	flagged:URU
 	eclipsis	gceannaím → ceannaím	óna	Sin é an fear óna ceannaím éadaí.	Sin é an fear óna gceannaím éadaí.	11	11.3.1(c)	206	18	flagged:URU
 	eclipsis	bpáirc → páirc	sa	sa páirc	sa bpáirc	1	1.4.4	10	3	flagged:SEIMHIU
@@ -2441,17 +2441,17 @@ wrong	h-	hard → ard	chomh	Bhí an crann crónghiúise chomh ard le foirgneamh 
 	lenition	chun → cun	amach	An ndeachaigh sé amach cun iad a cheannach?	An ndeachaigh sé amach chun iad a cheannach?	8	8.2.5	132	23	flagged:CAIGHDEAN
 	lenition	Ghaeilge → Gaeilge	amhráin	Bhuail mé le fear ar chum a mhac amhráin Gaeilge.	Bhuail mé le fear ar chum a mhac amhráin Ghaeilge.	11	11.6.1(b)(ii)	211	41	-
 	lenition	cháiliúla → cáiliúla	amhránaithe	beirt amhránaithe cáiliúla	beirt amhránaithe cháiliúla	9	9.4.3	158	18	flagged:SEIMHIU
-	lenition	bhainis → bainis	an	roimh an bainis bheag	roimh an bhainis bheag	1	1.7.3	16	9	flagged:CLAOCHLU
+	lenition	bhainis → bainis	an	roimh an bainis bheag	roimh an bhainis bheag	1	1.7.3	16	9	flagged:URU
 	lenition	bhainis → bainis	an	Beidh an bainis sin mór.	Beidh an bhainis sin mór.	4	4.11	67	9	flagged:SEIMHIU
-	lenition	bháisteach → báisteach	an	leis an báisteach throm	leis an bháisteach throm	1	1.7.3	16	8	flagged:CLAOCHLU
+	lenition	bháisteach → báisteach	an	leis an báisteach throm	leis an bháisteach throm	1	1.7.3	16	8	flagged:URU
 	lenition	Bhanríon → Banríon	an	Is í an Banríon Elsa a Dó atá sa scannán.	Is í an Bhanríon Elsa a Dó atá sa scannán.	1	1.1.5(c)	2	8	flagged:SEIMHIU
 	lenition	Bhaváir → Baváir	an	an Baváir	an Bhaváir	1	1.1.5(i)	3	3	flagged:SEIMHIU
 	lenition	bheainín → beainín	an	an beainín bheag	an bheainín bheag	2	2.5.2	32	3	flagged:SEIMHIU
 	lenition	bheainín → beainín	an	teach an beainín bhig	teach an bheainín bhig	2	2.5.2	32	9	flagged:SEIMHIU
 	lenition	bhealaigh → bealaigh	an	Chuir sí ola ar dhoras an bealaigh chúng.	Chuir sí ola ar dhoras an bhealaigh chúng.	4	4.4.1	61	26	flagged:SEIMHIU
-	lenition	bhean → bean	an	ar an bean shaibhir	ar an bhean shaibhir	1	1.7.3	16	6	flagged:CLAOCHLU
-	lenition	bhean → bean	an	chuig an bean ghairmiúil	chuig an bhean ghairmiúil	1	1.7.3	16	9	flagged:CLAOCHLU
-	lenition	bhean → bean	an	fairis an bean chairdiúil	fairis an bhean chairdiúil	1	1.7.3	16	10	flagged:CLAOCHLU
+	lenition	bhean → bean	an	ar an bean shaibhir	ar an bhean shaibhir	1	1.7.3	16	6	flagged:URU
+	lenition	bhean → bean	an	chuig an bean ghairmiúil	chuig an bhean ghairmiúil	1	1.7.3	16	9	flagged:URU
+	lenition	bhean → bean	an	fairis an bean chairdiúil	fairis an bhean chairdiúil	1	1.7.3	16	10	flagged:URU
 	lenition	bhean → bean	an	an bean bheag	an bhean bheag	4	4.7	64	3	flagged:SEIMHIU
 	lenition	bhean → bean	an	an bean ghairmiúil	an bhean ghairmiúil	4	4.7	64	3	flagged:SEIMHIU
 	lenition	bhean → bean	an	An bhfuil an bean sin saibhir?	An bhfuil an bhean sin saibhir?	4	4.11	67	13	flagged:SEIMHIU
@@ -2565,11 +2565,11 @@ wrong	h-	hard → ard	chomh	Bhí an crann crónghiúise chomh ard le foirgneamh 
 	lenition	bhfuil → bfuil	An	An bfuil aon duine nár tháinig abhaile ón gceolchoirm fós?	An bhfuil aon duine nár tháinig abhaile ón gceolchoirm fós?	11	11.6.2(a)(ii)	212	3	flagged:MICHEART
 	lenition	bhfuinneog → bfuinneog	an	tríd an bfuinneog ghorm	tríd an bhfuinneog ghorm	1	1.4.1	8	8	flagged:DROCHMHOIRF
 	lenition	bhia → bia	an	Tá praghas an bia ghann ag ardú gach lá.	Tá praghas an bhia ghann ag ardú gach lá.	4	4.4.1	61	14	flagged:SEIMHIU
-	lenition	Bhille → Bille	an	um an Bille fhada	um an Bhille fhada	1	1.7.3	16	6	flagged:CLAOCHLU
+	lenition	Bhille → Bille	an	um an Bille fhada	um an Bhille fhada	1	1.7.3	16	6	flagged:URU
 	lenition	bhó → bó	an	an bó álainn	an bhó álainn	4	4.7	64	3	flagged:SEIMHIU
 	lenition	Bhograch → Bograch	an	an Bograch	an Bhograch	1	1.1.5(h)	3	3	-
 	lenition	Bhóinn → Bóinn	an	an Bóinn	an Bhóinn	1	1.1.5(h)	3	3	-
-	lenition	bhosca → bosca	an	ar an bosca dhearg	ar an bhosca dhearg	1	1.7.3	16	6	flagged:CLAOCHLU
+	lenition	bhosca → bosca	an	ar an bosca dhearg	ar an bhosca dhearg	1	1.7.3	16	6	flagged:URU
 	lenition	Bhrasaíl → Brasaíl	an	an Brasaíl	an Bhrasaíl	2	2.4.1	30	3	flagged:SEIMHIU
 	lenition	bhréag → bréag	an	Ní hé a d’inis an bréag sin.	Ní hé a d’inis an bhréag sin.	7	7.2.1	116	18	flagged:SEIMHIU
 	lenition	bhrí → brí	an	is é an brí	is é an bhrí	8	8.2.6	132	8	flagged:SEIMHIU
@@ -2598,30 +2598,30 @@ wrong	h-	hard → ard	chomh	Bhí an crann crónghiúise chomh ard le foirgneamh 
 	lenition	chathaoir → cathaoir	an	Dhíol siad an cathaoir a bhí mé ag moladh a choimeád	Dhíol siad an chathaoir a bhí mé ag moladh a choimeád	11	11.3.1(b)	205	14	flagged:SEIMHIU
 	lenition	chathaoir → cathaoir	an	Dhíol siad an cathaoir a raibh mé ag moladh í a choimeád.	Dhíol siad an chathaoir a raibh mé ag moladh í a choimeád.	11	11.3.1(b)	205	14	flagged:SEIMHIU
 	lenition	chathaoir → cathaoir	an	Dhíol siad an cathaoir. Bhí mé ag moladh í a choimeád.	Dhíol siad an chathaoir. Bhí mé ag moladh í a choimeád.	11	11.3.1(b)	205	14	flagged:SEIMHIU
-	lenition	chéad → céad	an	an céad bhean	an chéad bhean	9	9.5.1	160	3	flagged:CLAOCHLU
-	lenition	chéad → céad	an	an céad bhean mhór	an chéad bhean mhór	9	9.5.5	163	3	flagged:CLAOCHLU
-	lenition	chéad → céad	an	an céad chaibidil	an chéad chaibidil	9	9.5.1	160	3	flagged:CLAOCHLU
-	lenition	chéad → céad	an	an céad dá leabhar	an chéad dá leabhar	9	9.3.1	145	3	flagged:CLAOCHLU
-	lenition	chéad → céad	an	an céad dáréag a cháiligh	an chéad dáréag a cháiligh	9	9.4.2	154	3	flagged:CLAOCHLU
-	lenition	chéad → céad	an	an céad dáréag múinteoirí a cháiligh	an chéad dáréag múinteoirí a cháiligh	9	9.4.3	157	3	flagged:CLAOCHLU
-	lenition	chéad → céad	an	an céad fhear	an chéad fhear	9	9.5.1	160	3	flagged:CLAOCHLU
-	lenition	chéad → céad	an	an céad fhear cróga	an chéad fhear cróga	9	9.8	169	3	flagged:CLAOCHLU
-	lenition	chéad → céad	an	an céad fhear mór	an chéad fhear mór	9	9.5.5	163	3	flagged:CLAOCHLU
-	lenition	chéad → céad	an	an céad leabhar	an chéad leabhar	9	9.5.1	160	3	flagged:CLAOCHLU
-	lenition	chéad → céad	an	an céad saighdiúir	an chéad saighdiúir	9	9.5.1	160	3	flagged:CLAOCHLU
-	lenition	chéad → céad	an	an céad teach	an chéad teach	9	9.1.1	141	3	flagged:CLAOCHLU
-	lenition	chéad → céad	an	an céad turas	an chéad turas	9	9.5.1	160	3	flagged:CLAOCHLU
-	lenition	chéad → céad	an	beithígh an céad is ceathrú feirmeoir	beithígh an chéad is ceathrú feirmeoir	9	9.5.4	163	12	flagged:CLAOCHLU
-	lenition	chéad → céad	an	ceadúnas an céad tógálaí	ceadúnas an chéad tógálaí	9	9.5.1	160	12	flagged:CLAOCHLU
-	lenition	chéad → céad	an	clann an céad fhir	clann an chéad fhir	9	9.5.1	160	9	flagged:CLAOCHLU
-	lenition	chéad → céad	an	marcach an céad chapaill	marcach an chéad chapaill	9	9.5.4	163	11	flagged:CLAOCHLU
-	lenition	chéad → céad	an	ráiteas an céad fhir chróga	ráiteas an chéad fhir chróga	9	9.8	169	11	flagged:CLAOCHLU
-	lenition	chéad → céad	an	seol an céad bháid ghoirm	seol an chéad bháid ghoirm	9	9.5.5	163	8	flagged:CLAOCHLU
-	lenition	chéad → céad	an	an céad áit	an chéad áit	10	10.3.2	184	3	flagged:CLAOCHLU
-	lenition	chéad → céad	an	an céad obráid	an chéad obráid	10	10.11.2	193	3	flagged:CLAOCHLU
-	lenition	chéad → céad	an	Ba é sin an céad phictiúr a dhíol sé riamh.	Ba é sin an chéad phictiúr a dhíol sé riamh.	10	10.2.4	172	12	flagged:CLAOCHLU
-	lenition	chéad → céad	an	Is í seo an céad saoire a bheidh againn le chéile.	Is í seo an chéad saoire a bheidh againn le chéile.	10	10.10.2	192	12	flagged:CLAOCHLU
-	lenition	chéad → céad	an	Sin é an céad leabhar eile a bheas á léamh agam	Sin é an chéad leabhar eile a bheas á léamh agam	11	11.7.4(a)	214	9	flagged:CLAOCHLU
+	lenition	chéad → céad	an	an céad bhean	an chéad bhean	9	9.5.1	160	3	flagged:SEIMHIU
+	lenition	chéad → céad	an	an céad bhean mhór	an chéad bhean mhór	9	9.5.5	163	3	flagged:SEIMHIU
+	lenition	chéad → céad	an	an céad chaibidil	an chéad chaibidil	9	9.5.1	160	3	flagged:SEIMHIU
+	lenition	chéad → céad	an	an céad dá leabhar	an chéad dá leabhar	9	9.3.1	145	3	flagged:SEIMHIU
+	lenition	chéad → céad	an	an céad dáréag a cháiligh	an chéad dáréag a cháiligh	9	9.4.2	154	3	flagged:SEIMHIU
+	lenition	chéad → céad	an	an céad dáréag múinteoirí a cháiligh	an chéad dáréag múinteoirí a cháiligh	9	9.4.3	157	3	flagged:SEIMHIU
+	lenition	chéad → céad	an	an céad fhear	an chéad fhear	9	9.5.1	160	3	flagged:SEIMHIU
+	lenition	chéad → céad	an	an céad fhear cróga	an chéad fhear cróga	9	9.8	169	3	flagged:SEIMHIU
+	lenition	chéad → céad	an	an céad fhear mór	an chéad fhear mór	9	9.5.5	163	3	flagged:SEIMHIU
+	lenition	chéad → céad	an	an céad leabhar	an chéad leabhar	9	9.5.1	160	3	flagged:SEIMHIU
+	lenition	chéad → céad	an	an céad saighdiúir	an chéad saighdiúir	9	9.5.1	160	3	flagged:SEIMHIU
+	lenition	chéad → céad	an	an céad teach	an chéad teach	9	9.1.1	141	3	flagged:SEIMHIU
+	lenition	chéad → céad	an	an céad turas	an chéad turas	9	9.5.1	160	3	flagged:SEIMHIU
+	lenition	chéad → céad	an	beithígh an céad is ceathrú feirmeoir	beithígh an chéad is ceathrú feirmeoir	9	9.5.4	163	12	flagged:SEIMHIU
+	lenition	chéad → céad	an	ceadúnas an céad tógálaí	ceadúnas an chéad tógálaí	9	9.5.1	160	12	flagged:SEIMHIU
+	lenition	chéad → céad	an	clann an céad fhir	clann an chéad fhir	9	9.5.1	160	9	flagged:SEIMHIU
+	lenition	chéad → céad	an	marcach an céad chapaill	marcach an chéad chapaill	9	9.5.4	163	11	flagged:SEIMHIU
+	lenition	chéad → céad	an	ráiteas an céad fhir chróga	ráiteas an chéad fhir chróga	9	9.8	169	11	flagged:SEIMHIU
+	lenition	chéad → céad	an	seol an céad bháid ghoirm	seol an chéad bháid ghoirm	9	9.5.5	163	8	flagged:SEIMHIU
+	lenition	chéad → céad	an	an céad áit	an chéad áit	10	10.3.2	184	3	flagged:SEIMHIU
+	lenition	chéad → céad	an	an céad obráid	an chéad obráid	10	10.11.2	193	3	flagged:SEIMHIU
+	lenition	chéad → céad	an	Ba é sin an céad phictiúr a dhíol sé riamh.	Ba é sin an chéad phictiúr a dhíol sé riamh.	10	10.2.4	172	12	flagged:SEIMHIU
+	lenition	chéad → céad	an	Is í seo an céad saoire a bheidh againn le chéile.	Is í seo an chéad saoire a bheidh againn le chéile.	10	10.10.2	192	12	flagged:SEIMHIU
+	lenition	chéad → céad	an	Sin é an céad leabhar eile a bheas á léamh agam	Sin é an chéad leabhar eile a bheas á léamh agam	11	11.7.4(a)	214	9	flagged:SEIMHIU
 	lenition	Chéadaoin → Céadaoin	an	an Céadaoin	an Chéadaoin	1	1.1.5(e)	2	3	flagged:SEIMHIU
 	lenition	Chéadaoin → Céadaoin	an	Inniu an Céadaoin.	Inniu an Chéadaoin.	1	1.1.5(e)	2	9	flagged:SEIMHIU
 	lenition	chéadghairm → céadghairm	an	an céadghairm	an chéadghairm	9	9.5.1	160	3	flagged:SEIMHIU
@@ -2655,10 +2655,10 @@ wrong	h-	hard → ard	chomh	Bhí an crann crónghiúise chomh ard le foirgneamh 
 	lenition	chloig → cloig	an	Thóg sé trí uair an cloig orm an obair a chríochnú.	Thóg sé trí uair an chloig orm an obair a chríochnú.	10	10.11.2	193	20	flagged:SEIMHIU
 	lenition	chluiche → cluiche	an	Ba ghá dom imeacht roimh dheireadh an cluiche.	Ba ghá dom imeacht roimh dheireadh an chluiche.	10	10.2.1	171	38	-
 	lenition	chluiche → cluiche	an	Sin é an sliotar a bhuailfear le linn an cluiche.	Sin é an sliotar a bhuailfear le linn an chluiche.	11	11.7.1(b)	213	41	flagged:SEIMHIU
-	lenition	chnoc → cnoc	an	thar an cnoc bhán	thar an chnoc bhán	1	1.7.3	16	8	flagged:CLAOCHLU
+	lenition	chnoc → cnoc	an	thar an cnoc bhán	thar an chnoc bhán	1	1.7.3	16	8	flagged:URU
 	lenition	chnoic → cnoic	an	barr an cnoic	barr an chnoic	1	1.5.2	12	8	flagged:SEIMHIU
 	lenition	Choimisinéara → Coimisinéara	an	Foilseofar Tuarascáil Bhliantúil an Coimisinéara Faisnéise, 2014 go luath.	Foilseofar Tuarascáil Bhliantúil an Choimisinéara Faisnéise, 2014 go luath.	3	3.1.8	39	36	flagged:SEIMHIU
-	lenition	Choimisinéir → Coimisinéir	an	chuig an Coimisinéir choinsiasach	chuig an Choimisinéir choinsiasach	1	1.7.3	16	9	flagged:CLAOCHLU
+	lenition	Choimisinéir → Coimisinéir	an	chuig an Coimisinéir choinsiasach	chuig an Choimisinéir choinsiasach	1	1.7.3	16	9	flagged:URU
 	lenition	Chóiré → Cóiré	an	an Cóiré	an Chóiré	1	1.1.5(i)	3	3	flagged:SEIMHIU
 	lenition	chóisir → cóisir	an	Beidh an cóisir ar siúl ar an 12 Aibreán.	Beidh an chóisir ar siúl ar an 12 Aibreán.	1	1.1.5(g)	3	9	flagged:SEIMHIU
 	lenition	chóisir → cóisir	an	Bhí na milseáin ba dheise ite sular shroich mé an cóisir.	Bhí na milseáin ba dheise ite sular shroich mé an chóisir.	7	7.1.1	114	50	flagged:SEIMHIU
@@ -2674,10 +2674,10 @@ wrong	h-	hard → ard	chomh	Bhí an crann crónghiúise chomh ard le foirgneamh 
 	lenition	Choróin → Coróin	an	an Coróin Mhuire	an Choróin Mhuire	3	3.1.7	39	3	flagged:SEIMHIU
 	lenition	chóta → cóta	an	úinéir an cóta bhuí	úinéir an chóta bhuí	4	4.7	64	10	flagged:SEIMHIU
 	lenition	Chrimé → Crimé	an	an Crimé	an Chrimé	1	1.1.5(i)	3	3	flagged:SEIMHIU
-	lenition	chruinniú → cruinniú	an	roimh an cruinniú thábhachtach	roimh an chruinniú thábhachtach	1	1.7.3	16	9	flagged:CLAOCHLU
+	lenition	chruinniú → cruinniú	an	roimh an cruinniú thábhachtach	roimh an chruinniú thábhachtach	1	1.7.3	16	9	flagged:URU
 	lenition	chuid → cuid	an	an cuid is fearr den leabhar	an chuid is fearr den leabhar	3	3.1.11	41	3	flagged:SEIMHIU
 	lenition	chuid → cuid	an	Ritheadh é d’ainneoin an cuid eile den alt.	Ritheadh é d’ainneoin an chuid eile den alt.	3	3.3.2	46	25	flagged:SEIMHIU
-	lenition	chuideachta → cuideachta	an	ag an cuideachta bheag	ag an chuideachta bheag	1	1.7.3	16	6	flagged:CLAOCHLU
+	lenition	chuideachta → cuideachta	an	ag an cuideachta bheag	ag an chuideachta bheag	1	1.7.3	16	6	flagged:URU
 	lenition	chuideachta → cuideachta	an	Bíonn an cuideachta sin ag tógáil foirgnimh den scoth.	Bíonn an chuideachta sin ag tógáil foirgnimh den scoth.	3	3.3.9	51	9	flagged:SEIMHIU
 	lenition	chuideachta → cuideachta	an	Is é sin an cuideachta óna bhfuair mé mo théacsleabhair.	Is é sin an chuideachta óna bhfuair mé mo théacsleabhair.	10	10.8.1	191	12	flagged:SEIMHIU
 	lenition	chúigear → cúigear	an	gaolta an cúigear fear	gaolta an chúigear fear	9	9.4.3	158	10	-
@@ -2697,11 +2697,11 @@ wrong	h-	hard → ard	chomh	Bhí an crann crónghiúise chomh ard le foirgneamh 
 	lenition	fhadhb → fadhb	an	an fadhb	an fhadhb	3	3.1.2	37	3	flagged:SEIMHIU
 	lenition	fhadhb → fadhb	an	Réiteoidh na hoifigigh teicneolaíochta faisnéise an fadhb.	Réiteoidh na hoifigigh teicneolaíochta faisnéise an fhadhb.	10	10.2.8	180	52	flagged:SEIMHIU
 	lenition	fhaisnéis → faisnéis	an	Luaigh, tá an faisnéis i lár fhomhír (i).	Luaigh, tá an fhaisnéis i lár fhomhír (i).	3	3.3.1	44	14	flagged:SEIMHIU
-	lenition	fharraige → farraige	an	thar an farraige chiúin	thar an fharraige chiúin	1	1.7.3	16	8	flagged:CLAOCHLU
-	lenition	fhasach → fasach	an	leis an fasach chruinn	leis an fhasach chruinn	1	1.7.3	16	8	flagged:CLAOCHLU
+	lenition	fharraige → farraige	an	thar an farraige chiúin	thar an fharraige chiúin	1	1.7.3	16	8	flagged:URU
+	lenition	fhasach → fasach	an	leis an fasach chruinn	leis an fhasach chruinn	1	1.7.3	16	8	flagged:URU
 	lenition	fheachtais → feachtais	an	Bhí gach duine i bhfabhar an feachtais thionsclaíoch.	Bhí gach duine i bhfabhar an fheachtais thionsclaíoch.	4	4.4.1	60	29	flagged:SEIMHIU
-	lenition	fhear → fear	an	ag an fear mhaith	ag an fhear mhaith	1	1.7.3	16	6	flagged:CLAOCHLU
-	lenition	fhear → fear	an	ag an fear bheag	ag an fhear bheag	4	4.2.2	57	6	flagged:CLAOCHLU
+	lenition	fhear → fear	an	ag an fear mhaith	ag an fhear mhaith	1	1.7.3	16	6	flagged:URU
+	lenition	fhear → fear	an	ag an fear bheag	ag an fhear bheag	4	4.2.2	57	6	flagged:URU
 	lenition	fhearg → fearg	an	Ní maith í an fearg.	Ní maith í an fhearg.	1	1.1.5(l)	4	14	flagged:SEIMHIU
 	lenition	fhearthainn → fearthainn	an	Tá an ghaoth anoir is an fearthainn aniar air.	Tá an ghaoth anoir is an fhearthainn aniar air.	6	6.1.1(j)	108	25	flagged:SEIMHIU
 	lenition	fhéile → féile	an	Tá an féile á heagrú i gcomhar le muintir Thamhlachta.	Tá an fhéile á heagrú i gcomhar le muintir Thamhlachta.	3	3.1.2	38	6	flagged:SEIMHIU
@@ -2732,15 +2732,15 @@ wrong	h-	hard → ard	chomh	Bhí an crann crónghiúise chomh ard le foirgneamh 
 	lenition	Fhrainc → Frainc	an	Is tír álainn í an Frainc.	Is tír álainn í an Fhrainc.	1	1.1.5(i)	3	19	flagged:SEIMHIU
 	lenition	Fhrainc → Frainc	an	Sroichfidh siad an Frainc maidin Dé Sathairn.	Sroichfidh siad an Fhrainc maidin Dé Sathairn.	10	10.2.10	181	19	flagged:SEIMHIU
 	lenition	fhuinneog → fuinneog	an	an fuinneog	an fhuinneog	1	1.2	6	3	flagged:SEIMHIU
-	lenition	fhuinneog → fuinneog	an	tríd an fuinneog ghorm	tríd an fhuinneog ghorm	1	1.7.3	16	8	flagged:CLAOCHLU
+	lenition	fhuinneog → fuinneog	an	tríd an fuinneog ghorm	tríd an fhuinneog ghorm	1	1.7.3	16	8	flagged:URU
 	lenition	fhuinneog → fuinneog	an	Ar dhún sé an fuinneog?	Ar dhún sé an fhuinneog?	10	10.2.1	171	14	flagged:SEIMHIU
 	lenition	Ghaeilge → Gaeilge	an	an Gaeilge	an Ghaeilge	1	1.1.5(n)	5	3	flagged:SEIMHIU
-	lenition	ghairdín → gairdín	an	tríd an gairdín bhreá	tríd an ghairdín bhreá	1	1.7.3	16	8	flagged:CLAOCHLU
+	lenition	ghairdín → gairdín	an	tríd an gairdín bhreá	tríd an ghairdín bhreá	1	1.7.3	16	8	flagged:URU
 	lenition	Ghaorthaidh → Gaorthaidh	an	Is i mBéal Átha an Gaorthaidh a bunaíodh Coláiste na Mumhan.	Is i mBéal Átha an Ghaorthaidh a bunaíodh Coláiste na Mumhan.	10	10.6.4	189	19	-
 	lenition	ghaoth → gaoth	an	Tá an gaoth chun séideadh níos measa.	Tá an ghaoth chun séideadh níos measa.	3	3.3.3	46	6	flagged:SEIMHIU
 	lenition	ghaoth → gaoth	an	Tá an gaoth anoir is an fhearthainn aniar air.	Tá an ghaoth anoir is an fhearthainn aniar air.	6	6.1.1(j)	108	6	flagged:SEIMHIU
 	lenition	ghaoth → gaoth	an	Leag an gaoth é.	Leag an ghaoth é.	8	8.2.5	132	8	flagged:SEIMHIU
-	lenition	gharda → garda	an	fairis an garda bhéasach	fairis an gharda bhéasach	1	1.7.3	16	10	flagged:CLAOCHLU
+	lenition	gharda → garda	an	fairis an garda bhéasach	fairis an gharda bhéasach	1	1.7.3	16	10	flagged:URU
 	lenition	gharda → garda	an	guth an garda chróga	guth an gharda chróga	4	4.7	64	8	flagged:SEIMHIU
 	lenition	ghátair → gátair	an	Beidh sé ag tabhairt cabhrach in am an gátair.	Beidh sé ag tabhairt cabhrach in am an ghátair.	3	3.3.5	49	39	flagged:SEIMHIU
 	lenition	ghealach → gealach	an	Tá an gealach lán anocht.	Tá an ghealach lán anocht.	3	3.1.2	37	6	flagged:SEIMHIU
@@ -2748,11 +2748,11 @@ wrong	h-	hard → ard	chomh	Bhí an crann crónghiúise chomh ard le foirgneamh 
 	lenition	Ghearmáin → Gearmáin	an	an Gearmáin	an Ghearmáin	1	1.1.5(i)	3	3	flagged:SEIMHIU
 	lenition	Ghearmáinis → Gearmáinis	an	an Gearmáinis	an Ghearmáinis	1	1.1.5(n)	5	3	flagged:SEIMHIU
 	lenition	Ghearmáinis → Gearmáinis	an	Labhraítear an Gearmáinis san Ostair.	Labhraítear an Ghearmáinis san Ostair.	1	1.1.5(n)	5	15	flagged:SEIMHIU
-	lenition	ghleann → gleann	an	as an gleann mhór	as an ghleann mhór	1	1.7.3	16	6	flagged:CLAOCHLU
+	lenition	ghleann → gleann	an	as an gleann mhór	as an ghleann mhór	1	1.7.3	16	6	flagged:URU
 	lenition	ghloine → gloine	an	an gloine dheireanach den fhíon dearg	an ghloine dheireanach den fhíon dearg	3	3.1.11	41	3	flagged:SEIMHIU
 	lenition	Ghlóir → Glóir	an	an Glóir	an Ghlóir	1	1.1.5(j)	4	3	flagged:SEIMHIU
 	lenition	Ghlóir → Glóir	an	Dúradh an Glóir i lár an Aifrinn.	Dúradh an Ghlóir i lár an Aifrinn.	1	1.1.5(j)	4	10	flagged:SEIMHIU
-	lenition	ghníomhaireacht → gníomhaireacht	an	um an gníomhaireacht reachtúil	um an ghníomhaireacht reachtúil	1	1.7.3	16	6	flagged:CLAOCHLU
+	lenition	ghníomhaireacht → gníomhaireacht	an	um an gníomhaireacht reachtúil	um an ghníomhaireacht reachtúil	1	1.7.3	16	6	flagged:URU
 	lenition	Ghníomhaireacht → Gníomhaireacht	An	An Gníomhaireacht um Thacaíocht Teaghlaigh	An Ghníomhaireacht um Thacaíocht Teaghlaigh	1	1.1.3	1	3	flagged:SEIMHIU
 	lenition	ghrian → grian	an	Bhí an grian ag baint na súl asam	Bhí an ghrian ag baint na súl asam	1	1.1.1	1	7	flagged:SEIMHIU
 	lenition	ghrian → grian	an	Is gile an grian ná an ghealach agus ná na pláinéid.	Is gile an ghrian ná an ghealach agus ná na pláinéid.	7	7.1.1	115	11	flagged:SEIMHIU
@@ -2775,7 +2775,7 @@ wrong	h-	hard → ard	chomh	Bhí an crann crónghiúise chomh ard le foirgneamh 
 	lenition	mhúinteora → múinteora	an	An é leabhar an múinteora é?	An é leabhar an mhúinteora é?	3	3.1.2	38	16	flagged:SEIMHIU
 	lenition	mhúinteora → múinteora	an	Tá na páistí i rang an múinteora bheacht i mbliana.	Tá na páistí i rang an mhúinteora bheacht i mbliana.	4	4.4.1	60	23	flagged:SEIMHIU
 	lenition	Phacastáin → Pacastáin	an	an Pacastáin	an Phacastáin	1	1.1.5(i)	3	3	flagged:SEIMHIU
-	lenition	pháirc → páirc	an	as an páirc chéanna	as an pháirc chéanna	1	1.7.3	16	6	flagged:CLAOCHLU
+	lenition	pháirc → páirc	an	as an páirc chéanna	as an pháirc chéanna	1	1.7.3	16	6	flagged:URU
 	lenition	pháirc → páirc	an	An bhfeiceann tú an páirc úd thall?	An bhfeiceann tú an pháirc úd thall?	4	4.10	67	20	flagged:SEIMHIU
 	lenition	pháirc → páirc	an	Chuaigh siad go dtí an páirc pheile.	Chuaigh siad go dtí an pháirc pheile.	10	10.2.7	175	23	flagged:SEIMHIU
 	lenition	pháirc → páirc	an	Sin í an páirc a dteastaíonn uainn fál a thógáil idir í agus an bóthar.	Sin í an pháirc a dteastaíonn uainn fál a thógáil idir í agus an bóthar.	11	11.3.1(e)	207	9	flagged:SEIMHIU
@@ -3563,8 +3563,8 @@ wrong	h-	hard → ard	chomh	Bhí an crann crónghiúise chomh ard le foirgneamh 
 	lenition	Mhuire → Muire	faoi	Tá leabhar faoi Muire, Máthair Dé, scríofa aige.	Tá leabhar faoi Mhuire, Máthair Dé, scríofa aige.	10	10.2.10	181	16	-
 	lenition	bhfilíocht → bfilíocht	faoin	An rud is deacra faoin bfilíocht, a léamh mar is cóir.	An rud is deacra faoin bhfilíocht, a léamh mar is cóir.	4	4.8.1	66	23	flagged:DROCHMHOIRF
 	lenition	bhfógra → bfógra	faoin	faoin bfógra práinneach	faoin bhfógra práinneach	1	1.4.1	8	6	flagged:DROCHMHOIRF
-	lenition	fhógra → fógra	faoin	faoin fógra phráinneach	faoin fhógra phráinneach	1	1.7.3	16	6	flagged:CLAOCHLU
-	lenition	ghrian → grian	faoin	faoin grian bhreá	faoin ghrian bhreá	1	1.7.3	16	6	flagged:CLAOCHLU
+	lenition	fhógra → fógra	faoin	faoin fógra phráinneach	faoin fhógra phráinneach	1	1.7.3	16	6	flagged:URU
+	lenition	ghrian → grian	faoin	faoin grian bhreá	faoin ghrian bhreá	1	1.7.3	16	6	flagged:URU
 	lenition	bhfuil → bfuil	faoina	Cuir ríomhphost chugam faoina bfuil socraithe agat.	Cuir ríomhphost chugam faoina bhfuil socraithe agat.	8	8.3.8	137	30	flagged:MICHEART
 	lenition	mhac → mac	faoina	Labhair sé faoina mac.	Labhair sé faoina mhac.	8	8.3.8	136	18	-
 	lenition	chomhaltaí → comhaltaí	faoinar	Liostaíodh na coinníollacha faoinar comhaltaí iad na daoine sin.	Liostaíodh na coinníollacha faoinar chomhaltaí iad na daoine sin.	7	7.3.2	127	36	-
@@ -3953,28 +3953,28 @@ wrong	h-	hard → ard	chomh	Bhí an crann crónghiúise chomh ard le foirgneamh 
 	lenition	bhforálacha → bforálacha	na	éifeacht na bforálacha forlíontacha	éifeacht na bhforálacha forlíontacha	4	4.2.5	58	12	flagged:DROCHMHOIRF
 	lenition	bhfuinneog → bfuinneog	na	leaca na bfuinneog	leaca na bhfuinneog	1	1.6.3	15	9	flagged:DROCHMHOIRF
 	lenition	bhfuinneog → bfuinneog	na	méid na bfuinneog cearnach	méid na bhfuinneog cearnach	4	4.2.5	58	8	flagged:DROCHMHOIRF
-	lenition	chéad → céad	na	tús na céad seachtaine	tús na chéad seachtaine	1	1.1.1	1	7	flagged:CLAOCHLU
-	lenition	chéad → céad	na	buiséad na céad dánlainne nua-aoisí	buiséad na chéad dánlainne nua-aoisí	9	9.8	169	11	flagged:CLAOCHLU
-	lenition	chéad → céad	na	clann na céad mhná	clann na chéad mhná	9	9.5.4	162	9	flagged:CLAOCHLU
-	lenition	chéad → céad	na	deireadh na céad tuarascála cuimsithí	deireadh na chéad tuarascála cuimsithí	9	9.5.5	163	12	flagged:CLAOCHLU
-	lenition	chéad → céad	na	eachtraí na céad taiscéalaithe	eachtraí na chéad taiscéalaithe	9	9.5.4	162	12	flagged:CLAOCHLU
-	lenition	chéad → céad	na	eachtraí na céad taiscéalaithe cáiliúla	eachtraí na chéad taiscéalaithe cáiliúla	9	9.5.5	163	12	flagged:CLAOCHLU
-	lenition	chéad → céad	na	lucht na céad bhliana	lucht na chéad bhliana	9	9.5.1	160	9	flagged:CLAOCHLU
-	lenition	chéad → céad	na	mac na céad mhná	mac na chéad mhná	9	9.5.1	160	7	flagged:CLAOCHLU
-	lenition	chéad → céad	na	na céad bhlianta	na chéad bhlianta	9	9.5.1	160	3	flagged:CLAOCHLU
-	lenition	chéad → céad	na	na céad chaibidlí	na chéad chaibidlí	9	9.5.1	160	3	flagged:CLAOCHLU
-	lenition	chéad → céad	na	na céad cheithre bliana	na chéad cheithre bliana	9	9.5.4	162	3	flagged:CLAOCHLU
-	lenition	chéad → céad	na	na céad cheithre charr mhóra	na chéad cheithre charr mhóra	9	9.8	169	3	flagged:CLAOCHLU
-	lenition	chéad → céad	na	na céad cheithre ghloine	na chéad cheithre ghloine	9	9.5.1	160	3	flagged:CLAOCHLU
-	lenition	chéad → céad	na	na céad chúig charr	na chéad chúig charr	9	9.5.4	162	3	flagged:CLAOCHLU
-	lenition	chéad → céad	na	na céad daoine	na chéad daoine	9	9.5.1	160	3	flagged:CLAOCHLU
-	lenition	chéad → céad	na	na céad rialacha	na chéad rialacha	9	9.5.1	160	3	flagged:CLAOCHLU
-	lenition	chéad → céad	na	na céad scoláirí maithe	na chéad scoláirí maithe	9	9.5.5	163	3	flagged:CLAOCHLU
-	lenition	chéad → céad	na	na céad taiscéalaithe	na chéad taiscéalaithe	9	9.5.4	162	3	flagged:CLAOCHLU
-	lenition	chéad → céad	na	plátaí clárúcháin na céad chúig charr	plátaí clárúcháin na chéad chúig charr	9	9.5.4	162	21	flagged:CLAOCHLU
-	lenition	chéad → céad	na	tús na céad chaibidle	tús na chéad chaibidle	9	9.5.4	163	7	flagged:CLAOCHLU
-	lenition	chéad → céad	na	tús na céad cheithre bliana	tús na chéad cheithre bliana	9	9.5.4	162	7	flagged:CLAOCHLU
-	lenition	chéad → céad	na	na céad chéimeanna	na chéad chéimeanna	10	10.3.2	184	3	flagged:CLAOCHLU
+	lenition	chéad → céad	na	tús na céad seachtaine	tús na chéad seachtaine	1	1.1.1	1	7	flagged:SEIMHIU
+	lenition	chéad → céad	na	buiséad na céad dánlainne nua-aoisí	buiséad na chéad dánlainne nua-aoisí	9	9.8	169	11	flagged:SEIMHIU
+	lenition	chéad → céad	na	clann na céad mhná	clann na chéad mhná	9	9.5.4	162	9	flagged:SEIMHIU
+	lenition	chéad → céad	na	deireadh na céad tuarascála cuimsithí	deireadh na chéad tuarascála cuimsithí	9	9.5.5	163	12	flagged:SEIMHIU
+	lenition	chéad → céad	na	eachtraí na céad taiscéalaithe	eachtraí na chéad taiscéalaithe	9	9.5.4	162	12	flagged:SEIMHIU
+	lenition	chéad → céad	na	eachtraí na céad taiscéalaithe cáiliúla	eachtraí na chéad taiscéalaithe cáiliúla	9	9.5.5	163	12	flagged:SEIMHIU
+	lenition	chéad → céad	na	lucht na céad bhliana	lucht na chéad bhliana	9	9.5.1	160	9	flagged:SEIMHIU
+	lenition	chéad → céad	na	mac na céad mhná	mac na chéad mhná	9	9.5.1	160	7	flagged:SEIMHIU
+	lenition	chéad → céad	na	na céad bhlianta	na chéad bhlianta	9	9.5.1	160	3	flagged:SEIMHIU
+	lenition	chéad → céad	na	na céad chaibidlí	na chéad chaibidlí	9	9.5.1	160	3	flagged:SEIMHIU
+	lenition	chéad → céad	na	na céad cheithre bliana	na chéad cheithre bliana	9	9.5.4	162	3	flagged:SEIMHIU
+	lenition	chéad → céad	na	na céad cheithre charr mhóra	na chéad cheithre charr mhóra	9	9.8	169	3	flagged:SEIMHIU
+	lenition	chéad → céad	na	na céad cheithre ghloine	na chéad cheithre ghloine	9	9.5.1	160	3	flagged:SEIMHIU
+	lenition	chéad → céad	na	na céad chúig charr	na chéad chúig charr	9	9.5.4	162	3	flagged:SEIMHIU
+	lenition	chéad → céad	na	na céad daoine	na chéad daoine	9	9.5.1	160	3	flagged:SEIMHIU
+	lenition	chéad → céad	na	na céad rialacha	na chéad rialacha	9	9.5.1	160	3	flagged:SEIMHIU
+	lenition	chéad → céad	na	na céad scoláirí maithe	na chéad scoláirí maithe	9	9.5.5	163	3	flagged:SEIMHIU
+	lenition	chéad → céad	na	na céad taiscéalaithe	na chéad taiscéalaithe	9	9.5.4	162	3	flagged:SEIMHIU
+	lenition	chéad → céad	na	plátaí clárúcháin na céad chúig charr	plátaí clárúcháin na chéad chúig charr	9	9.5.4	162	21	flagged:SEIMHIU
+	lenition	chéad → céad	na	tús na céad chaibidle	tús na chéad chaibidle	9	9.5.4	163	7	flagged:SEIMHIU
+	lenition	chéad → céad	na	tús na céad cheithre bliana	tús na chéad cheithre bliana	9	9.5.4	162	7	flagged:SEIMHIU
+	lenition	chéad → céad	na	na céad chéimeanna	na chéad chéimeanna	10	10.3.2	184	3	flagged:SEIMHIU
 	lenition	bhfaca → bfaca	nach	Sin í an bhean nach bfaca an dochtúir í.	Sin í an bhean nach bhfaca an dochtúir í.	11	11.6.2(a)(iii)	212	20	flagged:DROCHMHOIRF
 	lenition	bhfuair → bfuair	nach	Sin é an múinteoir nach bfuair mé litir uaidh.	Sin é an múinteoir nach bhfuair mé litir uaidh.	11	11.6.2(a)(iii)	212	24	flagged:DROCHMHOIRF
 	lenition	bhfuil → bfuil	nach	Má deir sí nach bfuil suim aici ann, ná bí buartha faoi.	Má deir sí nach bhfuil suim aici ann, ná bí buartha faoi.	10	10.4.1	186	16	flagged:MICHEART
@@ -4177,8 +4177,8 @@ wrong	h-	hard → ard	chomh	Bhí an crann crónghiúise chomh ard le foirgneamh 
 	lenition	bhainisteoir → bainisteoir	oifigí	Tá oifigí bainisteoir an óstáin san fhoirgneamh sin.	Tá oifigí bhainisteoir an óstáin san fhoirgneamh sin.	3	3.3.1	44	10	-
 	lenition	bhán → bán	olann	ar an olann bán	ar an olann bhán	1	1.7.5	18	12	flagged:SEIMHIU
 	lenition	bhfear → bfear	ón	Ceannaím éadaí ón bfear sin.	Ceannaím éadaí ón bhfear sin.	11	11.3.1(c)	206	18	flagged:DROCHMHOIRF
-	lenition	chaisleán → caisleán	ón	ón caisleán fhuar	ón chaisleán fhuar	1	1.7.3	16	3	flagged:CLAOCHLU
-	lenition	chathair → cathair	ón	ón cathair mhór	ón chathair mhór	1	1.7.3	16	3	flagged:CLAOCHLU
+	lenition	chaisleán → caisleán	ón	ón caisleán fhuar	ón chaisleán fhuar	1	1.7.3	16	3	flagged:URU
+	lenition	chathair → cathair	ón	ón cathair mhór	ón chathair mhór	1	1.7.3	16	3	flagged:URU
 	lenition	bhfuair → bfuair	óna	Is é sin an chuideachta óna bfuair mé mo théacsleabhair.	Is é sin an chuideachta óna bhfuair mé mo théacsleabhair.	10	10.8.1	191	28	flagged:DROCHMHOIRF
 	lenition	dhíbeartach → díbeartach	ónar	Chuaigh sé ar ais go dtí an tír ónar díbeartach é.	Chuaigh sé ar ais go dtí an tír ónar dhíbeartach é.	7	7.3.2	127	37	-
 	lenition	shléibhtiúil → sléibhtiúil	Ostair	chuig an Ostair sléibhtiúil	chuig an Ostair shléibhtiúil	1	1.7.5	18	16	flagged:SEIMHIU

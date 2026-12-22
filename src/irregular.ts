@@ -111,7 +111,9 @@ const lenited = (w: string): string => (/^[bcdfgmpt]/.test(w) ? `${w[0]}h${w.sli
  * relative, so both "a ..." and "an ..." are given, separated by a comma.
  */
 export function irregularPhrase(phrase: string, start: boolean): string | null {
-  const [written, verb, extra] = phrase.toLowerCase().split(/\s+/);
+  const [first, verb, extra] = phrase.toLowerCase().split(/\s+/);
+  // ár, inár, lenár (our ...) written for the particle
+  const written = first.replace(/^(|in|len)ár$/, '$1ar');
   if (!verb || extra) return null;
   const particle = INSTEAD[written] ?? written;
   const conditional = /^d'íosf/.test(verb); // d' goes, and the vowel is treated as any other

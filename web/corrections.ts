@@ -392,12 +392,28 @@ const FIXES: Record<string, (w: string) => string | null> = {
 /**
  * The flagged text with the rule applied to its last word, or null if that cannot be worked out.
  * `before` is the text of the line before the flagged words (le before n-íoc); `unit` the last
- * flagged token when the tagger took several words as one (GrammarError.unit).
+ * flagged token when the tagger took several words as one (GrammarError.unit); `article` the article
+ * a NEEDART note asks for and the word it goes before (GrammarError.article).
  */
-export function proposeFix(rule: string, flagged: string, before = '', unit?: string): string | null {
-  // "Definite article required": add the plain article. The rules that look at the result
-  // then sort out the rest (sa, na, the mutation), one click at a time.
-  if (rule === 'NEEDART') return flagged.trim() ? `an ${flagged}` : null;
+export function proposeFix(rule: string, flagged: string, before = '', unit?: string, article?: NoteLike['article']): string | null {
+  // "Definite article required": add the article, an or na, before the noun that lacks it. The rules
+  // that look at the result then sort out the rest (sa, the mutation), one click at a time.
+  if (rule === 'NEEDART') {
+    const word = [...flagged.matchAll(/\S+/g)][article?.at ?? 0];
+    return word ? `${flagged.slice(0, word.index)}${article?.form ?? 'an'} ${flagged.slice(word.index)}` : null;
+  }
+  // The same where the first article is part of the preposition, which is left: i for sa, san and sna,
+  // in before a vowel (sa mhí na Bealtaine -> i mí na Bealtaine); de, do, faoi and ó, which lenite,
+  // keep a lenition that is there (den mhuintir na háite -> de mhuintir na háite).
+  if (rule === 'ONEART') {
+    const m = /^(\s*)(san?|sna|den|don|faoin|ón)(\s+)(\S+)([\s\S]*)$/i.exec(flagged);
+    if (m) {
+      const inside = /^s/i.test(m[2]);
+      const plain = (inside ? unlenite(m[4]) : null) ?? unTPrefix(m[4]) ?? uneclipse(m[4]) ?? unHPrefix(m[4]) ?? m[4];
+      const prep = inside ? matchCase(m[2], isVowel(plain[0]) ? 'in' : 'i') : m[2].slice(0, -1);
+      return m[1] + prep + m[3] + plain + m[5];
+    }
+  }
   // "Unnecessary article": drop the leading "an" and the mutation it caused on the next word.
   if (rule === 'BADART' || rule === 'ONEART') {
     const m = /^(\s*)(an|san)(\s+)(\S+)([\s\S]*)$/i.exec(flagged);
@@ -528,7 +544,7 @@ export function withLastWord(flagged: string, word: string): string | null {
 }
 
 /** What a note needs for its buttons. */
-export interface NoteLike { rule: string; msg: string; suggestions: string[]; fixes?: string[]; range?: { y: number; from: number; to: number }; unit?: string; noFix?: true }
+export interface NoteLike { rule: string; msg: string; suggestions: string[]; fixes?: string[]; range?: { y: number; from: number; to: number }; unit?: string; article?: { form: 'an' | 'na'; at: number }; noFix?: true }
 
 /**
  * The words a note quotes as replacements that are offered as buttons, in order. With `line`
@@ -578,7 +594,7 @@ export function proposals(v: NoteLike, flagged: string, before = ''): string[] {
   const out: string[] = [];
   if (v.noFix) return out;
   for (const w of v.fixes ?? []) { const p = withLastWord(flagged, w); if (p !== null) out.push(p); }
-  if (!out.length) { const p = proposeFix(v.rule, flagged, before, v.unit); if (p !== null) out.push(p); }
+  if (!out.length) { const p = proposeFix(v.rule, flagged, before, v.unit, v.article); if (p !== null) out.push(p); }
   return out;
 }
 

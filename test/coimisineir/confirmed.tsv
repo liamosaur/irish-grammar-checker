@@ -7,7 +7,7 @@
 # wrong = the source has that error; unsure = undecided. Column 5, if present, notes a flag
 # not yet fixed. Run by test/gaois.test.ts.
 verdict	rule	source	sentence
-wrong	CLAOCHLU	ELRC-801	Chuir an Roinn tuairisc iomlán ar fáil mar fhreagra ar an ceisteanna a bhí ardaithe ag an imscrúdú, mar aon le cáipéisí tacaíochta, faoi mar a bhí iarrtha.
+wrong	URU	ELRC-801	Chuir an Roinn tuairisc iomlán ar fáil mar fhreagra ar an ceisteanna a bhí ardaithe ag an imscrúdú, mar aon le cáipéisí tacaíochta, faoi mar a bhí iarrtha.
 wrong	BACHOIR	ELRC-780	Tá an 'pacáiste foghlaim ghníomhaíochta' seo dátheangach go hiomlán agus áirítear ann leabhar don mhúinteoir, póstaeir, CD Rom, DVD de ghearrthóga físe agus an acmhainní ar líne seo.
 wrong	NISEIMHIU	ELRC-784	Ón nGaeltacht a tháinig 26% de na gearáin agus tháinig na 74% eile ó cheantair lasmuigh den Ghaeltacht, ardú bheag ó anuraidh.
 wrong	NISEIMHIU	ELRC-801	Mar phrionsabal ginearálta ní ghéillim don argóint nach féidir córais teicneolaíochta a chur ar fáil go chomhuaineach sa dá theanga oifigiúla.

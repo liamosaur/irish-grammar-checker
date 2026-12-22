@@ -32,6 +32,8 @@ export interface ErrorView {
   arg?: string;
   /** The last flagged token when it is several words (see GrammarError). */
   unit?: string;
+  /** The missing article and where it goes (see GrammarError). */
+  article?: { form: 'an' | 'na'; at: number };
   /** The note names the standard word but not the form to put in the text: no fix offered. */
   noFix?: true;
 }
@@ -90,6 +92,7 @@ export function analyse(text: string, errors: CheckedError[]): { views: ErrorVie
       ...(e.reason ? { reason: e.reason } : {}),
       ...(argOf(e) !== undefined ? { arg: argOf(e) } : {}),
       ...(e.unit ? { unit: e.unit } : {}),
+      ...(e.article ? { article: e.article } : {}),
       ...(e.noFix ? { noFix: true as const } : {}),
     });
     if (!aligned) return;

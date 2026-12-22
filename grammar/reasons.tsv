@@ -35,7 +35,10 @@ le-h	reviewed	10.11.3, 10.12.1, 10.13.3	In /\0/, /\3/ follows the preposition /l
 i-eclipsis	unreviewed	10.6.4(a)	The preposition /i/ eclipses the word after it: /i mbaile/, /i bpáirc/. Before a vowel it is written /in/: /in Éirinn/.	
 in-before-consonant	unreviewed	10.6.4(a)	Before a consonant the preposition is /i/, with eclipsis (/i mbaile/). /in/ is written before a vowel, and before /bhur/, /dhá/ and /go leor/, titles, abbreviations, foreign place names that have not been Gaelicised, and years in figures: /in dhá áit/, /in Birmingham/, /in 1998/.	
 aon-lenition	unreviewed	10.2.3(c), 10.2.4(a)	/aon/, and /céad/ meaning "first", lenite the noun after them unless it begins with d, t or s: /aon bhia/, /an chéad bhróg/, but /aon duine/, /an chéad teach/.	
+cead-first	unreviewed	9.5.1(b)	After the article, /céad/ meaning "first" is lenited: /an chéad leabhar/. It is not lenited when it means "hundred".	
+cead-first-plural	unreviewed	9.5.1(b)	After the article, /céad/ meaning "first" is lenited: /na chéad rialacha/, /na chéad chaibidlí/.	
 poss-plural-eclipsis	unreviewed	10.6.2	The possessives /ár/, /bhur/ and /a/ meaning "their" eclipse the noun after them: /ár n-athair/, /bhur bpáistí/.	
+poss-for-particle	unreviewed	10.4.2, 10.6.2	/ár/, /inár/ and /lenár/ mean "our", "in our" and "with our", and come before a noun (/ár n-athair/). The particles that come before a verb have no fada: /ar/, /inar/ and /lenar/ in the past tense (/Sin í an bhean ar phóg Gearóid í/), and /a/ or /an/, /ina/ and /lena/ in the other tenses.	
 noun-eclipsis	unreviewed	10.6	A noun is eclipsed only in certain places: after /i/; after /ár/, /bhur/ and /a/ ("their"); after the numbers /seacht/ to /deich/; after the article in the genitive plural; and after the article and some prepositions in the dative (/ar an gcapall/).	
 adj-fem	unreviewed	10.3.1(a)	An adjective after a feminine singular noun (nominative or dative) is lenited: /bean mhór/, /feoil bhlasta/.	
 adj-masc-gen	unreviewed	10.3.1(b)	An adjective after a masculine noun in the genitive singular is lenited: /mac fir mhóir/, /úinéir an chapaill ghlais/.	
@@ -61,11 +64,15 @@ uair-direct	unreviewed	11.2.1(d)	The direct relative /a/ always follows /nuair/ 
 relative-ar-pronoun	unreviewed	11.2.1, 11.3.1	The direct relative /a/ is used when the noun is the subject or object of the verb: /Sin é an fear a shocróidh an cluiche/. The indirect relative /ar/ needs a pronoun in the clause that refers back to the noun: /Sin í an bhean ar phóg Gearóid í/; after a noun of time or manner it needs none: /An cuimhin leat an lá ar thit an crann?/	
 number-eclipsis	unreviewed	10.6.3	/seacht/, /ocht/, /naoi/ and /deich/ eclipse the noun after them: /seacht ndícheall/, /ocht gcinn/, /naoi mbliana/, /deich n-eachtra/.	
 number-lenition	reviewed	10.2.4(b), 10.2.4(c), 9.3.2	In /\0/, the noun follows /dhá/, /trí/, /ceithre/, /cúig/ or /sé/, which lenite the singular noun after them: /dhá chrann/, /trí bhád/, /ceithre bhó/. CO17 9.3.2 lists the nouns with a special form after numbers, which are not lenited: /trí seachtaine/, /ceithre cinn déag/.	
+dhareag	unreviewed	9.4.2, 10.3.3	/Dáréag/ "twelve people" is lenited: /bhí dháréag i láthair/. The exceptions are after /an/, /aon/ and /céad/: /bhí an dáréag ann/.	
+dareag-article	unreviewed	9.4.2	/Dáréag/ is not lenited after the article, /aon/ or /céad/: /an dáréag/, /gach aon dáréag/, /an chéad dáréag/.	
 singular-after-number	reviewed	9.3.1(h), 9.3.1(i), 9.3.2	In /\0/, /\3/ is plural, but a noun after a number is singular: /trí bhád/, /seacht gcnámh/. CO17 9.3.2 lists the nouns with a special form after numbers, such as /trí seachtaine/.	
 vn-a-lenition	unreviewed	10.2.5(a)	/a/ before a verbal noun (it stands for /do/) lenites it: /obair a dhéanamh/.	
 art-masc-gen	unreviewed	10.2.1(b)	After the article /an/, a masculine noun in the genitive singular is lenited unless it begins with d, t or s: /mac an fhir/, /geata an choláiste/.	
 copula-lenition	unreviewed	10.2.13, 10.3.6	The past and conditional forms of the copula (/ba/, /níor/, /ar/, /nár/, /gur/, /dá mba/ ...) lenite the noun or adjective after them: /Ba dhuine mór é/, /Ba dheas uait é/, /Ar mhaith leat é?/	
-dative-article	unreviewed	1.4, 1.7, 10.6.1(a)	After a preposition and the article, a noun in the dative singular is eclipsed (/ar an gcapall/) or, in Córas an tSéimhithe, lenited (/ar an chapall/).	
+dative-article	unreviewed	1.4, 1.7, 10.6.1(a)	After a preposition and /an/, a noun is usually eclipsed (/ar an gcapall/) or, in /Córas an tSéimhithe/, lenited (/ar an chapall/). With /den/, /don/ and /sa/, it is lenited.	
+faoin-article	unreviewed	1.3.4, 1.4.1, 1.7	/Faoin/ is /faoi/ and /an/ joined. The noun after a preposition and /an/ is usually eclipsed (/faoin bhfógra/) or, in /Córas an tSéimhithe/, lenited (/faoin fhógra/).	
+on-article	unreviewed	1.3.4, 1.4.1, 1.7	/Ón/ is /ó/ and /an/ joined. The noun after a preposition and /an/ is usually eclipsed (/ón gcaisleán/) or, in /Córas an tSéimhithe/, lenited (/ón chaisleán/).	
 vocative	unreviewed	10.2.2	The vocative particle /a/ lenites the noun: /a dhuine chóir/, /a chairde na páirte/. If /a/ here means "her", the noun is not lenited, so check which it is.	
 possessive-lenition	unreviewed	10.2.3(a)	The possessives /mo/, /do/ and /a/ meaning "his" lenite the noun after them: /mo mhac/, /do theach/, /a pheann/.	
 deag-lenition	unreviewed	10.3.4	/déag/ is lenited after a singular noun ending in a vowel, and after /dó/: /trí bhó dhéag/, /cúig lá dhéag/, /a dó dhéag/.	

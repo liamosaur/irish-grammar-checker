@@ -87,7 +87,7 @@ cp <tmp>/rules/aonchiall.json <tmp>/rules/rialacha.json data/legacy-0.70/rules/
   except for spelling suggestions; for those, see `perl-wsl.sh`.
 - `make-golden.ts`, `make-golden-spelling.ts`: record new Perl output as test fixtures.
 - `drift.mjs`: agreement with the expected output in upstream `ga/triail.xml`
-  (currently 451 of 479 sentences identical). Some differences are intended (*an-scanradh*, a regular prefix formation, is not reported): the
+  (currently 447 of 479 sentences identical). Some differences are intended (*an-scanradh*, a regular prefix formation, is not reported): the
   rules in `grammar/` follow *An Caighdeán Oifigiúil* where upstream does not
   (e.g. *Ní hamháin*, *in 1982*, *mórsheisear iníonacha*, *chuig an banaltra*, *leis an farraige*, *thar an cuid*
   (the dative rule, not the nominative feminine one), *ar fail* (*fáil*, not lenition), *sular chuaigh* (irregular verbs: the message gives particle and verb together, *sula ndeachaigh*), and *ag an tsiopa*, the
@@ -109,6 +109,16 @@ cp <tmp>/rules/aonchiall.json <tmp>/rules/rialacha.json data/legacy-0.70/rules/
   down. The later steps follow the checker's own fixes, so a rechanged fix is a lead to read,
   not a verdict; and a wrong word the checker accepts counts as ok. `--out fixes.tsv` writes
   every fix with its later steps.
+- `fix-cycles.ts`: finds one-click fixes that go round in a circle (*poiblí* -> *phoiblí* ->
+  *poiblí*) or never end (a fix that keeps adding *an*). It follows every button, not only the
+  first, over the same sentences and the phrases of `phrases.ts`; about a minute for
+  everything, `--sets phrases` or `--sets book,variants` for less. In a loop some rule or fix is
+  wrong whichever form is right, so it needs no verdict on the sentence; no loops does not mean the
+  fixes are right. Loops not fixed yet are in `test/fix-cycles.known.tsv`. `test/fix-cycles.test.ts`
+  fails on a new one, and on one that is gone but still listed; `--accept` rewrites the list.
+- `phrases.ts`: the phrases for `fix-cycles.ts`: small words before nouns and verbs of every initial
+  and mutation, and nouns before adjectives, put together from the word list. Most are
+  ungrammatical; they are never to be used as examples of correct or incorrect Irish.
 
 ## Performance
 

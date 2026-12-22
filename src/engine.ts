@@ -245,7 +245,8 @@ export class Gramadoir {
     // cineál: cineáil, cineálacha. Not when another noun's genitive is spelt the same and has no
     // plural, or the same plural (fear: fir, fir).
     const maybePlural = new Set<string>();
-    for (const row of data.nouns ?? []) {
+    this.nouns = data.nouns ?? [];
+    for (const row of this.nouns) {
       const [, gsg = '', npl = ''] = row.split('|');
       const gs = gsg.split(',').filter(Boolean).map((w) => w.toLowerCase());
       const pl = npl.split(',').filter(Boolean).map((w) => w.toLowerCase());
@@ -1004,6 +1005,28 @@ export class Gramadoir {
     return all.length > 0 && all.every((t) => t.startsWith('<N pl="n" gnt="n"'));
   }
 
+  /** BuNaMo's nouns (GramadoirData.nouns). */
+  private nouns: string[];
+  /** The word is the genitive of a noun spelt differently (tí: teach). Looked up only when asked: rare. */
+  private otherGenitive(w: string): boolean {
+    return this.nouns.some((row) => {
+      if (!row.includes(`|${w}`) && !row.includes(`,${w}`)) return false;
+      const [nsg, gsg] = row.split('|').map((f) => f.split(','));
+      return gsg.includes(w) && !nsg.includes(w);
+    });
+  }
+  /**
+   * The noun may be nominative after this article: an + singular (a masculine one unlenited), na +
+   * plural (not eclipsed). A masculine form that is another noun's genitive is taken as that (an tí:
+   * of teach, not the rare noun tí).
+   */
+  private nominativeAfter(article: string, noun: string): boolean {
+    const tags = this.tagOneWordClean(noun);
+    if (/^na$/i.test(article)) return /<N pl="y" gnt="n"/.test(tags) && !/^(mb|gc|nd|ng|bhf|bp|dt|n-)/i.test(noun);
+    if (/<N pl="n" gnt="n" gnd="f"/.test(tags)) return true;
+    return /<N pl="n" gnt="n" gnd="m"/.test(tags) && !/^[bcdfgmpst]h/i.test(noun) && !this.otherGenitive(noun);
+  }
+
   grammaticalErrors(textIn: string): GrammarError[] {
     const text = toLatin1(textIn);
     const pristine = tidyInput(text);
@@ -1036,6 +1059,7 @@ export class Gramadoir {
         // The marked words' last token, when the tagger took several words as one (i Baile Átha
         // Cliath: the eclipsis goes on Baile, the unit's first word).
         const unit = /([^<>]+)<\/[A-Z]>\s*$/.exec(errorregex)?.[1];
+        const article = /^<E msg="NEEDART"/.test(thiserror) ? missingArticle(errorregex) : undefined;
         prefix = regexify(prefix);
         errorregex = regexify(errorregex);
         errorregex = errorregex.replace(/\[\^[^\]]+\]\*$/, '');
@@ -1170,6 +1194,12 @@ export class Gramadoir {
           // the message names the noun (/athrú/ possibly should be in the genitive)
           if (!msgm[1].includes('{')) msgm[1] += `{${last}}`;
         }
+        // ONEART after sa, den, sna ...: not where the second noun may be nominative, and so begin a phrase of
+        // its own (Áireofar sa fhreagra an léiriú is fearr).
+        if (msgm[1] === 'ONEART' && /^(san?|sna|den|don|faoin|ón)\s/i.test(errortext)) {
+          const [art, noun] = errortext.trim().split(/\s+/).slice(-2);
+          if (this.nominativeAfter(art, noun)) continue;
+        }
         // WEAKPREFIXT (grammar/rialacha-ga.in): a noun that is also a genitive singular of the same
         // form (an Eolaire) is correct as the genitive, which takes no t-. (A genitive plural of the
         // same form, as in ospidéal, does not count: after the singular article it is singular.)
@@ -1220,6 +1250,7 @@ export class Gramadoir {
           ...(sugg ? { suggestions: sugg[1].split(', ') } : fada.length ? { suggestions: fada } : {}),
           ...(msgm[2] ? { reason: msgm[2] } : {}),
           ...(unit && / /.test(unit.trim()) ? { unit: stripEntities(unit.trim()) } : {}),
+          ...(article ? { article } : {}),
           ...(msgm[3] ? { noFix: true as const } : {}),
         });
       }
@@ -1229,6 +1260,21 @@ export class Gramadoir {
 }
 
 // ---------------------------------------------------------------- helpers
+
+/**
+ * The article missing from words marked NEEDART, from their tags. It goes with the last noun, which
+ * is the one that lacks it where two are marked (mí Bealtaine -> mí na Bealtaine, Contae Cláir ->
+ * Contae an Cláir), and before the first word otherwise. It is na before a plural or a feminine
+ * genitive (muintir na Fraince), else an.
+ */
+function missingArticle(marked: string): { form: 'an' | 'na'; at: number } {
+  const tokens = [...marked.matchAll(/<([A-Z])([^>]*)>([^<]+)<\/\1>/g)];
+  const nouns = tokens.filter((t) => t[1] === 'N');
+  const noun = nouns[nouns.length - 1];
+  const na = !!noun && (/pl="y"/.test(noun[2]) || /gnt="y"/.test(noun[2]) && /gnd="f"/.test(noun[2]));
+  const before = nouns.length > 1 ? tokens.slice(0, tokens.indexOf(noun)) : [];
+  return { form: na ? 'na' : 'an', at: before.reduce((n, t) => n + t[3].trim().split(/\s+/).length, 0) };
+}
 
 /**
  * A word in lower case and the forms it may have without an initial mutation: lenition (chineáil),

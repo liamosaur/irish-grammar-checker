@@ -651,6 +651,10 @@ n[Dd]eire:IONADAI{ndeireadh}
 # adjective (slán, cabhrach), so this is the adjective rule's counterpart of
 # the exception for a genitive noun after ag further on.
   <S>[Aa]g</S> <E><NFCS>NONCOMPOUND</NFCS> <A pl="n" gnt="n">UNLENITED</A></E>:OK
+# after a plural noun, a feminine noun ending in a vowel may be its genitive, which is spelt like the
+# nominative (laethanta saoire poiblí, seirbhísí sláinte poiblí). The adjective is not lenited then,
+# whether it goes with the plural or with the genitive (focloir.ie: lá saoire poiblí, but saoire phoiblí).
+  <NCP>ANYTHING</NCP> <E><NFCS>ANYTHING[aeiouáéíóú]</NFCS> <A pl="n" gnt="n">UNLENITED</A></E>:OK
 # CO17 9.5.4(b): an ordinal before a noun goes with that noun, not with the
 # feminine noun before it (eagraíocht tríú tír; oideachas tríú leibhéal).
   <E><NFCS>NONCOMPOUND</NFCS> <A pl="n" gnt="n">([Dd]ara|ORDINALADJ)</A></E> <N>ANYTHING</N>:OK
@@ -999,6 +1003,29 @@ DECADE <NP>ANYTHING</NP>:UATHA @singular-after-number
 # (src/irregular.ts). Before the rules on the particle, lenition and eclipsis, which would each
 # report a part. First the particles that take the dependent form, with an independent one;
 # then the particles of the regular past, which these verbs do not take.
+# ár, inár, lenár (our, in our, with our) written for ar, inar, lenar before a verb (i gcás inár chuir an
+# ghníomhaireacht). Only a form that cannot be a noun after the possessive: a lenited past, the autonomous
+# past, a personal ending, or another tense. An eclipsed or unmutated stem may be a noun the word list
+# has only as a verb (ár gcart). Not ár after a preposition (ar ár gcuid). ina, lena and a or an outside
+# the past (CO17 10.4.2, 10.8.1(a)); irregular verbs take particle and verb together.
+<D>([Áá]r|[Ii]nár|[Ll]enár)</D> <V>IRREGANY</V>:IRREGFORM @verb-irregular
+  <S>ANYTHING</S> <E><D>[Áá]r</D> <V>ANYTHING</V></E>:OK
+<D>[Áá]r</D> <V p="y" t="caite">LENITED</V>:BACHOIR{ar} @poss-for-particle
+  <S>ANYTHING</S> <E><D>[Áá]r</D> <V>ANYTHING</V></E>:OK
+<D>[Áá]r</D> <V p="y" t="caite">(dtug|dtáinig|ANYTHING(mar|dar))</V>:BACHOIR{ar} @poss-for-particle
+  <S>ANYTHING</S> <E><D>[Áá]r</D> <V>ANYTHING</V></E>:OK
+<D>[Áá]r</D> <V p="n" t="caite">ANYTHING</V>:BACHOIR{ar} @poss-for-particle
+  <S>ANYTHING</S> <E><D>[Áá]r</D> <V>ANYTHING</V></E>:OK
+<D>[Áá]r</D> <V p="." t="(láith|fáist|coinn|gnáth)">ANYTHING</V>:BACHOIR{a, an} @poss-for-particle
+  <S>ANYTHING</S> <E><D>[Áá]r</D> <V>ANYTHING</V></E>:OK
+<D>[Ii]nár</D> <V p="y" t="caite">LENITED</V>:BACHOIR{inar} @poss-for-particle
+<D>[Ii]nár</D> <V p="y" t="caite">(dtug|dtáinig|ANYTHING(mar|dar))</V>:BACHOIR{inar} @poss-for-particle
+<D>[Ii]nár</D> <V p="n" t="caite">ANYTHING</V>:BACHOIR{inar} @poss-for-particle
+<D>[Ii]nár</D> <V p="." t="(láith|fáist|coinn|gnáth)">ANYTHING</V>:BACHOIR{ina} @poss-for-particle
+<D>[Ll]enár</D> <V p="y" t="caite">LENITED</V>:BACHOIR{lenar} @poss-for-particle
+<D>[Ll]enár</D> <V p="y" t="caite">(dtug|dtáinig|ANYTHING(mar|dar))</V>:BACHOIR{lenar} @poss-for-particle
+<D>[Ll]enár</D> <V p="n" t="caite">ANYTHING</V>:BACHOIR{lenar} @poss-for-particle
+<D>[Ll]enár</D> <V p="." t="(láith|fáist|coinn|gnáth)">ANYTHING</V>:BACHOIR{lena} @poss-for-particle
 [Aa]n|[Cc]á|[Dd]á|[Nn]ach|[Nn]í <V>IRREGINDEP</V>:IRREGFORM @verb-irregular
 <C>NONRFORMCONJ</C> <V>IRREGINDEP</V>:IRREGFORM @verb-irregular
 <S>NONRFORMPREP</S> <V>IRREGINDEP</V>:IRREGFORM @verb-irregular
@@ -1097,7 +1124,13 @@ AFTERHEADNOUN [Aa]r <VPAST>LENITED</VPAST> <T>[Aa]n</T> <NCS>ANYTHING</NCS> CLAU
 #. Tá do scrios chomh leathan leis an farraige.
 #. Agus tháinig scéin air roimh an pobal seo ar a líonmhaireacht.
 #. Chuir sé iad ina suí mar a raibh onóir acu thar an cuid eile a fuair cuireadh.
-<S>([Aa][grs]|[Cc]huig|[Dd]ar|[Ff]airis|[Ii]onsar|[Ll]eis|[Rr]oimh|[Tt]har|[Tt]ríd|[Uu]m)</S> <T>an</T> <N>UNMUTATEDBCFGP</N>:CLAOCHLU @dative-article
+# CO17 1.4.1: eclipsis after a simple preposition and the article. céad "first"
+# and "hundred" too (9.5.1(b)(i)); the word list has it as an adjective.
+<S>([Aa][grs]|[Cc]huig|[Dd]ar|[Ff]airis|[Ii]onsar|[Ll]eis|[Rr]oimh|[Tt]har|[Tt]ríd|[Uu]m)</S> <T>an</T> <A pl="n" gnt="n">céad</A>:URU @dative-article
+  <Q>[Cc]é</Q> <E><S>[Ll]eis</S> <T>an</T> <A pl="n" gnt="n">céad</A></E>:OK
+# Cé leis an chéad ...? (whose is the first ...?): the noun is the subject
+<Q>[Cc]é</Q> <S>[Ll]eis</S> <T>an</T> <A pl="n" gnt="n">céad</A>:SEIMHIU @cead-first
+<S>([Aa][grs]|[Cc]huig|[Dd]ar|[Ff]airis|[Ii]onsar|[Ll]eis|[Rr]oimh|[Tt]har|[Tt]ríd|[Uu]m)</S> <T>an</T> <N>UNMUTATEDBCFGP</N>:URU @dative-article
 # Cé leis ...? (whose ...?): the noun is the subject of the copula, not the object of le.
 #. Cé leis an bia seo? (OK)
   <Q>[Cc]é</Q> <E><S>[Ll]eis</S> <T>an</T> <N>UNMUTATEDBCFGP</N></E>:OK
@@ -1291,8 +1324,8 @@ AFTERHEADNOUN <T>[Aa]n</T> <N pl="n" gnt="n" gnd="m">INITIALVOWEL</N> VNLATER:PR
 # <E><S>FUSEDPREP</S> <A pl="n" gnt="n">ANYTHING</A></E> a chlog:OK
 # OD dháréag; other similar delenition rules for "dháréag" are below
 # this is here to be caught before following NICLAOCHLU error
-<T>([Aa]n|[Nn]a)</T> <N>[Dd]háréag</N>:NISEIMHIU
-<S>FUSEDPREP</S> <N>[Dd]háréag</N>:NISEIMHIU
+<T>([Aa]n|[Nn]a)</T> <N>[Dd]háréag</N>:NISEIMHIU @dareag-article
+<S>FUSEDPREP</S> <N>[Dd]háréag</N>:NISEIMHIU @dareag-article
 # CB p.12 #1.abc, p.20 #2a
 #. Ní bhíonn an dhíograis ná an dhúthracht i gceist.
 <T>[Aa]n</T> <N>MUTATEDDST</N>:NICLAOCHLU
@@ -1312,7 +1345,7 @@ AFTERHEADNOUN <T>[Aa]n</T> <N pl="n" gnt="n" gnd="m">INITIALVOWEL</N> VNLATER:PR
 #. Ní bhíonn aon dhá chlár as an chrann chéanna mar a chéile go díreach.
 <A pl="n" gnt="n">[Aa]on</A> <A pl="n" gnt="n">[Dd]há</A>:NISEIMHIU
 # OD dháréag
-<A pl="n" gnt="n">[Aa]on</A> <N>[Dd]háréag</N>:NISEIMHIU
+<A pl="n" gnt="n">[Aa]on</A> <N>[Dd]háréag</N>:NISEIMHIU @dareag-article
 # CB p.13 #3.c, p.76 #8.b
 #. Ní bheidh aon buntáiste againn orthu sin.
 h?[Aa]on <N>UNLENITEDBCFGMP</N>:SEIMHIU @aon-lenition
@@ -1336,6 +1369,9 @@ h?[Aa]on <N>LENITEDDST</N>:NISEIMHIU
 #   next one will be hard; "aos óg" is common exception
 # <N pl="n" gnt="n" gnd="m">aos</N>:IONADAI{aois}
 # clearer messages before ar+eclipsis BACHOIR{ár} rule below
+# before a form that can only be a verb, ar is the particle and the eclipsis is wrong (ar tháinig; CO17 10.4.2)
+[Aa]r <V p="y" t="caite">(dtug|dtáinig|ECLIPSED(mar|dar))</V>:SEIMHIU @verb-after-particle
+[Aa]r <V p="n" t="caite">ECLIPSED</V>:NIURU
 # not "incense"; 124 times in corpus Jan '05
 <S>[Aa]r</S> <N>d?túi?s</N>:CAIGHDEAN{ar dtús}
 <S>[Aa]r</S> <N pl="n" gnt="n" gnd="m">ndó</N>:CAIGHDEAN{ar ndóigh}
@@ -1661,7 +1697,11 @@ INITIALMBAPOST:NIURU
 <T>[Aa]n</T> <N pl="n" gnt="n" gnd="m">[Cc]head</N> <N>ANYTHING</N>:IONADAI{chéad}
 # OD céad^2 + corpus  (lenite in all cases except genitive plural => eclipse)
 #  a pretty common error....
-<T>ANYTHING</T> <A pl="n" gnt="n">céad</A>:CLAOCHLU
+<T>[Nn]a</T> <A pl="n" gnt="n">céad</A>:SEIMHIU @cead-first-plural
+# CO17 9.5.1(b): lenited after the article; after a preposition it is eclipsed
+# instead (the rule at 1.4.1 above).
+<T>[Aa]n</T> <A pl="n" gnt="n">céad</A>:SEIMHIU @cead-first
+  <S>([Aa][grs]|[Cc]huig|[Dd]ar|[Ff]airis|[Ii]onsar|[Ll]eis|[Rr]oimh|[Tt]har|[Tt]ríd|[Uu]m)</S> <E><T>[Aa]n</T> <A pl="n" gnt="n">céad</A></E>:OK
 # CO17 9.5.3: céad the cardinal (a hundred) is not lenited in an ordinal above
 # 100, which follows the counting numbers: an céad is ceathrú feirmeoir; an céad
 # tríocha is aonú capall. Taken to be the cardinal when is or a multiple of ten
@@ -1670,7 +1710,7 @@ INITIALMBAPOST:NIURU
   CLAUSESTART <E><T>[Aa]n</T> <A pl="n" gnt="n">céad</A></E> (is|DECADE):OK
   <[^N]>ANYTHING</[^N]> <E><T>[Aa]n</T> <A pl="n" gnt="n">céad</A></E> (is|DECADE):OK
 # corpus
-<S>[Ss]na</S> <A pl="n" gnt="n">céad</A>:SEIMHIU
+<S>[Ss]na</S> <A pl="n" gnt="n">céad</A>:SEIMHIU @cead-first-plural
 # corpus; version of the "chéad+UNLENITED" rule below, but spelled "céad"
 # when "a" means "her".
 #. D'fhoilsigh sí a céad cnuasach filíochta i 1995.
@@ -1789,7 +1829,7 @@ g?[Cc]h?eathair:INPHRASE{a ceathair, faoi cheathair}
 # ordinal (an dá chéad fiche is trí mhíle, ...). (Without the article, dá chéad
 # is usually do + a + chéad.)
   <T>[Aa]n</T> <A pl="n" gnt="n">[Dd]á</A> <E><A pl="n" gnt="n">[Cc]héad</A> <N>ANYTHING</N></E>:OK
-<A pl="n" gnt="n">[Cc]héad</A> <N>LENITEDDST</N>:NIDARASEIMHIU
+<A pl="n" gnt="n">[Cc]héad</A> <N>LENITEDDST</N>:NIDARASEIMHIU @aon-lenition
 # CO17 10.12.1: chomh puts h before an adjective or adverb that begins with a vowel (chomh hard le
 # haon chapall); the word list tags the adverbs (annamh) as adjectives.
 #. Tá sé chomh iontach le sneachta dearg.
@@ -2249,15 +2289,9 @@ n?[Dd]h?eich <N>ANYTHING</N> <A>UNLENITED</A>:SEIMHIU
 <A pl="n" gnt="n">[Dd]h?á</A> [Uu]ibhe:BACHOIR{ubh}
 <A pl="n" gnt="n">[Dd]h?á</A> h?uaire:BACHOIR{uair}
 <A pl="n" gnt="n">[Dd]h?á</A> h?orlaí:BACHOIR{orlach}
-# CB p.77 #8.d gives dual forms after dhá (dhá bhois, dhá bhróig). CO17 has the
-# singular for these two (do dhá bhos, 8.3.3; mo dhá bhróg, 10.3.3), so they are not
-# reported; the rules below for cluas, cos and lámh are of the same kind.
-# CB p.77 #8.d; no such rule in OD/LGG, in fact "mo dhá chluas" explicitly in OD
-<A pl="n" gnt="n">[Dd]h?á</A> g?[Cc]h?luas:BACHOIR{chluais}
-# CB p.77 #8.d; no such rule in OD/LGG
-<A pl="n" gnt="n">[Dd]h?á</A> g?[Cc]h?os:BACHOIR{chois}
-# CB p.77 #8.d; no such rule in OD/LGG, in fact "do dhá lámh" explicitly in OD
-<A pl="n" gnt="n">[Dd]h?á</A> [Ll]ámh:BACHOIR{láimh}
+# CO17 has the singular after dhá (do dhá bhos, 8.3.3; mo dhá bhróg, 10.3.3). The old dative
+# (dhá láimh, dhá chois) is also accepted, so neither form is reported and the dative is never
+# suggested.
 # OD dhá^1; similar rules for dháréag is above, before "an+leniteddst" error
 #. Is léir nach bhfuil an dhá theanga ar chomhchéim lena chéile.
 <T>[Aa]n</T> <A pl="n" gnt="n">[Dd]há</A>:NISEIMHIU
@@ -2267,10 +2301,10 @@ n?[Dd]h?eich <N>ANYTHING</N> <A>UNLENITED</A>:SEIMHIU
 <A pl="n" gnt="n">[Cc]éad</A> <A pl="n" gnt="n">[Dd]há</A>:NISEIMHIU
 <A pl="n" gnt="n">[Cc]héad</A> <A pl="n" gnt="n">[Dd]há</A>:NIDARASEIMHIU
 # OD dháréag; similar rule for "aon" above among the "aon" rules
-<A pl="n" gnt="n">[Cc]éad</A> <N>[Dd]háréag</N>:NISEIMHIU
+<A pl="n" gnt="n">[Cc]éad</A> <N>[Dd]háréag</N>:NISEIMHIU @dareag-article
 <A pl="n" gnt="n">[Cc]héad</A> <N>[Dd]háréag</N>:NIDARASEIMHIU
 # or SEIMHIU? (not in corpus with "cén" so no exception needed)
-<N>[Dd]áréag</N>:BACHOIR{dháréag}
+<N>[Dd]áréag</N>:BACHOIR{dháréag} @dhareag
   <T>([Aa]n|[Nn]a)</T> <E><N>[Dd]áréag</N></E>:OK
   <S>FUSEDPREP</S> <E><N>[Dd]áréag</N></E>:OK
   <A pl="n" gnt="n">[Aa]on</A> <E><N>[Dd]áréag</N></E>:OK
@@ -2453,7 +2487,9 @@ dhó:IONADAI{dó}
 <S>[Ff]aoin?</S> INITIALBAPOST:BACHOIR{faoinarbh}
 # CB p.12 #1.c.ii (lenition), p.20 #2.a (eclipsis)
 #. Tá dualgas ar an gComhairle sin tabhairt faoin cúram seo.
-<S>[Ff]aoin</S> <N>UNMUTATEDBCFGP</N>:CLAOCHLU
+# CO17 1.4.1: eclipsis, céad too (tagged as an adjective)
+<S>[Ff]aoin</S> <A pl="n" gnt="n">céad</A>:URU @faoin-article
+<S>[Ff]aoin</S> <N>UNMUTATEDBCFGP</N>:URU @faoin-article
 # CB p.17 #9.h  (feminine handled by more general rule)
 <S>[Ff]aoin</S> <NMCS>LENITED</NMCS> <A>UNLENITED</A>:SEIMHIU
   <S>[Ff]aoin</S> <NMCS>LENITED</NMCS> <A>UNBOUNDADJ</A>:OK
@@ -3628,7 +3664,9 @@ h?[Oo]cht <N>ANYTHING</N> <N pl="n" gnt="n">[Dd]h?éag</N> <A>UNLENITED</A>:SEIM
 <S>FUSEDPREP</S> <N pl="n" gnt="n" gnd="m">[OÓ]man</N>:BADART
 # CB p.12 #1.c.ii (lenition), p.20 #2.a (eclipsis)
 #. Bíodh bhur ngrá saor ón cur i gcéill.
-<S>[Óó]n</S> <N>UNMUTATEDBCFGP</N>:CLAOCHLU
+# CO17 1.4.1: eclipsis, céad too (tagged as an adjective)
+<S>[Óó]n</S> <A pl="n" gnt="n">céad</A>:URU @on-article
+<S>[Óó]n</S> <N>UNMUTATEDBCFGP</N>:URU @on-article
 # CB p.17 #9.h  (feminine handled by more general rule)
 <S>[Óó]n</S> <NMCS>LENITED</NMCS> <A>UNLENITED</A>:SEIMHIU
   <S>[Óó]n</S> <NMCS>LENITED</NMCS> <A>UNBOUNDADJ</A>:OK
@@ -4574,7 +4612,7 @@ d?[Tt]h?rí <N>ANYTHING</N> <N pl="n" gnt="n">[Dd]h?éag</N> <A>UNLENITED</A>:SE
 # eclipsis after a preposition + an in the dative (CO17 1.4.1); not gan, which is followed by
 # the nominative (1.3.2: gan an t-uisce)
   <S>([Aa][grs]|[Cc]huig|[Dd][eo]|[Ff]aoi|[Gg]o|[Ll]e|[Óó]|[Ii]n?|[Rr]oimh|[Tt]har|[Tt]ríd?|[Uu]m)</S> <T>[Aa]n</T> <E><NCDS>ECLIPSEDBCFGP</NCDS></E>:OK
-  <S>([Ff]airis|[Ll]eis)</S> <T>[Aa]n</T> <E><NCDS>ECLIPSEDBCFGP</NCDS></E>:OK
+  <S>([Dd]ar|[Ff]airis|[Ii]onsar|[Ll]eis)</S> <T>[Aa]n</T> <E><NCDS>ECLIPSEDBCFGP</NCDS></E>:OK
 #  "san? gcrann/n-eatramh" etc. never gets to this exception, caught earlier
 #. Cruthaíodh an chloch sin go domhain faoin gcrann (OK).
   <S>FUSEDPREP</S> <E><NCDS>ECLIPSEDBCFGP</NCDS></E>:OK
@@ -4601,6 +4639,8 @@ d?[Tt]h?rí <N>ANYTHING</N> <N pl="n" gnt="n">[Dd]h?éag</N> <A>UNLENITED</A>:SE
 # VERBS NOW
 #. An n-ólfaidh tú rud éigin?
 <V>ECLIPSED</V>:NIURU @verb-eclipsis
+# a noun the word list has only as a verb, after a possessive that eclipses (as for nouns, above)
+  <D>ECLIPSINGPOSS</D> <E><V>ECLIPSED</V></E>:OK
   <U>[Cc]ha</U> <E><V>ECLIPSEDDT</V></E>:OK
   <U>([Aa]|[Nn]ach)</U> <E><V>ECLIPSED</V></E>:OK
   <H>[Aa]</H> <E><V>ECLIPSED</V></E>:OK
@@ -5643,6 +5683,10 @@ háirithe:INPHRASE{go háirithe}
 # CB p.8 #4
 #. Ba é an fear an phortaigh a tháinig thart leis na plátaí bia.
 <T>ANYTHING</T> <NC>ANYTHING</NC> <T>ANYTHING</T> <NG>ANYTHING</NG>:ONEART
+# the same where the first article is part of the preposition (sa mhí na Bealtaine)
+<S>(FUSEDPREP|[Ss]na)</S> <NC>ANYTHING</NC> <T>ANYTHING</T> <NG>ANYTHING</NG>:ONEART
+# not after den scoth (excellent), where the genitive depends on the noun before it (cáil den scoth na hÉireann)
+  <E><S>[Dd]en</S> <N>scoth</N> <T>ANYTHING</T> <NG>ANYTHING</NG></E>:OK
 # CB p.8 #4
 #. Tá dhá shiombail ag an bharr gach leathanaigh.
 <T>ANYTHING</T> <NC>ANYTHING</NC> <A pl="n" gnt="n">gach</A> <NG>ANYTHING</NG>:BADART

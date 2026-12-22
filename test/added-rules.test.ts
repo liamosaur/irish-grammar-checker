@@ -124,9 +124,23 @@ const cases: Case[] = [
   { section: '9.5.4(c)', text: 'Bhí an ochtú haois déag ann.', rule: 'PREFIXT', words: 'an ochtú haois', fixed: 'Bhí an t-ochtú haois déag ann.' },
   { section: '9.4.3(b)', text: 'Bhí an ochtar daltaí ann.', rule: 'PREFIXT', words: 'an ochtar', fixed: 'Bhí an t-ochtar daltaí ann.' },
   // ordinals above 100 (9.5.3): céad the cardinal unlenited, but lenited in the genitive; h after míliú
-  { section: '9.5.4(d)', text: 'beithígh an céad is ceathrú feirmeoir', rule: 'CLAOCHLU', words: 'an céad', fixed: null },
+  { section: '9.5.4(d)', text: 'beithígh an céad is ceathrú feirmeoir', rule: 'SEIMHIU', words: 'an céad', fixed: 'beithígh an chéad is ceathrú feirmeoir' },
+  // dáréag is lenited, but not after the article, aon or céad
+  { section: '10.3.3', text: 'Roghnaigh siad dáréag chun bheith páirteach sa chomórtas.', rule: 'BACHOIR', words: 'dáréag', fixed: 'Roghnaigh siad dháréag chun bheith páirteach sa chomórtas.' },
+  { section: '9.4.2', text: 'Bhí an dháréag ann.', rule: 'NISEIMHIU', words: 'an dháréag', fixed: 'Bhí an dáréag ann.' },
+  { section: '9.4.2', text: 'an chéad dháréag', rule: 'NIDARASEIMHIU', words: 'chéad dháréag', fixed: 'an chéad dáréag' },
+  // faoin and ón are faoi and ó with the article
+  { section: '1.4.1', text: 'Labhair mé faoin fear.', rule: 'URU', words: 'faoin fear', fixed: 'Labhair mé faoin bhfear.' },
+  { section: '1.4.1', text: 'Fuair mé é ón fear.', rule: 'URU', words: 'ón fear', fixed: 'Fuair mé é ón bhfear.' },
+  { section: '9.5.1(b)(i)', text: 'Labhair mé faoin céad duine.', rule: 'URU', words: 'faoin céad', fixed: 'Labhair mé faoin gcéad duine.' },
+  { section: '9.5.1(b)(i)', text: 'Fuair mé é ón céad duine.', rule: 'URU', words: 'ón céad', fixed: 'Fuair mé é ón gcéad duine.' },
+  // céad after the article: lenited, or eclipsed after a preposition as any noun is
+  { section: '9.5.1(b)', text: 'Seo iad na céad rialacha.', rule: 'SEIMHIU', words: 'na céad', fixed: 'Seo iad na chéad rialacha.' },
+  { section: '9.5.1(b)', text: 'Ba é sin an céad phictiúr a dhíol sé riamh.', rule: 'SEIMHIU', words: 'an céad', fixed: 'Ba é sin an chéad phictiúr a dhíol sé riamh.' },
+  { section: '9.5.1(b)(i)', text: 'Labhair mé leis an céad duine.', rule: 'URU', words: 'leis an céad', fixed: 'Labhair mé leis an gcéad duine.' },
+  { section: '9.5.1(b)', text: 'Cé leis an céad teach?', rule: 'SEIMHIU', words: 'Cé leis an céad', fixed: 'Cé leis an chéad teach?' },
   { section: '9.5.3', text: 'Seo an míliú eitilt.', rule: 'PREFIXH', words: 'an míliú eitilt', fixed: 'Seo an míliú heitilt.' },
-  { section: '10.2.1', text: 'Bhí an céad fear ann.', rule: 'CLAOCHLU', words: 'an céad', fixed: null },
+  { section: '10.2.1', text: 'Bhí an céad fear ann.', rule: 'SEIMHIU', words: 'an céad', fixed: 'Bhí an chéad fear ann.' },
   { section: '9.2.3', text: 'Tá trí déag litir san fhocal seo.', rule: 'INPHRASE', words: 'trí déag', fixed: null },
   { section: '3.1.2', text: 'Chonaic mé fear sin inné.', rule: 'NEEDART', words: 'fear sin', fixed: 'Chonaic mé an fear sin inné.' },
   { section: '1.1.5(a)', text: 'Tháinig an Ombudsman isteach.', rule: 'PREFIXT', words: 'an Ombudsman', fixed: 'Tháinig an tOmbudsman isteach.' },
@@ -144,7 +158,28 @@ const cases: Case[] = [
   // after gan a noun qualified by an adjective is not lenited; a verbal adjective starting its own phrase does not count
   { section: '1.2', text: 'Bhí sé gan bhia maith.', rule: 'NISEIMHIU', words: 'gan bhia maith', fixed: 'Bhí sé gan bia maith.' },
   // the article with Márta, Bealtaine, Meitheamh, Samhain and Nollaig after mí, and not with the others
-  { section: '1.1.5(f)', text: 'Bhí sé ann i mí Bealtaine.', rule: 'NEEDART', words: 'mí Bealtaine', fixed: null },
+  { section: '1.1.5(f)', text: 'Bhí sé ann i mí Bealtaine.', rule: 'NEEDART', words: 'mí Bealtaine', fixed: 'Bhí sé ann i mí na Bealtaine.' },
+  { section: '1.1.5(f)', text: 'Bhí sé ann i mí Nollag.', rule: 'NEEDART', words: 'mí Nollag', fixed: 'Bhí sé ann i mí na Nollag.' },
+  { section: '1.1.5(f)', text: 'Bhí sé ann i mí Mhárta.', rule: 'NEEDART', words: 'mí Mhárta', fixed: 'Bhí sé ann i mí an Mhárta.' },
+  // the article a feminine genitive or a plural takes is na, and it goes before the noun that lacks it
+  { section: '3.1.4', text: 'Bhí sé i gcathair Gaillimhe.', rule: 'NEEDART', words: 'Gaillimhe', fixed: 'Bhí sé i gcathair na Gaillimhe.' },
+  { section: '3.1.4', text: 'Labhair sé le rialtas Fraince.', rule: 'NEEDART', words: 'Fraince', fixed: 'Labhair sé le rialtas na Fraince.' },
+  { section: '3.1.4', text: 'Bhí sé i gContae Cláir.', rule: 'NEEDART', words: 'gContae Cláir', fixed: 'Bhí sé i gContae an Cláir.' },
+  // one article only: the first may be part of sa or san
+  { section: '1.5.2', text: 'Bhí sé ann sa mhí na Bealtaine.', rule: 'ONEART', words: 'sa mhí na Bealtaine', fixed: 'Bhí sé ann i mí na Bealtaine.' },
+  { section: '1.5.2', text: 'Bhí sé san oifig an rialtais.', rule: 'ONEART', words: 'san oifig an rialtais', fixed: 'Bhí sé in oifig an rialtais.' },
+  // or den, don, faoin, ón or sna; a mutation the preposition itself asks for is a note of its own
+  { section: '1.5.2', text: 'Fuair sé litir ón mhuintir na háite.', rule: 'ONEART', words: 'ón mhuintir na háite', fixed: 'Fuair sé litir ó mhuintir na háite.' },
+  { section: '1.5.2', text: 'Tá sé faoin gcathair na Gaillimhe.', rule: 'ONEART', words: 'faoin gcathair na Gaillimhe', fixed: 'Tá sé faoi cathair na Gaillimhe.' },
+  { section: '1.5.2', text: 'Thug sé don bhean an tí é.', rule: 'ONEART', words: 'don bhean an tí', fixed: 'Thug sé do bhean an tí é.' },
+  { section: '1.5.2', text: 'Bhain sé an glas den doras an tí.', rule: 'ONEART', words: 'den doras an tí', fixed: 'Bhain sé an glas de doras an tí.' },
+  { section: '1.5.2', text: 'Bhí siad sna sráideanna na cathrach.', rule: 'ONEART', words: 'sna sráideanna na cathrach', fixed: 'Bhí siad i sráideanna na cathrach.' },
+  // ár, inár, lenár (our) for the particles ar, inar, lenar before a verb; ar before a verb does not eclipse
+  { section: '10.4.2', text: 'Sin é an teach inár chónaigh sé.', rule: 'BACHOIR', words: 'inár chónaigh', fixed: 'Sin é an teach inar chónaigh sé.' },
+  { section: '10.4.2', text: 'Cén teanga lenár tógadh thú?', rule: 'BACHOIR', words: 'lenár tógadh', fixed: 'Cén teanga lenar tógadh thú?' },
+  { section: '10.4.2', text: 'Sin é an fear ár cheannaigh Seán a charr.', rule: 'BACHOIR', words: 'ár cheannaigh', fixed: 'Sin é an fear ar cheannaigh Seán a charr.' },
+  { section: '10.4.2', text: 'Sin é an teach inár raibh sé.', rule: 'BACHOIR', words: 'inár raibh', fixed: 'Sin é an teach ina raibh sé.' },
+  { section: '10.4.2', text: 'Sin é an fear ar dtug mé an leabhar dó.', rule: 'SEIMHIU', words: 'ar dtug', fixed: 'Sin é an fear ar thug mé an leabhar dó.' },
   { section: '1.1.5(f)', text: 'Bhí sé ann i mí an Deireadh Fómhair.', rule: 'BADART', words: 'mí an Deireadh Fómhair', fixed: null },
   { section: '1.1.5(f)', text: 'Bhí sé ann i mí an Mheán Fómhair.', rule: 'BADART', words: 'mí an Mheán Fómhair', fixed: null },
   // CO17 chapter 1 review: gan + the article takes the nominative, so no eclipsis
@@ -194,7 +229,7 @@ const cases: Case[] = [
   // CO17 chapter 3 review: bí before a noun phrase is the past; the article before the genitive of Alban, Gaillimhe
   { section: '5.1.7', text: 'Bí na fir shlándála ar tí na doirse a dhúnadh.', rule: 'SEIMHIU', words: 'Bí na', fixed: 'Bhí na fir shlándála ar tí na doirse a dhúnadh.' },
   { section: '3.1.4', text: 'Bhuaigh foireann Alban an cluiche.', rule: 'NEEDART', words: 'Alban', fixed: null },
-  { section: '3.1.4', text: 'Tá sé i lár cathair Gaillimhe.', rule: 'NEEDART', words: 'Gaillimhe', fixed: null },
+  { section: '3.1.4', text: 'Tá sé i lár cathair Gaillimhe.', rule: 'NEEDART', words: 'Gaillimhe', fixed: 'Tá sé i lár cathair na Gaillimhe.' },
   // CO17 chapter 4 review
   { section: '4.3.5', text: 'Maidin sách fuar a bí ann.', rule: 'SEIMHIU', words: 'a bí', fixed: 'Maidin sách fuar a bhí ann.' },
   { section: '4.8.1', text: 'Bhí sé ní ba mór ná sin.', rule: 'SEIMHIU', words: 'ní ba mór', fixed: 'Bhí sé ní ba mhór ná sin.' },
@@ -275,7 +310,7 @@ const cases: Case[] = [
   { section: '1.2, 1.7.4', text: 'Tá an tsalann ar an mbord.', rule: 'NITEE', words: 'tsalann', fixed: 'Tá an salann ar an mbord.' },
   { section: '1.2, 1.7.4', text: 'Tá an tSeapánach anseo.', rule: 'NITEE', words: 'tSeapánach', fixed: 'Tá an Seapánach anseo.' },
   // fairis an takes the dative like leis an
-  { section: '1.3.5, 1.4.1', text: 'Rinne sé fairis an fear é.', rule: 'CLAOCHLU', words: 'fairis an fear', fixed: null },
+  { section: '1.3.5, 1.4.1', text: 'Rinne sé fairis an fear é.', rule: 'URU', words: 'fairis an fear', fixed: 'Rinne sé fairis an bhfear é.' },
   // Óman, a country name without the article
   { section: '1.1.5(i)', text: 'Tá sé san Óman.', rule: 'BADART', words: 'san Óman', fixed: 'Tá sé in Óman.' },
   // Oman, which CO17 spells Óman
@@ -426,7 +461,7 @@ const cases: Case[] = [
   { section: '5.1.5', text: 'muna bhfuil sé ann', rule: 'CAIGHDEAN', words: 'muna', fixed: 'mura bhfuil sé ann' },
   // a feminine noun after a preposition and the article takes the dative rule, not the
   // nominative one (leis an bhféile, leis an mbunscoil); the message offers no single fix
-  { section: '1.4', text: 'chomh leathan leis an farraige', rule: 'CLAOCHLU', words: 'leis an farraige', fixed: null },
+  { section: '1.4', text: 'chomh leathan leis an farraige', rule: 'URU', words: 'leis an farraige', fixed: 'chomh leathan leis an bhfarraige' },
   // the object of an autonomous verb is thú (the book's sentence with tú for thú)
   { section: '8.2.2', text: 'An é sin an áit ar rugadh tú?', rule: 'BACHOIR', words: 'rugadh tú', fixed: 'An é sin an áit ar rugadh thú?' },
   // fail for fáil after ar is reported as such, not as a missing lenition (the rule's own example)
@@ -444,7 +479,7 @@ const cases: Case[] = [
   // Sentence Bank and Tatoeba (small learner sets, 2026-12-21): the rules narrowed there still fire
   // on a doubled article and on a dative after a preposition and the article
   { section: '-', text: 'Seo an an bóthar ó dheas.', rule: 'DUBAILTE', words: 'an an', fixed: 'Seo an bóthar ó dheas.' }, // Irish Sentence Bank
-  { section: '10.6.1(a)', text: 'Thit Peter i ngrá leis an cailín.', rule: 'CLAOCHLU', words: 'leis an cailín', fixed: null }, // Tatoeba 3120370
+  { section: '10.6.1(a)', text: 'Thit Peter i ngrá leis an cailín.', rule: 'URU', words: 'leis an cailín', fixed: 'Thit Peter i ngrá leis an gcailín.' }, // Tatoeba 3120370
 ];
 
 // Correct sentences close to what the rules above (and our exceptions) are about,

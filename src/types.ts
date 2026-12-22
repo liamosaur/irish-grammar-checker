@@ -78,6 +78,8 @@ export interface GrammarError {
   reason?: string;
   /** The last of the flagged words when the tagger took several words as one (Baile Átha Cliath). */
   unit?: string;
+  /** NEEDART: the article that is missing, and the flagged word it goes before (0: the first). */
+  article?: { form: 'an' | 'na'; at: number };
   /** The note names the standard word, but not the form to put in the text: it offers no fix. */
   noFix?: true;
 }
