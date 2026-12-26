@@ -138,10 +138,15 @@ const cases: Case[] = [
   { section: '9.5.1(b)', text: 'Seo iad na céad rialacha.', rule: 'SEIMHIU', words: 'na céad', fixed: 'Seo iad na chéad rialacha.' },
   { section: '9.5.1(b)', text: 'Ba é sin an céad phictiúr a dhíol sé riamh.', rule: 'SEIMHIU', words: 'an céad', fixed: 'Ba é sin an chéad phictiúr a dhíol sé riamh.' },
   { section: '9.5.1(b)(i)', text: 'Labhair mé leis an céad duine.', rule: 'URU', words: 'leis an céad', fixed: 'Labhair mé leis an gcéad duine.' },
+  // a feminine noun that 10.2.7 does not exempt: a hint
+  { section: '10.2.7', text: 'Tá stíl maireachtála nua aici.', rule: 'WEAKSEIMHIUGEN', words: 'stíl maireachtála', fixed: 'Tá stíl mhaireachtála nua aici.' },
   // before a unit of measurement céad may mean "hundred": a hint
   { section: '9.5.1(b)', text: 'Rith sé an céad méadar.', rule: 'WEAKSEIMHIUCEAD', words: 'an céad méadar', fixed: 'Rith sé an chéad méadar.' },
   // lenition that CO17 10.2.7 rules out and focloir.ie uses: a hint
   { section: '10.2.7(c)', text: 'Tá scoil bhuachaillí ann.', rule: 'WEAKNISEIMHIU', words: 'scoil bhuachaillí', fixed: 'Tá scoil buachaillí ann.' },
+  { section: '10.2.7(e)', text: 'Tá scian bhúistéara ann.', rule: 'WEAKNISEIMHIU', words: 'scian bhúistéara', fixed: 'Tá scian búistéara ann.' },
+  { section: '10.2.7(j)', text: 'Tá comhairle chontae ann.', rule: 'WEAKNISEIMHIU', words: 'comhairle chontae', fixed: 'Tá comhairle contae ann.' },
+  { section: '10.2.7(g)', text: 'Tá airde bhalla tábhachtach.', rule: 'WEAKNISEIMHIU', words: 'airde bhalla', fixed: 'Tá airde balla tábhachtach.' },
   { section: '10.2.7(g)', text: 'Tá sábháilteacht bhóthair tábhachtach.', rule: 'WEAKNISEIMHIU', words: 'sábháilteacht bhóthair', fixed: 'Tá sábháilteacht bóthair tábhachtach.' },
   { section: '10.2.7(j)', text: 'Tá an scéim mharcála ann.', rule: 'WEAKNISEIMHIU', words: 'scéim mharcála', fixed: 'Tá an scéim marcála ann.' },
   // don, den lenite céad as well as a noun

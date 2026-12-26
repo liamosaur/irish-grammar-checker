@@ -37,11 +37,13 @@ s/RFORMCONJ/(?:[Gg]ur|[Mm]urar|[Ss]ular)/g;
 s/RFORMPREP/(?:dár|(?:faoi|i|le|ó|trí)nar)/g;
 s/AHNUMBER/[Aa] [^<]+/g;
 s/CHEADCOMPOUND/[^< ]+ chéad/g;
-# CO17 10.2.7(j): the nouns that do not lenite an indefinite genitive (comhairle is in FEMABSTRACTRESTRICTED)
-s/NOLENITIONNOUN/(?:(?:[hH]|n-)?[Aa]icme|g?[Cc]h?orparáid|g?[Cc]h?uideachta|(?:h|n-)?[Ee]arnáil|(?:bh)?[Ff]h?eidhmeannacht|(?:bh)?[Ff]h?oireann|n?[Gg]h?níomhaireacht|(?:h|n-)?[Ii]nstitiúid|(?:h|n-)?[Oo]ifig|[Rr]annóg|[Rr]oinn|[Ss]céim|t?[Ss]h?eirbhís)/g;
+# CO17 10.2.7: quantity (oiread), íde béil, comhairle, and abstract nouns formed from adjectives
+s/NOLENITIONOTHER/(?:h?[Oo]iread|g?[Cc]h?omhairle|h?[Aa]irde|(?:bh)?[Ff]h?(?:airsinge|inne)|h?[Íí](?:d|sl)e|[Ll]aige|h?[Óó]ige|t?[Ss]h?aoirse)/g;
+# CO17 10.2.7(j): the nouns that do not lenite an indefinite genitive
+s/NOLENITIONNOUN/(?:(?:[hH]|n-)?[Aa]icme|g?[Cc]h?omhairle|g?[Cc]h?orparáid|g?[Cc]h?uideachta|(?:h|n-)?[Ee]arnáil|(?:bh)?[Ff]h?eidhmeannacht|(?:bh)?[Ff]h?oireann|n?[Gg]h?níomhaireacht|(?:h|n-)?[Ii]nstitiúid|(?:h|n-)?[Oo]ifig|[Rr]annóg|[Rr]oinn|[Ss]céim|t?[Ss]h?eirbhís)/g;
 # CO17 10.2.7(g): abstract nouns formed from adjectives, by the endings that show it (-úil: -úlacht,
 # -ilte: -ilteacht) and the section's own examples
-s/FEMADJABSTRACT/(?:[^<]+(?:úlacht|ilteacht)|h?[Áá]illeacht|m?[Bb]h?reáthacht|n?[Dd]h?ílseacht|[Ll]áidreacht)/g;
+s/FEMADJABSTRACT/(?:[^<]+(?:úlacht|ilteacht)|h?[Áá]illeacht|m?[Bb]h?reáthacht|n?[Dd]h?ílseacht|[Ll]áidreacht|h?[Aa]irde|(?:bh)?[Ff]h?(?:airsinge|inne)|h?[Íí]sle|[Ll]aige|h?[Óó]ige|t?[Ss]h?aoirse)/g;
 s/NONCOMPOUND/[^< ]+/g;
 s/COMPOUND/[^< ]+ [^<]+/g;
 s/SYNTHPAST/[^<]+[md]ar/g;
@@ -178,7 +180,6 @@ s/NOTDO/[^<][^<][^<]+/g;
 # used with FEMVN above so no need to repeat "áil", etc.
 # "cúis" should not be here; "cúis ghearáin", etc. are correct
 # "céim" is a mixed bag in OD depending on semantics
-s/FEMABSTRACTRESTRICTED/(?:[^<]+íl|h?[Aa]cmhainn|h?[Aa]irde|h?[Aa]ois|g?[Cc]h?omhairle|h?[Éé]iric|(?:bh)?[Ff]h?(?:airsinge|earg|inne)|n?[Gg]h?éarchéim|h?[Íí](?:d|sl)e|[Ll]aige|[Mm]h?aise|h?[Oo]iread|h?[Óó]ige|t?[Ss]h?aoirse|d?[Tt]h?itim)/g;
 s/FEMABSTRACT/(?:[^<]+[ao]cht|t?[Ss]céim)/g;
 # cuid with an emphatic suffix too (a chuidsean gruaige; ár gcuidne airgid: CO17 8.3.4(b)).
 s/QUANTITYWORD/(?:[Aa]ilp|(?:h?an-|g|n?gh?ann|mh?ór|g?ch?aol|leath)?[Cc]h?uid(?:se(?:an)?|ne)?|m?[Bb]h?arraíocht|m?[Bb]h?reis|n?[Dd]h?íolaim|n?[Dd]h?íth|n?[Dd]h?óthain|h?[Éé]agmais|h?[Ee]aspa|(?:bh)?fh?lúirse|h?[Ii]omarca|[Ll]eath|[Rr]aidhse|[Rr]oinnt)/g;

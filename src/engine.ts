@@ -1204,6 +1204,8 @@ export class Gramadoir {
         // form (an Eolaire) is correct as the genitive, which takes no t-. (A genitive plural of the
         // same form, as in ospidéal, does not count: after the singular article it is singular.)
         if (/^WEAKPREFIXT\b/.test(msgm[1]) && /pl="n" gnt="y"/.test(this.tagOneWordClean(errortext.split(' ').pop() ?? ''))) continue;
+        // CO17 10.2.7(g), (j): the noun after an abstract noun or oifig, scéim ... must be able to be a genitive
+        if (/^unlenited-after-/.test(msgm[2] ?? '') && !/<N pl="[ny]" gnt="y"/.test(this.tagOneWordClean(errortext.split(' ').pop() ?? ''))) continue;
         // CO17 10.2.7(c) is about the genitive plural: keep the hint only for a word that can be one, and
         // that is not also a genitive singular, which is lenited (scoil bhuachaillí, not cloch choirnéil)
         if (msgm[2] === 'unlenited-gen-plural') {

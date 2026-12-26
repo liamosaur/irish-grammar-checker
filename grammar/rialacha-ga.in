@@ -790,7 +790,9 @@ n[Dd]eire:IONADAI{ndeireadh}
 # CO p.84 (a) -- all feminine abstract nouns, LGG p.59 (b)
 #. Bhíodh na daoir scaoilte saor óna gcuid oibre agus bhíodh saoirse cainte acu (OK).
   <NFCS>FEMABSTRACT</NFCS> <NG>ANYTHING</NG>:OK
-  <NFCS>FEMABSTRACTRESTRICTED</NFCS> <NG>ANYTHING</NG>:OK
+  <NFCS>NOLENITIONOTHER</NFCS> <NG>ANYTHING</NG>:OK
+# the name of a country, next to another word in a list or heading
+  <NFCS>(Brasaíl|Bhrasaíl|mBrasaíl)</NFCS> <NG>ANYTHING</NG>:OK
 # LGG p.60 (h)
 #. Bhí mé ag tógáil balla agus ag baint móna (OK).
   <NFCS>FEMVN</NFCS> <NG>ANYTHING</NG>:OK
@@ -849,7 +851,13 @@ n[Dd]eire:IONADAI{ndeireadh}
   <NFCS>ANYTHING</NFCS> <NG>CAPITAL</NG>:OK
 <NFCS>QUANTITYWORD</NFCS> <NG>LENITED</NG>:NISEIMHIU
 # still doesn't catch any -cht words for example
-<NFCS>FEMABSTRACTRESTRICTED</NFCS> <NG>LENITED</NG>:NISEIMHIU
+# Only nouns that CO17 10.2.7 (d), (e), (g) or (j) covers: its list of exceptions is complete, so any other
+# feminine noun lenites (stíl mhaireachtála, aois phinsin)
+<NFCS>NOLENITIONOTHER</NFCS> <NG>LENITED</NG>:NISEIMHIU
+# where CO17 and focloir.ie differ, a hint at the end of the file instead (airde balla, comhairle contae); not
+# with a capital, as focloir.ie does not lenite in titles either (Comhairle Contae)
+  <NFCS>FEMADJABSTRACT</NFCS> <NG>[a-záéíóú]ANYTHING</NG>:OK
+  <N pl="n" gnt="n" gnd="f">NOLENITIONNOUN</N> <NG>[a-záéíóú]ANYTHING</NG>:OK
 # see exception to SEIMHIU rule above - all from corpus/OD
 <N pl="n" gnt="n" gnd="f">(n?[Gg]h?loine|g?[Cc]h?aor|[Ss]cian|d?[Tt]h?onn)</NFCS> <NG>LENITEDF</NG>:NISEIMHIU
 # Next two are LGG p.59 (d)
@@ -860,14 +868,25 @@ n[Dd]eire:IONADAI{ndeireadh}
 # nua: nua qualifies bean chéile). An inflected one qualifies the genitive (Scéim cheannaigh
 # Incrimintigh is still reported).
   <NFCS>ANYTHING</NFCS> <N pl="n" gnt="y" gnd="m">LENITED</N> <A pl="n" gnt="y" gnd="m">([AaEeIiOoUuÁáÉéÍíÓóÚúLlNnRr]|[Ss][cmpt])ANYTHING[aeiouáéíóú]</A>:OK
+# So may a lenited adjective, or láidir, with the same form in the nominative: were it the genitive that is
+# qualified, that would not be lenited (10.2.7(m)), so it agrees with the first noun (stíl bheatha shláintiúil)
+  <NFCS>ANYTHING</NFCS> <N pl="n" gnt="y" gnd="m">LENITED</N> <A pl="n" gnt="y" gnd="m">([CcDdFfGgMmPpSsTtBb]hANYTHINGúil|fholláin|[Ll]áidir)</A>:OK
 #. Seán a d'imigh ar iarraidh ar oíche ghaoithe móire.
 <NFCS>ANYTHING</NFCS> <N pl="n" gnt="y" gnd="f">LENITED</N> <A pl="n" gnt="y" gnd="f">ANYTHING</A>:NISEIMHIU
   <NFCS>ANYTHING</NFCS> <N pl="n" gnt="y" gnd="f">LENITED</N> <A pl="n" gnt="y" gnd="f">UNBOUNDADJ</A>:OK
 # LGG p.60 (j) but also useful for (e),(i)   (see exception above)
-<NFCS>ANYTHING</NFCS> <N pl="n" gnt="y" gnd="m">LENITEDNGMPERSON</N>:NISEIMHIU
+# CO17 10.2.7(e): a person, a living thing or a part of one (scian búistéara, adharc bó, ionga méire). A hint,
+# as focloir.ie lenites these.
+<NFCS>ANYTHING</NFCS> <N pl="n" gnt="y" gnd="m">LENITEDNGMPERSON</N>:WEAKNISEIMHIU @unlenited-living
   <N pl="n" gnt="n" gnd="f">m?[Bb]h?eirt</N> <N pl="n" gnt="y" gnd="m">LENITEDNGMPERSON</N>:OK
-<NFCS>ANYTHING</NFCS> <N pl="n" gnt="y" gnd="f">LENITEDNGFPERSON</N>:NISEIMHIU
+# not persons, though they end in -aí
+  <NFCS>ANYTHING</NFCS> <N pl="n" gnt="y" gnd="m">([Pp]holasaí|[Gg]harraí|[Bb]hannaí)</N>:OK
+  <E><NFCS>ANYTHING</NFCS> <N pl="n" gnt="y" gnd="m">LENITEDNGMPERSON</N></E> <[DT]>ANYTHING</[DT]>:OK
+  <E><NFCS>ANYTHING</NFCS> <N pl="n" gnt="y" gnd="m">LENITEDNGMPERSON</N></E> <N>CAPITAL</N>:OK
+<NFCS>ANYTHING</NFCS> <N pl="n" gnt="y" gnd="f">LENITEDNGFPERSON</N>:WEAKNISEIMHIU @unlenited-living
   <N pl="n" gnt="n" gnd="f">m?[Bb]h?eirt</N> <N pl="n" gnt="y" gnd="f">LENITEDNGFPERSON</N>:OK
+  <E><NFCS>ANYTHING</NFCS> <N pl="n" gnt="y" gnd="f">LENITEDNGFPERSON</N></E> <[DT]>ANYTHING</[DT]>:OK
+  <E><NFCS>ANYTHING</NFCS> <N pl="n" gnt="y" gnd="f">LENITEDNGFPERSON</N></E> <N>CAPITAL</N>:OK
 # not consistent enough in corpus to exclude lenition since there is no good explanation
 # <NFCS>([Ff]h?oireann|[Ff]h?oinse)</NFCS> <NG>LENITED</NG>:NISEIMHIU
 #   too hard to nail down these regexps
@@ -1117,7 +1136,7 @@ AFTERHEADNOUN [Aa]r <VPAST>LENITED</VPAST> <T>[Aa]n</T> <NCS>ANYTHING</NCS> CLAU
 # CB p.134 #1.a (unlenited caught by more general rule)
 <S>[Aa]ch</S> <T>an</T> <N pl="n" gnt="n" gnd="f">ECLIPSED</N>:SEIMHIU
 # exception to "lenite gen. after fem."
-<NFCS>h?[Aa]dharc</NFCS> <NG>LENITED</NG>:NISEIMHIU
+<NFCS>h?[Aa]dharc</NFCS> <NG>LENITED</NG>:WEAKNISEIMHIU @unlenited-living
   <NFCS>h?[Aa]dharc</NFCS> <NG>(dhúigh|phúdair)</NG>:OK
 <NFCS>h?[Aa]dharc</NFCS> <NG>(dúigh|púdair)</NG>:SEIMHIU
 # corpus
@@ -2981,7 +3000,7 @@ dhó:IONADAI{dó}
 <V p="y" t="coinn">[Ii]ompódh</V>:IONADAI{iompú}
   <U>[Nn]í</U> <E><V p="y" t="coinn">[Ii]ompódh</V></E>:OK
 # exception to "lenite gen. after fem."
-<NFCS>h?ionga</NFCS> <NG>LENITED</NG>:NISEIMHIU
+<NFCS>h?ionga</NFCS> <NG>LENITED</NG>:WEAKNISEIMHIU @unlenited-living
 # CB p.17 #9.h  (feminine handled by more general rule)
 <S>[Ii]onsar</S> <T>an</T> <NMCS>LENITED</NMCS> <A>UNLENITED</A>:SEIMHIU
   <S>[Ii]onsar</S> <T>an</T> <NMCS>LENITED</NMCS> <A>UNBOUNDADJ</A>:OK
@@ -5883,19 +5902,20 @@ AFTERHEADNOUN <T>[Aa]n</T> <N pl="n" gnt="n" gnd="m">INITIALVOWEL</N>:WEAKPREFIX
 # Lenition that CO17 10.2.7 rules out and focloir.ie uses (its Points of Grammar): a hint, as the two
 # differ. At the end of the file, so that it masks no other rule. 10.2.7 is about an indefinite noun: not before a name,
 # nor before the article, a possessive, a name or a number (oifig chathaoirleach an choiste; treoir mhíreanna
-# 23-28), which make the noun definite.
+# 23-28), which make the noun definite. In (j) and (g) any noun is marked, as one with the same form in the
+# nominative (airde balla) is tagged as that; the engine drops those with no genitive (src/engine.ts).
 # (j) after aicme, oifig, scéim ... (scéim marcála)
-<N pl="n" gnt="n" gnd="f">NOLENITIONNOUN</N> <NG>LENITED</NG>:WEAKNISEIMHIU @unlenited-after-listed
-  <N pl="n" gnt="n" gnd="f">NOLENITIONNOUN</N> <NG>CAPITAL</NG>:OK
-  <E><N pl="n" gnt="n" gnd="f">NOLENITIONNOUN</N> <NG>LENITED</NG></E> <[DT]>ANYTHING</[DT]>:OK
-  <E><N pl="n" gnt="n" gnd="f">NOLENITIONNOUN</N> <NG>LENITED</NG></E> <N>CAPITAL</N>:OK
-  <E><N pl="n" gnt="n" gnd="f">NOLENITIONNOUN</N> <NG>LENITED</NG></E> <[AY]>[0-9]ANYTHING</[AY]>:OK
+<N pl="n" gnt="n" gnd="f">NOLENITIONNOUN</N> <N>LENITED</N>:WEAKNISEIMHIU @unlenited-after-listed
+  <N pl="n" gnt="n" gnd="f">NOLENITIONNOUN</N> <N>CAPITAL</N>:OK
+  <E><N pl="n" gnt="n" gnd="f">NOLENITIONNOUN</N> <N>LENITED</N></E> <[DT]>ANYTHING</[DT]>:OK
+  <E><N pl="n" gnt="n" gnd="f">NOLENITIONNOUN</N> <N>LENITED</N></E> <N>CAPITAL</N>:OK
+  <E><N pl="n" gnt="n" gnd="f">NOLENITIONNOUN</N> <N>LENITED</N></E> <[AY]>[0-9]ANYTHING</[AY]>:OK
 # (g) after an abstract noun formed from an adjective (sábháilteacht bóthair)
-<NFCS>FEMADJABSTRACT</NFCS> <NG>LENITED</NG>:WEAKNISEIMHIU @unlenited-after-abstract
-  <NFCS>FEMADJABSTRACT</NFCS> <NG>CAPITAL</NG>:OK
-  <E><NFCS>FEMADJABSTRACT</NFCS> <NG>LENITED</NG></E> <[DT]>ANYTHING</[DT]>:OK
-  <E><NFCS>FEMADJABSTRACT</NFCS> <NG>LENITED</NG></E> <N>CAPITAL</N>:OK
-  <E><NFCS>FEMADJABSTRACT</NFCS> <NG>LENITED</NG></E> <[AY]>[0-9]ANYTHING</[AY]>:OK
+<NFCS>FEMADJABSTRACT</NFCS> <N>LENITED</N>:WEAKNISEIMHIU @unlenited-after-abstract
+  <NFCS>FEMADJABSTRACT</NFCS> <N>CAPITAL</N>:OK
+  <E><NFCS>FEMADJABSTRACT</NFCS> <N>LENITED</N></E> <[DT]>ANYTHING</[DT]>:OK
+  <E><NFCS>FEMADJABSTRACT</NFCS> <N>LENITED</N></E> <N>CAPITAL</N>:OK
+  <E><NFCS>FEMADJABSTRACT</NFCS> <N>LENITED</N></E> <[AY]>[0-9]ANYTHING</[AY]>:OK
 # (c) in the genitive plural (scoil buachaillí), but not after beirt or dís, nor in clann mhac
 # The engine drops the hint when the word is also a genitive singular (cloch choirnéil, tréimhse chairde:
 # src/engine.ts).
