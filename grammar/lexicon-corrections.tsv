@@ -518,3 +518,19 @@ bhomaití	<N pl="y" gnt="n" gnd="m"><N pl="y" gnt="y" gnd="m">	FGB: "bomaite, m.
 mbomaite	<N pl="n" gnt="n" gnd="m"><N pl="n" gnt="y" gnd="m">	FGB: "bomaite, m. = nóiméad." eclipsed; (eile.json: non-standard for nóiméad)
 mbomaití	<N pl="y" gnt="n" gnd="m"><N pl="y" gnt="y" gnd="m">	FGB: "bomaite, m. = nóiméad." eclipsed plural; (eile.json: non-standard for nóiméad)
 chlois	<V p="y" t="ord">	clois lenited; tagged as the other lenited basic forms are (bheir), so that ar chlois is read as a verb
+# Nouns read only as the subjunctive of a verb, or not listed (costais stocála, córas imoibrí).
+imoibrí	<N pl="n" gnt="n" gnd="m"><N pl="n" gnt="y" gnd="m">	focloir.ie: imoibrí masc4 (reagent)
+himoibrí	<N pl="n" gnt="n" gnd="m" h="y"><N pl="n" gnt="y" gnd="m" h="y">	focloir.ie: imoibrí masc4; mutated form, tagged as the word list tags the same form of oibrí
+n-imoibrí	<N pl="n" gnt="n" gnd="m"><N pl="n" gnt="y" gnd="m">	focloir.ie: imoibrí masc4; mutated form, tagged as the word list tags the same form of oibrí
+d'imoibrí	<N pl="n" gnt="n" gnd="m"><N pl="n" gnt="y" gnd="m">	focloir.ie: imoibrí masc4; mutated form, tagged as the word list tags the same form of oibrí
+m'imoibrí	<N pl="n" gnt="n" gnd="m"><N pl="n" gnt="y" gnd="m">	focloir.ie: imoibrí masc4; mutated form, tagged as the word list tags the same form of oibrí
+b'imoibrí	<N pl="n" gnt="n" gnd="m">	focloir.ie: imoibrí masc4; mutated form, tagged as the word list tags the same form of oibrí
+t-imoibrí	<N pl="n" gnt="n" gnd="m">	focloir.ie: imoibrí masc4; mutated form, tagged as the word list tags the same form of oibrí
+stocáil	<N pl="n" gnt="n" gnd="f">	focloir.ie: stocáil fem3 (maintaining stocks)
+stocála	<N pl="n" gnt="y" gnd="f">	focloir.ie: stocáil fem3; genitive, as the word list tags stampála
+sondáil	<N pl="n" gnt="n" gnd="f"><V p="y" t="ord"><V p="y" t="caite">	FGB: sondáil, v.t. & i. (vn. ~ f, gs. -ála); tagged as the word list tags stampáil
+sondála	<N pl="n" gnt="y" gnd="f">	FGB: sondáil, v.t. & i. (vn. ~ f, gs. -ála)
+shondáil	<N pl="n" gnt="n" gnd="f"><V p="y" t="ord"><V p="y" t="caite">	FGB: sondáil, v.t. & i. (vn. ~ f, gs. -ála); lenited, tagged as the word list tags shábháil
+shondála	<N pl="n" gnt="y" gnd="f">	FGB: sondáil, v.t. & i. (vn. ~ f, gs. -ála); lenited
+tsondáil	<N pl="n" gnt="n" gnd="f">	FGB: sondáil, v.t. & i. (vn. ~ f, gs. -ála); tagged as the word list tags tsábháil
+leithreasaí	<N pl="y" gnt="n" gnd="m"><N pl="y" gnt="y" gnd="m">	focloir.ie: leithreasaí buiséid (budget appropriations)

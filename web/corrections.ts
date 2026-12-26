@@ -372,6 +372,7 @@ const FIXES: Record<string, (w: string) => string | null> = {
   WEAKSEIMHIUGEN: lenite, // a hint: lenition is usual but may not apply (grammar/rialacha-ga.in)
   WEAKSEIMHIUVOC: lenite, // a hint: the vocative, unless a is the possessive her
   NISEIMHIU: unlenite,
+  WEAKNISEIMHIU: unlenite, // a hint: the Caighdeán and focloir.ie differ
   NIDARASEIMHIU: unlenite,
   URU: eclipse,
   NIURU: uneclipse,
@@ -493,6 +494,12 @@ export function proposeFix(rule: string, flagged: string, before = '', unit?: st
   if (rule === 'SEIMHIU' || rule === 'WEAKSEIMHIUVOC') {
     const m = /^(\s*a\s+)(\S+)([\s\S]*)$/i.exec(flagged);
     if (m) { const changed = lenite(m[2]); return changed === null ? null : m[1] + changed + m[3]; }
+  }
+  // A hint: céad, before a unit of measurement, is the word lenited (an céad méadar -> an chéad méadar).
+  if (rule === 'WEAKSEIMHIUCEAD') {
+    const m = /^(\s*\S+\s+)(\S+)([\s\S]*)$/.exec(flagged);
+    const changed = m && lenite(m[2]);
+    return changed ? m[1] + changed + m[3] : null;
   }
   // A hint: the object pronoun goes after the word that follows it (é dúinn -> dúinn é).
   if (rule === 'WEAKPRONOUNORDER') {

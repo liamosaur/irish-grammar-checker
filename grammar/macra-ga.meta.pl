@@ -37,6 +37,11 @@ s/RFORMCONJ/(?:[Gg]ur|[Mm]urar|[Ss]ular)/g;
 s/RFORMPREP/(?:dár|(?:faoi|i|le|ó|trí)nar)/g;
 s/AHNUMBER/[Aa] [^<]+/g;
 s/CHEADCOMPOUND/[^< ]+ chéad/g;
+# CO17 10.2.7(j): the nouns that do not lenite an indefinite genitive (comhairle is in FEMABSTRACTRESTRICTED)
+s/NOLENITIONNOUN/(?:(?:[hH]|n-)?[Aa]icme|g?[Cc]h?orparáid|g?[Cc]h?uideachta|(?:h|n-)?[Ee]arnáil|(?:bh)?[Ff]h?eidhmeannacht|(?:bh)?[Ff]h?oireann|n?[Gg]h?níomhaireacht|(?:h|n-)?[Ii]nstitiúid|(?:h|n-)?[Oo]ifig|[Rr]annóg|[Rr]oinn|[Ss]céim|t?[Ss]h?eirbhís)/g;
+# CO17 10.2.7(g): abstract nouns formed from adjectives, by the endings that show it (-úil: -úlacht,
+# -ilte: -ilteacht) and the section's own examples
+s/FEMADJABSTRACT/(?:[^<]+(?:úlacht|ilteacht)|h?[Áá]illeacht|m?[Bb]h?reáthacht|n?[Dd]h?ílseacht|[Ll]áidreacht)/g;
 s/NONCOMPOUND/[^< ]+/g;
 s/COMPOUND/[^< ]+ [^<]+/g;
 s/SYNTHPAST/[^<]+[md]ar/g;
@@ -285,6 +290,10 @@ s/COPPREDPRON/(?:liom|liomsa|leat|leatsa|leis|leisean|léi|léise|linn|linne|lib
 # The multiples of ten from fiche to nócha, with any initial mutation (CO17
 # 9.3.9). (grammar/rialacha-ga.in, grammar/aonchiall-ga.in)
 s/DECADE/(?:(?:bh)?[Ff]iche|d?[Tt]h?ríocha|n?[Dd]h?aichead|g?[Cc]h?aoga|[Ss]easca|[Ss]eachtó|h?[Oo]chtó|n?[Nn]ócha)/g;
+# the symbols of common units, after a number in figures
+s/SISYMBOL/(?:mm|cm|km|mg|kg|ml)/g;
+# units of distance, weight, volume, area and money, unlenited, as they are after céad "hundred"
+s/MEASURENOUN/(?:méadar|ciliméadar|ceintiméadar|milliméadar|míle|slat|troigh|orlach|gram|cileagram|tonna|punt|unsa|lítear|galún|acra|heicteár|euro|cent|dollar|pingin)/g;
 # The forms of bí that begin a clause with a subject and a predicate (Tá an
 # aimsir fuar; Tá téarmaí an Achta soiléir): used to recognise a predicative
 # adjective at the end of the clause. (grammar/rialacha-ga.in)

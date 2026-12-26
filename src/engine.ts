@@ -1204,6 +1204,12 @@ export class Gramadoir {
         // form (an Eolaire) is correct as the genitive, which takes no t-. (A genitive plural of the
         // same form, as in ospidéal, does not count: after the singular article it is singular.)
         if (/^WEAKPREFIXT\b/.test(msgm[1]) && /pl="n" gnt="y"/.test(this.tagOneWordClean(errortext.split(' ').pop() ?? ''))) continue;
+        // CO17 10.2.7(c) is about the genitive plural: keep the hint only for a word that can be one, and
+        // that is not also a genitive singular, which is lenited (scoil bhuachaillí, not cloch choirnéil)
+        if (msgm[2] === 'unlenited-gen-plural') {
+          const tags = this.tagOneWordClean(errortext.split(' ').pop() ?? '');
+          if (!/pl="y" gnt="y"/.test(tags) || /<N pl="n" gnt="y"/.test(tags)) continue;
+        }
         // NOGENITIVE (grammar/rialacha-ga.in) is a hint, WEAKNOGENITIVE, when the noun is a masculine
         // genitive singular ending in a slender consonant: a first-declension noun's nominative plural
         // is spelt the same (CO17 2.1.3(b)(i), Tábla 2B: na fir, hata an fhir), and the dictionaries

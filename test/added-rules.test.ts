@@ -138,6 +138,17 @@ const cases: Case[] = [
   { section: '9.5.1(b)', text: 'Seo iad na céad rialacha.', rule: 'SEIMHIU', words: 'na céad', fixed: 'Seo iad na chéad rialacha.' },
   { section: '9.5.1(b)', text: 'Ba é sin an céad phictiúr a dhíol sé riamh.', rule: 'SEIMHIU', words: 'an céad', fixed: 'Ba é sin an chéad phictiúr a dhíol sé riamh.' },
   { section: '9.5.1(b)(i)', text: 'Labhair mé leis an céad duine.', rule: 'URU', words: 'leis an céad', fixed: 'Labhair mé leis an gcéad duine.' },
+  // before a unit of measurement céad may mean "hundred": a hint
+  { section: '9.5.1(b)', text: 'Rith sé an céad méadar.', rule: 'WEAKSEIMHIUCEAD', words: 'an céad méadar', fixed: 'Rith sé an chéad méadar.' },
+  // lenition that CO17 10.2.7 rules out and focloir.ie uses: a hint
+  { section: '10.2.7(c)', text: 'Tá scoil bhuachaillí ann.', rule: 'WEAKNISEIMHIU', words: 'scoil bhuachaillí', fixed: 'Tá scoil buachaillí ann.' },
+  { section: '10.2.7(g)', text: 'Tá sábháilteacht bhóthair tábhachtach.', rule: 'WEAKNISEIMHIU', words: 'sábháilteacht bhóthair', fixed: 'Tá sábháilteacht bóthair tábhachtach.' },
+  { section: '10.2.7(j)', text: 'Tá an scéim mharcála ann.', rule: 'WEAKNISEIMHIU', words: 'scéim mharcála', fixed: 'Tá an scéim marcála ann.' },
+  // don, den lenite céad as well as a noun
+  { section: '1.4.1', text: 'Thug sé leabhar don céad duine.', rule: 'SEIMHIU', words: 'don céad', fixed: 'Thug sé leabhar don chéad duine.' },
+  { section: '1.4.1', text: 'Tháinig sé den céad uair.', rule: 'SEIMHIU', words: 'den céad', fixed: 'Tháinig sé den chéad uair.' },
+  // a plural no dictionary gives, spelled like a subjunctive: named, with no fix
+  { section: 'FGB toimhde', text: 'Tá na toimhdí ann.', rule: 'NODICTPLURAL', words: 'toimhdí', fixed: null },
   { section: '9.5.1(b)', text: 'Cé leis an céad teach?', rule: 'SEIMHIU', words: 'Cé leis an céad', fixed: 'Cé leis an chéad teach?' },
   { section: '9.5.3', text: 'Seo an míliú eitilt.', rule: 'PREFIXH', words: 'an míliú eitilt', fixed: 'Seo an míliú heitilt.' },
   { section: '10.2.1', text: 'Bhí an céad fear ann.', rule: 'SEIMHIU', words: 'an céad', fixed: 'Bhí an chéad fear ann.' },

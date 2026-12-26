@@ -83,6 +83,8 @@ WEAKGURAB	unreviewed	/gurab/ is the present subjunctive of the copula, used for 
 NOHYPHEN	unreviewed	No hyphen between t and a capital vowel: /an tAlbanach/, /an tAire/ (CO17 1.1.4)
 MUID	unreviewed	The ending already gives the subject: use the synthetic form or muid, not both (/táimid/ or /tá muid/; CO17 5.1.10)
 WEAKSEIMHIUVOC	unreviewed	Usually lenited here: the vocative (/a dhaoine uaisle/, /a fheara/), but not if a is the possessive her (Seán, a mac)
+WEAKSEIMHIUCEAD	unreviewed	If /céad/ means "first", it is lenited here (/chéad/), but not if it means "hundred"	
+WEAKNISEIMHIU	unreviewed	Not lenited in the Caighdeán (CO17 10.2.7), but focloir.ie usually lenites here	
 WEAKNOUNVERB	unreviewed	A lenited noun opening a clause before the article: if a verb is meant, use the verb (/Thuairiscigh an Chomhairle/, not /Thuairisc an Chomhairle/)
 WEAKCOPULAB	unreviewed	Common in speech and informal writing. The Caighdeán writes \/\1\/ here (CO17 7.2.1B)	
 WEAKTEIGH	reviewed	Possibly the wrong verb: /théigh/ is the past of /téigh/, "to heat". If you mean "went", use \/\1\/	

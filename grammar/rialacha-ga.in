@@ -106,6 +106,9 @@ sin sin:OK
 # (B'in é é; B'eo amach é; go mb'in a raibh aige). The word list has b'in and
 # b'iúd as non-standard and b'eo as rare.
 <E><X>m?[Bb]'(in|iúd)</X></E>:OK
+# a unit symbol after a number in figures (5 cm, 1,000 km): the same in every language, and accepted
+# already when written with no space (5cm)
+<[AY]>[0-9][0-9.,]*</[AY]> <E><X>SISYMBOL</X></E>:OK
 ######## h before a vowel after the copula ní
 # After the copula ní, h goes before a vowel on the pronouns (ní hé) and on a
 # closed list of words: nouns in CO17 10.11.8 and Table 10E, adjectives and
@@ -186,6 +189,7 @@ sin sin:OK
   <E><X>m?[Bb]'(in|iúd)</X></E>:OK
 # ... and the rule that reports any word still tagged X as unknown.
   [Nn]í <E><X>(hin|hiúd)</X></E>:OK
+  <[AY]>[0-9][0-9.,]*</[AY]> <E><X>SISYMBOL</X></E>:OK
 #  these are just tokens with leading/trailing apostrophe.  Add new ones
 #  in ispell directory's "apost" file; internal apost alternates can just
 #  be placed in IG
@@ -524,12 +528,20 @@ n?[Dd]h?eara:INPHRASE{faoi deara}
 [Dd]eire:IONADAI{deireadh}
 n[Dd]eire:IONADAI{ndeireadh}
   <C>([Dd]á|[Gg]o|[Ss]ula|[Mm]ura)</C> <E><VSUBJ>n[Dd]eire</VSUBJ></E>:OK
+# A plural the dictionaries do not give (toimhde and réamhchinneadh are singular only on teanglann.ie),
+# spelled like the subjunctive of toimhdigh, réamhchinntigh: named as such, with no fix
+<VSUBJ>d?[Tt]h?oimhdí</VSUBJ>:NODICTPLURAL{toimhde}
+  <C>([Dd]á|[Gg]o|[Ss]ula|[Mm]ura)</C> <E><VSUBJ>ANYTHING</VSUBJ></E>:OK
+<VSUBJ>[Rr]éamhchinntí</VSUBJ>:NODICTPLURAL{réamhchinneadh}
+  <C>([Dd]á|[Gg]o|[Ss]ula|[Mm]ura)</C> <E><VSUBJ>ANYTHING</VSUBJ></E>:OK
 # CB p.119 #4a-e
 # usually this rule finds typos, no intention to use subjunctive:
 #. Ach go rithe an fhíréantacht mar uisce agus an t-ionracas mar shruth gan dísc (OK)!
 #. Ba iad mo shinsear rithe Chúige Uladh.
 #. Is iad na trí cholún sin le cheile an tAontas Eorpach.
 <VSUBJ>ANYTHING</VSUBJ>:NOSUBJ
+# the number of an annex or article (Iarscríbhinn Ia, IA), not the subjunctive of a verb
+  <E><VSUBJ>I[Aa]</VSUBJ></E>:OK
   <C>([Dd]á|[Gg]o|[Ss]ula|[Mm]ura)</C> <E><VSUBJ>ANYTHING</VSUBJ></E>:OK
 # ach a, a conjunction of time (CO17 5.1.5(a)(i): ach a dtaga Pól)
   [Aa]ch [Aa] <E><VSUBJ>ANYTHING</VSUBJ></E>:OK
@@ -1698,6 +1710,9 @@ INITIALMBAPOST:NIURU
 # OD céad^2 + corpus  (lenite in all cases except genitive plural => eclipse)
 #  a pretty common error....
 <T>[Nn]a</T> <A pl="n" gnt="n">céad</A>:SEIMHIU @cead-first-plural
+# Before a unit of measurement céad may be "first" or "hundred" (the first metre, the hundred metres),
+# so a hint. A lenited unit shows that "first" is meant, and gets the error below.
+<T>[Aa]n</T> <A pl="n" gnt="n">céad</A> <[ANY]>MEASURENOUN</[ANY]>:WEAKSEIMHIUCEAD @cead-first
 # CO17 9.5.1(b): lenited after the article; after a preposition it is eclipsed
 # instead (the rule at 1.4.1 above).
 <T>[Aa]n</T> <A pl="n" gnt="n">céad</A>:SEIMHIU @cead-first
@@ -1709,6 +1724,10 @@ INITIALMBAPOST:NIURU
 # chéad is ceathrú feirmeoir: 9.5.4(d), Tábla 9X).
   CLAUSESTART <E><T>[Aa]n</T> <A pl="n" gnt="n">céad</A></E> (is|DECADE):OK
   <[^N]>ANYTHING</[^N]> <E><T>[Aa]n</T> <A pl="n" gnt="n">céad</A></E> (is|DECADE):OK
+# With no noun after it, céad is itself the noun, a hundred or a century (an céad sin, an céad seo
+# caite, Go maire sibh an céad), which the article does not lenite.
+  <E><T>[Aa]n</T> <A pl="n" gnt="n">céad</A></E> <A pl="n" gnt="n">(seo|sin|úd|seo caite|seo chugainn)</A>:OK
+  <E><T>[Aa]n</T> <A pl="n" gnt="n">céad</A></E> CLAUSEEND:OK
 # corpus
 <S>[Ss]na</S> <A pl="n" gnt="n">céad</A>:SEIMHIU @cead-first-plural
 # corpus; version of the "chéad+UNLENITED" rule below, but spelled "céad"
@@ -2246,6 +2265,8 @@ n?[Dd]h?eich <N>ANYTHING</N> <A>UNLENITED</A>:SEIMHIU
 <S>[Dd][eo]n</S> <N>UNLENITEDBCFGMP</N>:SEIMHIU @den-don
 # CO17 1.4 N.B. (a): eclipsis is allowed instead of lenition (den gcrann, don bhfear).
   <E><S>[Dd][eo]n</S> <N>(g[Cc]|b[Pp]|m[Bb]|n[Gg]|bh[Ff])ANYTHING</N></E>:OK
+# CO17 1.4.1: céad too (tagged as an adjective)
+<S>[Dd][eo]n</S> <A pl="n" gnt="n">[Cc]éad</A>:SEIMHIU @den-don
 # CB p.12 #1.c, p.20 #2a
 #. Daoine eile atá ina mbaill den dhream seo.
 <S>[Dd][eo]n</S> <N>MUTATEDDST</N>:NICLAOCHLU
@@ -2302,7 +2323,6 @@ n?[Dd]h?eich <N>ANYTHING</N> <A>UNLENITED</A>:SEIMHIU
 <A pl="n" gnt="n">[Cc]héad</A> <A pl="n" gnt="n">[Dd]há</A>:NIDARASEIMHIU
 # OD dháréag; similar rule for "aon" above among the "aon" rules
 <A pl="n" gnt="n">[Cc]éad</A> <N>[Dd]háréag</N>:NISEIMHIU @dareag-article
-<A pl="n" gnt="n">[Cc]héad</A> <N>[Dd]háréag</N>:NIDARASEIMHIU
 # or SEIMHIU? (not in corpus with "cén" so no exception needed)
 <N>[Dd]áréag</N>:BACHOIR{dháréag} @dhareag
   <T>([Aa]n|[Nn]a)</T> <E><N>[Dd]áréag</N></E>:OK
@@ -2816,6 +2836,8 @@ dhó:IONADAI{dó}
 # CB p.6 #2
 #. An bhfuil aon uachtar reoite agat i an chuisneoir?
 <S>[Ii]n?</S> [Aa]n:BACHOIR{sa}
+# CO17 7.2.1B: in is the demonstrative pronoun after gurb (Deir sí gurb in é an fear)
+  <V cop="y">[Gg]urbh?</V> <E><S>[Ii]n</S> [Aa]n</E>:OK
 # CB p.6 #2; keep the "n?" or else "in na cuisneoirí" says "use «i»"
 #. An bhfuil aon uachtar reoite agat i na cuisneoirí?
 <S>[Ii]n?</S> [Nn]a:BACHOIR{sna}
@@ -4510,6 +4532,8 @@ d?[Tt]h?rí <N>ANYTHING</N> <N pl="n" gnt="n">[Dd]h?éag</N> <A>UNLENITED</A>:SE
 #   should properly only have <NG> before <C> in this exception
 #   but tagging isn't robust enough yet:
 <[^ACNRTY]>ANYTHING</[^ACNRTY]> <NG>ANYTHING</NG>:NOGENITIVE
+# a unit symbol stands for a noun (5 ml uisce)
+  <E><X>SISYMBOL</X> <NG>ANYTHING</NG></E>:OK
 #. Galar crúibe is béil (OK).
   <V cop="y">is</V> <NG>ANYTHING</NG>:OK
   <S>COMPOUND</S> <NG>ANYTHING</NG>:OK
@@ -5219,6 +5243,8 @@ AFTERTEN <D>a</D> <A>ceithre</A>:BACHOIR{a ceathair}
 # ... and missing lenition, which that exception would otherwise let through
 # (Dá críonna é). Numbers are left out, as in the exceptions above.
 <S>[Dd]á</S> <A>UNLENITED</A>:SEIMHIU
+# CO17 7.3.5: dá the conjunction before the copula mb' (Dá mb'fhada an lá)
+  <E><S>[Dd]á</S> <A>m[Bb]'ANYTHING</A></E>:OK
   <S>[Dd]á</S> <A pl="n" gnt="n">(d?[Tt]h?rí|g?[Cc]h?eithre|g?[Cc]h?úig|[Ss]h?eacht|n?[Dd]h?eich|g?[Cc]h?éad|[Mm]h?íle)</A>:OK
 #. Abairt a chuireann in iúl dearóile na hÉireann sa 18ú agus sa 19ú haois.
 <S>[Ss]a</S> VOWELORDINAL:BACHOIR{san}
@@ -5854,3 +5880,29 @@ AFTERHEADNOUN <T>[Aa]n</T> <N pl="n" gnt="n" gnd="m">INITIALVOWEL</N>:WEAKPREFIX
 # CO17 3.3.1(b)(i), Tábla 9T: as for the rule above (an éirí in airde; an ochtar báicéirí)
   <E><T>[Aa]n</T> <N pl="n" gnt="n" gnd="m">VNUNIT</N></E>:OK
   <E><T>[Aa]n</T> <N pl="n" gnt="n" gnd="m">[Oo]cht(ar|ó)</N></E> <N>ANYTHING</N>:OK
+# Lenition that CO17 10.2.7 rules out and focloir.ie uses (its Points of Grammar): a hint, as the two
+# differ. At the end of the file, so that it masks no other rule. 10.2.7 is about an indefinite noun: not before a name,
+# nor before the article, a possessive, a name or a number (oifig chathaoirleach an choiste; treoir mhíreanna
+# 23-28), which make the noun definite.
+# (j) after aicme, oifig, scéim ... (scéim marcála)
+<N pl="n" gnt="n" gnd="f">NOLENITIONNOUN</N> <NG>LENITED</NG>:WEAKNISEIMHIU @unlenited-after-listed
+  <N pl="n" gnt="n" gnd="f">NOLENITIONNOUN</N> <NG>CAPITAL</NG>:OK
+  <E><N pl="n" gnt="n" gnd="f">NOLENITIONNOUN</N> <NG>LENITED</NG></E> <[DT]>ANYTHING</[DT]>:OK
+  <E><N pl="n" gnt="n" gnd="f">NOLENITIONNOUN</N> <NG>LENITED</NG></E> <N>CAPITAL</N>:OK
+  <E><N pl="n" gnt="n" gnd="f">NOLENITIONNOUN</N> <NG>LENITED</NG></E> <[AY]>[0-9]ANYTHING</[AY]>:OK
+# (g) after an abstract noun formed from an adjective (sábháilteacht bóthair)
+<NFCS>FEMADJABSTRACT</NFCS> <NG>LENITED</NG>:WEAKNISEIMHIU @unlenited-after-abstract
+  <NFCS>FEMADJABSTRACT</NFCS> <NG>CAPITAL</NG>:OK
+  <E><NFCS>FEMADJABSTRACT</NFCS> <NG>LENITED</NG></E> <[DT]>ANYTHING</[DT]>:OK
+  <E><NFCS>FEMADJABSTRACT</NFCS> <NG>LENITED</NG></E> <N>CAPITAL</N>:OK
+  <E><NFCS>FEMADJABSTRACT</NFCS> <NG>LENITED</NG></E> <[AY]>[0-9]ANYTHING</[AY]>:OK
+# (c) in the genitive plural (scoil buachaillí), but not after beirt or dís, nor in clann mhac
+# The engine drops the hint when the word is also a genitive singular (cloch choirnéil, tréimhse chairde:
+# src/engine.ts).
+<NFCS>NONCOMPOUND</NFCS> <N pl="y" gnt="." gnd=".">LENITED</N>:WEAKNISEIMHIU @unlenited-gen-plural
+  <NFCS>NONCOMPOUND</NFCS> <N pl="y" gnt="." gnd=".">CAPITAL</N>:OK
+  <E><NFCS>NONCOMPOUND</NFCS> <N pl="y" gnt="." gnd=".">LENITED</N></E> <[DT]>ANYTHING</[DT]>:OK
+  <E><NFCS>NONCOMPOUND</NFCS> <N pl="y" gnt="." gnd=".">LENITED</N></E> <N>CAPITAL</N>:OK
+  <E><NFCS>NONCOMPOUND</NFCS> <N pl="y" gnt="." gnd=".">LENITED</N></E> <[AY]>[0-9]ANYTHING</[AY]>:OK
+  <N pl="n" gnt="n" gnd="f">(m?[Bb]h?eirt|n?[Dd]h?ís)</N> <N pl="y" gnt="." gnd=".">LENITED</N>:OK
+  <N pl="n" gnt="n" gnd="f">g?[Cc]h?lann</N> <N>mhac</N>:OK
