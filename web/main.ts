@@ -452,22 +452,13 @@ annotated.addEventListener('keydown', (e) => {
 
 // The checked text looks like a text box, so "Select all" (Android's context menu, Ctrl+A) and a
 // drag that starts in it should stay inside it; on a plain element the browser selects the page.
-let selectingInText = false;
-document.addEventListener('pointerdown', (e) => { selectingInText = annotated.contains(e.target as Node); }, true);
-annotated.addEventListener('focusin', () => { selectingInText = true; });
-annotated.addEventListener('focusout', (e) => { if (!annotated.contains(e.relatedTarget as Node | null)) selectingInText = false; });
-document.addEventListener('selectionchange', () => {
-  const sel = getSelection();
-  if (!selectingInText || !sel?.rangeCount || $('results').hidden) return;
-  const r = sel.getRangeAt(0);
-  if (annotated.contains(r.commonAncestorContainer) || !r.intersectsNode(annotated)) return;
-  const inner = document.createRange();
-  inner.selectNodeContents(annotated);
-  if (r.compareBoundaryPoints(Range.START_TO_START, inner) > 0) inner.setStart(r.startContainer, r.startOffset);
-  if (r.compareBoundaryPoints(Range.END_TO_END, inner) < 0) inner.setEnd(r.endContainer, r.endOffset);
-  sel.removeAllRanges();
-  sel.addRange(inner);
-});
+// While the reader is in the text, style.css makes the rest of the page unselectable. (Changing the
+// selection from a script instead would close Android's menu, and Copy with it.)
+const selectInText = (on: boolean) => document.body.classList.toggle('sel-text', on);
+document.addEventListener('pointerdown', (e) => selectInText(annotated.contains(e.target as Node)), true);
+annotated.addEventListener('focusin', () => selectInText(true));
+// When only the window loses focus, the text is still the active element.
+annotated.addEventListener('focusout', () => { if (document.activeElement !== annotated) selectInText(false); });
 
 function backToEditor(focus: boolean) {
   show($('results'), false);

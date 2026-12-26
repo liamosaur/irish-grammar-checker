@@ -94,6 +94,10 @@ h1.none { font-size: 1.2rem; }
   white-space: pre-wrap; overflow-wrap: anywhere; padding: .6rem .8rem; border: 1px solid var(--line); border-radius: 8px;
   font-family: var(--serif); font-size: 1rem; line-height: 1.65;
 }
+/* While the reader is in the checked text, only it can be selected (main.ts, selectInText). */
+body.sel-text { -webkit-user-select: none; user-select: none; }
+body.sel-text #annotated { -webkit-user-select: text; user-select: text; }
+#annotated .sr { -webkit-user-select: none; user-select: none; } /* "(Note 1)" isn't part of the text */
 #results .results-head { margin-top: 1.25rem; }
 mark {
   background: var(--mark); color: inherit; border-radius: 3px; padding: .05em .1em; cursor: pointer;
