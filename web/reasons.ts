@@ -34,7 +34,8 @@ function quoted(rule: string | undefined, arg = ''): string {
  * \0 the flagged words (`words`), \3 the last of them (acmhainn in Ní acmhainn). For a word reported as its parts (PARTS: comh+gnéis,
  * mí+buntaiste (buntáiste)), \1 is the parts joined by " + " and \2 the correct form in brackets.
  * For an irregular verb \4 is the verb, \5 its past tense (or the form written), \6 and \7 the
- * particle needed and the one written, \8 the tense.
+ * particle needed and the one written, \8 the tense. For a copula phrase with le, \9 is the predicate:
+ * the word before le or leis, without b' (fuath in Is fuath le Máire, fhearr in B'fhearr le Máire).
  */
 export function reasonFor(id: string | undefined, rule?: string, arg?: string, words?: string): { text: string; lang: string; co17?: string } | null {
   // one rule reason for every irregular verb: the template and its words depend on the correction
@@ -56,6 +57,7 @@ export function reasonFor(id: string | undefined, rule?: string, arg?: string, w
     .replace(/\/\\1\//g, one)
     .replace(/\/\\2\//g, `/${p ? p[2] : ''}/`)
     .replace(/\/\\3\//g, `/${(words ?? '').trim().split(/\s+/).pop() ?? ''}/`)
+    .replace(/\/\\9\//g, `/${/(\S+)\s+le(?:is)?\s/i.exec(words ?? '')?.[1].replace(/^b['’]/i, '') ?? ''}/`)
     .replace(/\\1/g, arg ?? '');
   if (currentLocale() === 'ga' && r.ga) return { text: fill(r.ga), lang: 'ga', co17: r.co17 };
   return { text: fill(r.en), lang: 'en', co17: r.co17 };

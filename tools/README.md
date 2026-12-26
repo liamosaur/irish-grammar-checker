@@ -36,7 +36,7 @@ character outside Latin-1 in a rule; comments may contain anything), and writes
 `test/rule-compiler.test.ts` checks that `data/rules/` is up to date. The rules follow *An Caighdeán Oifigiúil* (2017);
 `node tools/upstream-diff.mjs .sources/gramadoir` lists the changes since the
 An Gramadóir commit they came from. Rules can also use `CLAUSESTART`,
-`AFTERFEMNAME`, `AFTERMANNERNOUN` (first word), `CLAUSEEND` and `VNLATER` (last word), which the rule
+`AFTERFEMNAME`, `AFTERMANNERNOUN` (first word), `CLAUSEEND`, `SENTENCEEND` and `VNLATER` (last word), which the rule
 compiler cannot express; see `generate-rules.mjs`. `VERBALNOUN` is a word that matches a verbal
 noun: `src/engine.ts` fills it in when the rules load, from `data/verbal-nouns.json` (BuNaMo, ODbL)
 and `data/verbal-nouns-extra.json` (built from `grammar/verbal-nouns.tsv`, verbal nouns BuNaMo lacks). Also in `grammar/`:

@@ -274,6 +274,14 @@ const cases: Case[] = [
   { section: '10.2.13, 7.3.2', text: 'Ní féidir liom ag obair anocht.', rule: 'NOAGVN', words: 'Ní féidir liom ag obair', fixed: 'Ní féidir liom obair anocht.' },
   { section: '10.2.13, 7.3.2', text: 'Ba cheart dom ag dul abhaile.', rule: 'NOAGVN', words: 'Ba cheart dom ag dul', fixed: 'Ba cheart dom dul abhaile.' },
   { section: '10.2.13, 7.3.2', text: 'Is gá dóibh ag fanacht anseo.', rule: 'NOAGVN', words: 'Is gá dóibh ag fanacht', fixed: 'Is gá dóibh fanacht anseo.' },
+  // a copula phrase with le and no subject after it (a hint; the first sentence is Liam's, 2026-12-26, the others made up)
+  { section: '10.2.7', text: 'Is fuath le bean an tí.', rule: 'WEAKNOSUBJECT', words: 'Is fuath le bean an tí', fixed: null, reviewed: true },
+  { section: '10.2.7', text: 'Is fuath le Máire na gloine.', rule: 'WEAKNOSUBJECT', words: 'Is fuath le Máire na gloine', fixed: null },
+  { section: '10.2.7', text: 'Is maith le muintir na háite.', rule: 'WEAKNOSUBJECT', words: 'Is maith le muintir na háite', fixed: null },
+  { section: '10.2.7', text: 'Ní maith le bean an tí mhóir.', rule: 'WEAKNOSUBJECT', words: 'Ní maith le bean an tí mhóir', fixed: null },
+  { section: '10.2.7', text: 'Is fuath le Máire.', rule: 'WEAKNOSUBJECT', words: 'Is fuath le Máire', fixed: null },
+  { section: '10.2.7', text: 'Is maith le mo mháthair.', rule: 'WEAKNOSUBJECT', words: 'Is maith le mo mháthair', fixed: null },
+  { section: '10.2.7', text: 'Is fuath leis an bhfear.', rule: 'WEAKNOSUBJECT', words: 'Is fuath leis an bhfear', fixed: null },
   // obair is a noun after cuid, and takes the genitive (the sentence is made up)
   { section: '1.5.1(a)', text: 'Tá a chuid obair déanta.', rule: 'WEAKGENITIVE', words: 'chuid obair', fixed: null },
   // a short object pronoun after a prepositional pronoun or time adverb (a hint: usage, not CO17)
@@ -544,6 +552,7 @@ const clean: { text: string; note: string; reviewed?: boolean }[] = [
   { text: 'Tá sé sé bliana d\'aois.', note: 'Irish Sentence Bank: the pronoun sé and the number sé (DUBAILTE); Liam: that flag is wrong' },
   { text: 'Caithfidh tú tú féin a réiteach don scrúdú.', note: 'Irish Sentence Bank: subject tú and reflexive tú féin (DUBAILTE); Liam: that flag is wrong' },
   { text: 'Fógrófar torthaí an chomórtais amárach.', note: 'Irish Sentence Bank: amárach is an adverb of time, not an adjective (GENITIVE); Liam: that flag is wrong' },
+  { text: 'Is fuath le bean an tí an teach.', note: 'Liam, 2026-12-26: correct, the subject (an teach) follows the le phrase (WEAKNOSUBJECT)', reviewed: true },
   { text: 'Déantar an cháis seo ar fheirm.', note: 'Irish Sentence Bank: cáis (cheese), feminine nominative, not the genitive of cás (NOGENITIVE); Liam: that flag is wrong' },
   { text: 'Bhí gá le hoibrithe chun an talamh a ghlanadh agus na bairr a chur, a bhaint, agus a iompar.', note: 'Irish Sentence Bank: na bairr: the plural of barr (NOGENITIVE); Liam: that flag is wrong' },
   { text: 'Tá siad ag dul i líonmhaire ó bhliain go bliain.', note: 'Irish Sentence Bank: ag dul i líonmhaire, a fixed phrase (NOGENITIVE); Liam: that flag is wrong' },

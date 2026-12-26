@@ -8,11 +8,8 @@ CAIGHDEAN dearnadh -> ndearnadh | NIURU ndearnadh -> dearnadh	Cén uair a ndearn
 CAIGHDEAN gcúil -> gcúl | GENITIVE gcúl -> gcúil	de dheasca an sracfhéachaint ar gcúl
 CAIGHDEAN innille -> innill | GENITIVE innill -> innille	na caorach innill
 CAIGHDEAN neamh-aireach -> neamhaireach | CAIGHDEAN neamhaireach -> neamh-aireach	tiomáint neamhaireach
-GENITIVE namhaid -> namhad | NOGENITIVE namhad -> namhaid	trasna na namhad
 GENITIVE pras -> prais | NEAMHCHOIT prais -> pras	an achta pras
-NEAMHCHOIT deois -> deoise | NOGENITIVE deoise -> deois	ag na deoise
 NEAMHCHOIT gabhainn -> gabhann | URU gabhann -> ngabhann | NOGENITIVE ngabhann -> gabhainn	ag na gabhann
-NEEDART +na | BACHOIR na -> sna | BACHOIR in -> i | PREFIXH Alban -> hAlban | NOGENITIVE hAlban -> Albain | BACHOIR na -> an | BADART -an | BACHOIR sna -> san | BADART san -> in	in Alban
 NIAITCH hachrainn -> achrainn | PREFIXH achrainn -> hachrainn	ná achrainn sé
 NIAITCH hachrann -> achrann | PREFIXH achrann -> hachrann	ná achrann sé
 NISEIMHIU Dhéardaoin -> Déardaoin | SEIMHIU Déardaoin -> Dhéardaoin	ó Déardaoin
@@ -24,7 +21,6 @@ NISEIMHIU bhagartha -> bagartha | SEIMHIU bagartha -> bhagartha	ar bagartha
 NISEIMHIU bhailí -> bailí | SEIMHIU bailí -> bhailí	abairtí aintín bailí
 NISEIMHIU bhaineann -> baineann | SEIMHIU baineann -> bhaineann	ar baineann sé
 NISEIMHIU bhainfear -> bainfear | SEIMHIU bainfear -> bhainfear	ar bainfear sé
-NISEIMHIU bhanaltra -> banaltra | NOGENITIVE banaltra -> bhanaltra	ag na banaltra
 NISEIMHIU bheag -> beag | SEIMHIU beag -> bheag	abairtí aintín beag
 NISEIMHIU bheidh -> beidh | SEIMHIU beidh -> bheidh	Tá 3 ranná ar bheidh san fhoirm.
 NISEIMHIU bhí -> bí | SEIMHIU bí -> bhí	murach bí sé
@@ -32,7 +28,6 @@ NISEIMHIU chabhair -> cabhair | SEIMHIU cabhair -> chabhair	ná cabhair sé
 NISEIMHIU chabhrach -> cabhrach | SEIMHIU cabhrach -> chabhrach	ar cabhrach
 NISEIMHIU chabhróidh -> cabhróidh | SEIMHIU cabhróidh -> chabhróidh	ar cabhróidh sé
 NISEIMHIU chaitear -> caitear | SEIMHIU caitear -> chaitear	ar caitear sé
-NISEIMHIU chaoi -> caoi | NOGENITIVE caoi -> chaoi	ag na caoi
 NISEIMHIU chaoin -> caoin | SEIMHIU caoin -> chaoin	abairtí aintín caoin
 NISEIMHIU chaol -> caol | SEIMHIU caol -> chaol	abairtí aintín caol
 NISEIMHIU dhaingean -> daingean | SEIMHIU daingean -> dhaingean	abairtí aintín daingean
@@ -44,7 +39,6 @@ NISEIMHIU dhéan -> déan | SEIMHIU déan -> dhéan	murach dheir sé
 NISEIMHIU dhéarfadh -> déarfadh | SEIMHIU déarfadh -> dhéarfadh	ar déarfadh sé
 NISEIMHIU fhabhrach -> fabhrach | SEIMHIU fabhrach -> fhabhrach	abairtí aintín fabhrach
 NISEIMHIU fhada -> fada | SEIMHIU fada -> fhada	abairtí aintín fada
-NISEIMHIU fhaic -> faic | NOGENITIVE faic -> fhaic	ag na faic
 NISEIMHIU fhaigh -> faigh | SEIMHIU faigh -> fhaigh	ab faigh sé
 NISEIMHIU fhaigheann -> faigheann | SEIMHIU faigheann -> fhaigheann	ab faigheann sé
 NISEIMHIU fhaighimid -> faighimid | SEIMHIU faighimid -> fhaighimid	ab faighimid sé
@@ -59,14 +53,12 @@ NISEIMHIU ghafa -> gafa | SEIMHIU gafa -> ghafa	abairtí aintín gafa
 NISEIMHIU ghairid -> gairid | SEIMHIU gairid -> ghairid	abairtí aintín gairid
 NISEIMHIU ghann -> gann | SEIMHIU gann -> ghann	abairtí aintín gann
 NISEIMHIU gheal -> geal | SEIMHIU geal -> gheal	abairtí aintín geal
-NISEIMHIU ghloine -> gloine | NOGENITIVE gloine -> ghloine	ag na gloine
 NISEIMHIU ghloiní -> gloiní | SEIMHIU gloiní -> ghloiní	dhá gloiní
 NISEIMHIU mhaireann -> maireann | SEIMHIU maireann -> mhaireann	ar maireann sé
 NISEIMHIU mhairfidh -> mairfidh | SEIMHIU mairfidh -> mhairfidh	ar mairfidh sé
 NISEIMHIU mhaith -> maith | SEIMHIU maith -> mhaith	cha maith sé
 NISEIMHIU mhall -> mall | SEIMHIU mall -> mhall	abairtí aintín mall
 NISEIMHIU mhaol -> maol | SEIMHIU maol -> mhaol	abairtí aintín maol
-NISEIMHIU mheá -> meá | NOGENITIVE meá -> mheá	ag na meá
 NISEIMHIU mhór -> mór | SEIMHIU mór -> mhór	ní ba mhór ná sin
 NISEIMHIU phainéal -> painéal | SEIMHIU painéal -> phainéal	ná painéal sé
 NISEIMHIU phléifear -> pléifear | SEIMHIU pléifear -> phléifear	ar pléifear sé
@@ -87,7 +79,6 @@ NISEIMHIU thaoiseach -> taoiseach | SEIMHIU taoiseach -> thaoiseach	abairtí ain
 NISEIMHIU theann -> teann | SEIMHIU teann -> theann	abairtí aintín teann
 NISEIMHIU tháim -> táim | SEIMHIU táim -> tháim	ná táim sé
 NISEIMHIU tháthaítear -> táthaítear | SEIMHIU táthaítear -> tháthaítear	ar tátar sé
-NITEE tsaoire -> saoire | NOGENITIVE saoire -> tsaoire	ag na saoire
 NIURU dtabhartais -> tabhartais | URU tabhartais -> dtabhartais	cha tabhartais
 NIURU dtabhartas -> tabhartas | URU tabhartas -> dtabhartas	cha tabhartas
 NIURU dtaca -> taca | URU taca -> dtaca	cha taca
@@ -106,7 +97,6 @@ NIURU ndair -> dair | URU dair -> ndair	cha dair
 NIURU ndaracha -> daracha | URU daracha -> ndaracha	cha daracha
 NIURU ndeoise -> deoise | URU deoise -> ndeoise	cha deoise
 NIURU ndeoisí -> deoisí | URU deoisí -> ndeoisí	cha deoisí
-NOGENITIVE hachainí -> achainí | PREFIXH achainí -> hachainí	ag na achainí
 SEIMHIU bhfaigh -> fhaigh | URU fhaigh -> bhfaigh	an faigh sé
 SEIMHIU dtabhair -> thabhair | URU thabhair -> dtabhair	an tabhair sé
 SEIMHIU mbeir -> bheir | URU bheir -> mbeir	an dheir sé

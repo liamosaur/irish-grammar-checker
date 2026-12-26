@@ -304,8 +304,9 @@ export function lenite(w: string): string | null {
   return plain[0] + (allCaps(plain) ? 'H' : 'h') + plain.slice(1);
 }
 
-/** bhean -> bean. */
+/** bhean -> bean. Null for an eclipsed f (bhfear). */
 export function unlenite(w: string): string | null {
+  if (lc(w.slice(0, 3)) === 'bhf') return null;
   if (w.length > 1 && 'bcdfgmpst'.includes(lc(w[0])) && lc(w[1]) === 'h') return w[0] + w.slice(2);
   return null;
 }
@@ -421,7 +422,7 @@ export function proposeFix(rule: string, flagged: string, before = '', unit?: st
     if (!m) return null;
     const [, lead, art, gap, next, rest] = m;
     if (art.toLowerCase() === 'san') return rule === 'BADART' ? `${lead}${matchCase(art, 'in')}${gap}${next}${rest}` : null;
-    const plain = unlenite(next) ?? unTPrefix(next) ?? next;
+    const plain = unlenite(next) ?? uneclipse(next) ?? unTPrefix(next) ?? next;
     return `${lead}${matchCase(art, plain)}${rest}`;
   }
   // "Repeated word": keep one copy.

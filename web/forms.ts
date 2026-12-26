@@ -68,6 +68,7 @@ export class Forms {
   private nGenPl: Index = new Map(); // nominative plural -> genitive plural
   private nNomFromGen: Index = new Map(); // genitive singular -> nominative singular
   private nNomPlFromGenPl: Index = new Map(); // genitive plural -> nominative plural
+  private nNomBothFromGen: Index = new Map(); // genitive singular -> nominative singular, then plural
   private nPl: Index = new Map(); // nominative singular -> nominative plural
   private nSg: Index = new Map(); // nominative plural -> nominative singular
   private gender = new Map<string, string>(); // genitive singular form -> "m" | "f"
@@ -83,6 +84,8 @@ export class Forms {
       add(this.nGenPl, c, d, 'gpl', g);
       add(this.nNomFromGen, b, a, 'nsg', g);
       add(this.nNomPlFromGenPl, d, c, 'npl', g);
+      add(this.nNomBothFromGen, b, a, 'nsg', g);
+      add(this.nNomBothFromGen, b, c, 'npl', g);
       add(this.nPl, a, c, 'npl', g);
       add(this.nSg, c, a, 'nsg', g);
       if (g) for (const w of b) this.gender.set(w.toLowerCase(), g);
@@ -98,13 +101,16 @@ export class Forms {
   /**
    * Replacements for the last word of `flagged` that the rule asks for, or [] if there are none to
    * offer. A feminine genitive after the singular article replaces the article too (an Cháin ->
-   * na Cánach: CO17 1.5.2, bun na sráide).
+   * na Cánach: CO17 1.5.2, bun na sráide). The other way, a genitive singular after na that should
+   * not be a genitive is offered as the nominative singular, with an, and as the plural, which keeps
+   * na (liom na gloine -> liom an ghloine, liom na gloiní).
    */
   fixesFor(rule: string, flagged: string): string[] {
     const tokens = flagged.trim().split(/\s+/);
     const last = tokens[tokens.length - 1];
     const prev = tokens.length > 1 ? tokens[tokens.length - 2] : undefined;
     if (!last) return [];
+    const afterNa = prev?.toLowerCase() === 'na';
     let lookups: Index[];
     switch (rule) {
       case 'GENITIVE': {
@@ -116,7 +122,12 @@ export class Forms {
       // the hint for a noun after another noun (cóta mná; eochair an chairr): the genitive singular,
       // with the mutation the noun already has (redo below) or, after the article, the article's
       case 'WEAKGENITIVE': lookups = [this.nGen]; break;
-      case 'NOGENITIVE': case 'WEAKNOGENITIVE': lookups = [this.nNomFromGen, this.nNomPlFromGenPl]; break;
+      case 'NOGENITIVE': case 'WEAKNOGENITIVE': 
+        // na with eclipsis is the genitive plural (na gcomharsan), so that is looked up first
+        lookups = !afterNa ? [this.nNomFromGen, this.nNomPlFromGenPl]
+          : uneclipse(last) !== null ? [this.nNomPlFromGenPl, this.nNomBothFromGen]
+          : [this.nNomBothFromGen, this.nNomPlFromGenPl];
+        break;
       case 'UATHA': lookups = [this.nSg]; break;
       case 'IOLRA': lookups = [this.nPl]; break;
       case 'AIDIOLRA': lookups = [this.aPl]; break;
@@ -134,9 +145,11 @@ export class Forms {
         const out: string[] = [];
         for (const h of hits.values()) {
           const moved = afterArticle && h.role !== 'adj' ? articleForm(h.w, h.role, h.gender) : redo(h.w);
-          if (moved === null || moved.toLowerCase() === last.toLowerCase()) continue;
-          const femGen = afterArticle && prev!.toLowerCase() === 'an' && h.role === 'gsg' && h.gender === 'f';
-          const fix = femGen ? `${matchCase(prev!, 'na')} ${matchCase(last, moved)}` : matchCase(last, moved);
+          if (moved === null) continue;
+          // the article changes with the case: na before a feminine genitive, an before a nominative singular
+          const article = afterArticle && !afterNa && h.role === 'gsg' && h.gender === 'f' ? 'na' : afterNa && h.role === 'nsg' ? 'an' : null;
+          if (!article && moved.toLowerCase() === last.toLowerCase()) continue;
+          const fix = article ? `${matchCase(prev!, article)} ${matchCase(last, moved)}` : matchCase(last, moved);
           if (!out.includes(fix)) out.push(fix);
         }
         if (out.length) return out.slice(0, 3);

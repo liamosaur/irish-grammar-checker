@@ -162,6 +162,8 @@ describe('proposeFix', () => {
     assert.equal(proposeFix('BADART', 'An bharr'), 'Barr');
     assert.equal(proposeFix('BADART', 'san Iosrael'), 'in Iosrael');
     assert.equal(proposeFix('ONEART', 'an fear an phortaigh'), 'fear an phortaigh');
+    assert.equal(proposeFix('ONEART', 'an bhfear na gloine'), 'fear na gloine'); // bhf- is an eclipsed f, not a lenited b
+    assert.equal(proposeFix('ONEART', 'an gcathaoirleach na coiste'), 'cathaoirleach na coiste');
     assert.equal(proposeFix('BADART', 'ag an doras'), null);
   });
   it('removes a repeated word', () => {

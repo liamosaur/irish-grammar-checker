@@ -36,7 +36,7 @@ if (macros.some(([f, t]) => /[^\u0000-ÿ]/.test(f + t))) throw new Error('gramma
 
 // Words that the rules may use besides the macros: filled in below (CLAUSESTART ... VNLATER)
 // or by src/engine.ts when the rules load (VERBALNOUN, VNPLAIN, PASTSTEM).
-const PLACEHOLDERS = ['CLAUSESTART', 'CLAUSEEND', 'AFTERFEMNAME', 'AFTERNOUNANDGEN', 'AFTERNOUNANDADJS', 'AFTERTEN', 'AFTERMANNERNOUN', 'AFTERHEADNOUN', 'AFTEROBJECTVERB', 'AFTERCOPULA', 'VNLATER', 'VERBALNOUN', 'VNPLAIN', 'PASTSTEM', 'AFTERCONJ'];
+const PLACEHOLDERS = ['CLAUSESTART', 'CLAUSEEND', 'SENTENCEEND', 'AFTERFEMNAME', 'AFTERNOUNANDGEN', 'AFTERNOUNANDADJS', 'AFTERTEN', 'AFTERMANNERNOUN', 'AFTERHEADNOUN', 'AFTEROBJECTVERB', 'AFTERCOPULA', 'VNLATER', 'VERBALNOUN', 'VNPLAIN', 'PASTSTEM', 'AFTERCONJ'];
 
 // The rule files: grammar/<name>-ga.in (UTF-8; rules in Latin-1, comments in anything).
 // tools/upstream-diff.mjs lists the changes since the An Gramadóir commit they came from.
@@ -158,6 +158,8 @@ console.table(Object.fromEntries(Object.entries(extracted).map(([name, { rules }
 // the start of the sentence, or punctuation before the next word. The rule
 // syntax cannot say this (gin turns every "(" into "(?:", so no lookahead
 // or lookbehind), so the compiled word is replaced by one here.
+// SENTENCEEND, a last word, is the same for a full stop, ! or ? only: not a comma or colon, after
+// which the clause may go on (Is féidir leis an Ard-Chúirt: ...).
 // AFTERFEMNAME, also a first word, matches after a feminine singular noun and a
 // capitalised unknown word (a trade name: sa scarbhileog Excel chéanna). The
 // unknown word carries the word list's message, and an :OK removes only the first
@@ -189,8 +191,11 @@ console.table(Object.fromEntries(Object.entries(extracted).map(([name, { rules }
 // leis an leas eacnamaíoch i gcoitinne a oibriú). No punctuation and no personal verb in between;
 // VERBALNOUN is the list of verbal nouns the engine fills in at load (src/engine.ts).
 // The word as compiled in rialacha, and in aonchiall (where a word may still carry several tags).
-const CLAUSEEND_WORDS = [' <[A-DF-Z][^>]*>CLAUSEEND</[A-DF-Z]>', ' (?:<[/A-DF-Z][^>]*>)+CLAUSEEND</[A-DF-Z]>'];
-const CLAUSEEND_RE = '(?=[.,;:!?)"\']| </line>)'; // the checker sees curly quotes folded to ASCII
+const endWords = (w) => [` <[A-DF-Z][^>]*>${w}</[A-DF-Z]>`, ` (?:<[/A-DF-Z][^>]*>)+${w}</[A-DF-Z]>`];
+const ENDS = {
+  CLAUSEEND: '(?=[.,;:!?)"\']| </line>)', // the checker sees curly quotes folded to ASCII
+  SENTENCEEND: '(?=\\.(?! ?\\.)|[!?]| </line>)', // not three dots: the sentence is left open
+};
 const TOKEN = '(?:<E[^>]*>)?(?:<(?!V p=)[A-DF-Z][^>]*>[^<]+</[A-DF-Z]>|<B><Z>(?:<[^>]+>)+</Z>[^<]+</B>)(?:</E>)?';
 const WORD = (w) => `(?:<E[^>]*>)?(?:<[A-DF-Z][^>]*>|<B><Z>(?:<[^>]+>)+</Z>)${w}</[A-DF-Z]>(?:</E>)?`;
 // The verbal noun: a noun, or a word still ambiguous with a noun reading, not a finite verb (nuair a
@@ -222,12 +227,13 @@ for (const name of ['rialacha', 'aonchiall']) {
   const rules = extracted[name].rules;
   let n = 0;
   const fix = (rs) => rs.forEach((r) => {
-    if (typeof r.re === 'string' && r.re.includes('CLAUSEEND')) {
-      const word = CLAUSEEND_WORDS.find((w) => r.re.includes(w));
+    for (const [end, lookahead] of Object.entries(ENDS)) {
+      if (typeof r.re !== 'string' || !r.re.includes(end)) continue;
+      const word = endWords(end).find((w) => r.re.includes(w));
       const parts = word ? r.re.split(word) : [];
       // The compiler closes the match with ")" and, for error rules, "(?![<>])"; the lookahead goes before them.
-      if (parts.length !== 2 || !/^\)(\(\?!\[<>\]\))?$/.test(parts[1])) throw new Error(`${name}: CLAUSEEND must be the last word of a rule: ${r.re}`);
-      r.re = parts[0] + CLAUSEEND_RE + parts[1];
+      if (parts.length !== 2 || !/^\)(\(\?!\[<>\]\))?$/.test(parts[1])) throw new Error(`${name}: ${end} must be the last word of a rule: ${r.re}`);
+      r.re = parts[0] + lookahead + parts[1];
       n++;
     }
     if (typeof r.re === 'string' && r.re.includes('VNLATER')) {

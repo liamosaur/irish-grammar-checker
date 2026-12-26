@@ -89,6 +89,7 @@ WEAKNOUNVERB	unreviewed	A lenited noun opening a clause before the article: if a
 WEAKCOPULAB	unreviewed	Common in speech and informal writing. The Caighdeán writes \/\1\/ here (CO17 7.2.1B)	
 WEAKTEIGH	reviewed	Possibly the wrong verb: /théigh/ is the past of /téigh/, "to heat". If you mean "went", use \/\1\/	
 WEAKPRONOUNORDER	unreviewed	A short object pronoun (/é/, /í/, /iad/) usually goes later, at the end of the clause (/déan anois é/)	
+WEAKNOSUBJECT	unreviewed	Possibly incomplete: a copula phrase like this usually needs a subject after the phrase with /le/	
 NOAGVN	reviewed	Possibly unnecessary /ag/: after a copula phrase like this the verbal noun usually follows directly (/Ba mhian liom dul ann/)
 # Cornish language (not used for Irish)
 NESSATREYLYANS	inherited	Second (soft) mutation missing

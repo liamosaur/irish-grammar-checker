@@ -78,6 +78,12 @@ const CAIGHDEAN: [string, string, string, string][] = [
   ['NOGENITIVE', 'ag an fuinneoige', 'fhuinneog', 'an fhuinneog'],
   ['NOGENITIVE', 'ag an sráide', 'tsráid', 'an tsráid'],
   ['NOGENITIVE', 'ag an háite', 'áit', 'an áit'],
+  // and from a genitive singular after na: the article changes with the noun
+  ['NOGENITIVE', 'liom na gloine', 'an ghloine', 'liom an ghloine'],
+  ['NOGENITIVE', 'liom na scoile', 'an scoil', 'liom an scoil'],
+  ['NOGENITIVE', 'léi na sráide', 'an tsráid', 'léi an tsráid'],
+  ['NOGENITIVE', 'liom na hoíche', 'an oíche', 'liom an oíche'],
+  ['NOGENITIVE', 'liom na tine', 'an tine', 'liom an tine'],
   // 1G nominative plural ("na"): none before consonants, h- before vowels
   ['NOGENITIVE', 'ag na gcnoc', 'cnoic', 'na cnoic'],
   ['NOGENITIVE', 'ag na bhfuinneog', 'fuinneoga', 'na fuinneoga'],
@@ -91,6 +97,13 @@ describe('the first letter after the article follows An Caighdeán Oifigiúil', 
       assert.ok(withLastWord(flagged, want)?.endsWith(example), `${withLastWord(flagged, want)}`);
     });
   }
+});
+
+describe('an unneeded genitive singular after na', () => {
+  it('is offered as the singular with an, then as the plural', () => {
+    assert.deepEqual(forms.fixesFor('NOGENITIVE', 'liom na gloine'), ['an ghloine', 'gloiní']);
+    assert.deepEqual(forms.fixesFor('NOGENITIVE', 'liom na hoíche'), ['an oíche', 'hoícheanta']);
+  });
 });
 
 describe('genitive and plural fixes against the real engine', () => {

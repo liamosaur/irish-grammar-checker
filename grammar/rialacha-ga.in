@@ -1528,6 +1528,39 @@ INITIALMBAPOST:NIURU
 #. Is maith liom ag dul ar scoil.
 <V cop="y">ANYTHING</V> <[AN]>COPPREDVN</[AN]> <O>COPPREDPRON</O> <S>ag</S> <N>VERBALNOUN</N>:NOAGVN @copula-vn-no-ag
 <V cop="y">ANYTHING</V> <[AN]>COPPREDVN</[AN]> <O>COPPREDPRON</O> <S>ag</S> <N>obair</N>:NOAGVN @copula-vn-no-ag
+# A copula phrase with le needs a subject after the le phrase: what is liked, hated ... (CO17 10.2.7: Is
+# breá le Caoimhe a bheith ag seinm ceoil). Only a whole main clause that ends the sentence: in a
+# relative clause the subject comes before the copula, and after a colon or comma it may still follow.
+# Not after a pronoun of le: Is maith liom, Is maith leis can be whole answers (An maith le Jim tae?),
+# where a noun would not be repeated (Liam, 2026-12-26).
+# A noun after le with the article and a genitive is one noun phrase (bean an tí), not a subject:
+#. Is fuath le bean an tí.
+CLAUSESTART <V cop="y">COPMAIN</V> <[AN]>COPSUBJPRED</[AN]> <S>le</S> <[NY]>ANYTHING</[NY]> <T>ANYTHING</T> <NG>ANYTHING</NG> SENTENCEEND:WEAKNOSUBJECT @copula-subject-gen
+CLAUSESTART <V cop="y">COPMAIN</V> <[AN]>COPSUBJPRED</[AN]> <S>le</S> <[NY]>ANYTHING</[NY]> <T>ANYTHING</T> <NG>ANYTHING</NG> <AG>ANYTHING</AG> SENTENCEEND:WEAKNOSUBJECT @copula-subject-gen
+CLAUSESTART <V cop="y">COPMAIN</V> <[AN]>COPSUBJPRED</[AN]> <S>le</S> <[NY]>ANYTHING</[NY]> <A>ANYTHING</A> <T>ANYTHING</T> <NG>ANYTHING</NG> SENTENCEEND:WEAKNOSUBJECT @copula-subject-gen
+CLAUSESTART <V cop="y">COPMAIN</V> <[AN]>COPSUBJPRED</[AN]> <S>le</S> <[NY]>ANYTHING</[NY]> <A>ANYTHING</A> <T>ANYTHING</T> <NG>ANYTHING</NG> <AG>ANYTHING</AG> SENTENCEEND:WEAKNOSUBJECT @copula-subject-gen
+CLAUSESTART <V cop="y">COPMAIN</V> <[AN]>COPSUBJPRED</[AN]> <S>le</S> <[NY]>ANYTHING</[NY]> <[NY]>ANYTHING</[NY]> <T>ANYTHING</T> <NG>ANYTHING</NG> SENTENCEEND:WEAKNOSUBJECT @copula-subject-gen
+CLAUSESTART <V cop="y">COPMAIN</V> <[AN]>COPSUBJPRED</[AN]> <S>le</S> <[NY]>ANYTHING</[NY]> <[NY]>ANYTHING</[NY]> <T>ANYTHING</T> <NG>ANYTHING</NG> <AG>ANYTHING</AG> SENTENCEEND:WEAKNOSUBJECT @copula-subject-gen
+CLAUSESTART <V cop="y">COPMAIN</V> <[AN]>COPSUBJPRED</[AN]> <S>le</S> <D>ANYTHING</D> <[NY]>ANYTHING</[NY]> <T>ANYTHING</T> <NG>ANYTHING</NG> SENTENCEEND:WEAKNOSUBJECT @copula-subject-gen
+CLAUSESTART <V cop="y">COPMAIN</V> <[AN]>COPSUBJPRED</[AN]> <S>le</S> <D>ANYTHING</D> <[NY]>ANYTHING</[NY]> <T>ANYTHING</T> <NG>ANYTHING</NG> <AG>ANYTHING</AG> SENTENCEEND:WEAKNOSUBJECT @copula-subject-gen
+CLAUSESTART <V cop="y">COPMAIN</V> <[AN]>COPSUBJPRED</[AN]> <S>le</S> <D>ANYTHING</D> <[NY]>ANYTHING</[NY]> <A>ANYTHING</A> <T>ANYTHING</T> <NG>ANYTHING</NG> SENTENCEEND:WEAKNOSUBJECT @copula-subject-gen
+CLAUSESTART <V cop="y">COPMAIN</V> <[AN]>COPSUBJPRED</[AN]> <S>le</S> <D>ANYTHING</D> <[NY]>ANYTHING</[NY]> <A>ANYTHING</A> <T>ANYTHING</T> <NG>ANYTHING</NG> <AG>ANYTHING</AG> SENTENCEEND:WEAKNOSUBJECT @copula-subject-gen
+CLAUSESTART <V cop="y">COPMAIN</V> <[AN]>COPSUBJPRED</[AN]> <S>le</S> <D>ANYTHING</D> <[NY]>ANYTHING</[NY]> <[NY]>ANYTHING</[NY]> <T>ANYTHING</T> <NG>ANYTHING</NG> SENTENCEEND:WEAKNOSUBJECT @copula-subject-gen
+CLAUSESTART <V cop="y">COPMAIN</V> <[AN]>COPSUBJPRED</[AN]> <S>le</S> <D>ANYTHING</D> <[NY]>ANYTHING</[NY]> <[NY]>ANYTHING</[NY]> <T>ANYTHING</T> <NG>ANYTHING</NG> <AG>ANYTHING</AG> SENTENCEEND:WEAKNOSUBJECT @copula-subject-gen
+CLAUSESTART <V cop="y">COPMAIN</V> <[AN]>COPSUBJPRED</[AN]> <S>le</S> <[NY]>ANYTHING</[NY]> <[NY]>ANYTHING</[NY]> <[NY]>ANYTHING</[NY]> <T>ANYTHING</T> <NG>ANYTHING</NG> SENTENCEEND:WEAKNOSUBJECT @copula-subject-gen
+# The same after a noun or a name alone. Not where the last word may be the subject: two
+# nouns (Is maith le Máire capaill), leis an / leis na + a noun with no eclipsis (Is fuath leis an teach).
+#. Is fuath le Máire.
+CLAUSESTART <V cop="y">COPMAIN</V> <[AN]>COPSUBJPRED</[AN]> <S>le</S> <[NY]>ANYTHING</[NY]> SENTENCEEND:WEAKNOSUBJECT @copula-subject
+CLAUSESTART <V cop="y">COPMAIN</V> <[AN]>COPSUBJPRED</[AN]> <S>le</S> <D>ANYTHING</D> <N>ANYTHING</N> SENTENCEEND:WEAKNOSUBJECT @copula-subject
+CLAUSESTART <V cop="y">COPMAIN</V> <[AN]>COPSUBJPRED</[AN]> <S>le</S> <[NY]>ANYTHING</[NY]> (Ó|Ní|Nic|Mac|Mag|Uí|Mhic|de) <[NYX]>ANYTHING</[NYX]> SENTENCEEND:WEAKNOSUBJECT @copula-subject
+CLAUSESTART <V cop="y">COPMAIN</V> <[AN]>COPSUBJPRED</[AN]> <S>le</S> <N>ANYTHING</N> <A>LENITED</A> SENTENCEEND:WEAKNOSUBJECT @copula-subject
+CLAUSESTART <V cop="y">COPMAIN</V> <[AN]>COPSUBJPRED</[AN]> <S>le</S> <NCP>ANYTHING</NCP> <A pl="y" gnt="n">ANYTHING</A> SENTENCEEND:WEAKNOSUBJECT @copula-subject
+CLAUSESTART <V cop="y">COPMAIN</V> <[AN]>COPSUBJPRED</[AN]> leis [Aa]n <NCS>ECLIPSED</NCS> SENTENCEEND:WEAKNOSUBJECT @copula-subject
+# b' and the word after it are one word to the tagger (B'fhearr le Máire).
+CLAUSESTART <[AN]>[Bb]'COPSUBJPRED</[AN]> <S>le</S> <[NY]>ANYTHING</[NY]> SENTENCEEND:WEAKNOSUBJECT @copula-subject
+CLAUSESTART <[AN]>[Bb]'COPSUBJPRED</[AN]> <S>le</S> <D>ANYTHING</D> <N>ANYTHING</N> SENTENCEEND:WEAKNOSUBJECT @copula-subject
+CLAUSESTART <[AN]>[Bb]'COPSUBJPRED</[AN]> <S>le</S> <[NY]>ANYTHING</[NY]> <T>ANYTHING</T> <NG>ANYTHING</NG> SENTENCEEND:WEAKNOSUBJECT @copula-subject-gen
 # CB p.5 #17, note pronoun exception CB p.114
 #. Ba eol duit go hiomlán m'anam.
 # Before a noun or adjective beginning with a vowel or f, ba becomes b', and

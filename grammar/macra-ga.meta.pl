@@ -287,6 +287,12 @@ s/NIHADJS/(?:amháin|aon|ionann|iondúil|amhlaidh|annamh|eagal|oircheas)/g;
 # is fiú, is deacair, is furasta, is éasca, is mithid, is cuma dom). COPPREDPRON: the pronouns of
 # le and do, plain and emphatic. (grammar/rialacha-ga.in)
 s/COPPREDVN/(?:mh?aith|mh?ian|fh?earr|bh?reá|fh?uath|gh?ráin|h?aoibhinn|th?oil|h?áil|fh?éidir|ch?uimhin|ch?uma|gh?á|h?éigean|ch?eart|ch?óir|fh?iú|dh?eacair|fh?urasta|h?éasca|mh?ithid)/g;
+# COPSUBJPRED: those of them that take le and need a subject after it (Is breá le Caoimhe a bheith ag
+# seinm ceoil). Not cuma, which can stand without one (Is cuma liom), or féidir.
+# COPMAIN: the copula of a main clause, stated or asked; not más,
+# whose clause often leaves the subject out (más mian leat).
+s/COPSUBJPRED/(?:mh?aith|mh?ian|fh?earr|bh?reá|fh?uath|gh?ráin|h?aoibhinn|th?oil|h?áil|ch?uimhin)/g;
+s/COPMAIN/(?:[Ii]s|[Bb]a|[Nn]í|[Nn]íor|[Nn]íorbh|[Aa]n|[Aa]r|[Aa]rbh|[Nn]ach|[Nn]ár|[Nn]árbh)/g;
 s/COPPREDPRON/(?:liom|liomsa|leat|leatsa|leis|leisean|léi|léise|linn|linne|libh|libhse|leo|leosan|dom|domsa|duit|duitse|dó|dósan|di|dise|dúinn|dúinne|daoibh|daoibhse|dóibh|dóibhsean)/g;
 # The multiples of ten from fiche to nócha, with any initial mutation (CO17
 # 9.3.9). (grammar/rialacha-ga.in, grammar/aonchiall-ga.in)

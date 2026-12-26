@@ -1939,7 +1939,6 @@ wrong	h-	hard → ard	chomh	Bhí an crann crónghiúise chomh ard le foirgneamh 
 	lenition	bhileog → bileog	1	1 bileog ghlan	1 bhileog ghlan	9	9.8	169	2	-
 	lenition	chapall → capall	1	1 capall mór	1 chapall mór	9	9.3.8	151	2	-
 	lenition	fheirmeoir → feirmeoir	13	13 feirmeoir Éireannacha	13 fheirmeoir Éireannacha	9	9.8	169	3	-
-	lenition	bhfear → bfear	19	19 bfear ocracha	19 bhfear ocracha	9	9.4.4	160	3	flagged:DROCHMHOIRF
 	lenition	bhád → bád	191	191 bád costasach	191 bhád costasach	9	9.3.12	153	4	-
 	lenition	bhean → bean	2	2 bean bheaga	2 bhean bheaga	9	9.4.4	159	2	-
 	lenition	chupán → cupán	2	2 cupán ghlasa	2 chupán ghlasa	9	9.8	169	2	-
@@ -1954,7 +1953,6 @@ wrong	h-	hard → ard	chomh	Bhí an crann crónghiúise chomh ard le foirgneamh 
 	lenition	fhuinneog → fuinneog	44	44 fuinneog dhúnta	44 fhuinneog dhúnta	9	9.3.12	153	3	-
 	lenition	bhó → bó	53	53 bó mhóra	53 bhó mhóra	9	9.3.12	153	3	-
 	lenition	fhuinneog → fuinneog	55	55 fuinneog bhriste	55 fhuinneog bhriste	9	9.8	170	3	-
-	lenition	bhfeirmeoir → bfeirmeoir	7	7 bfeirmeoir shaibhre	7 bhfeirmeoir shaibhre	9	9.4.4	159	2	flagged:DROCHMHOIRF
 	lenition	dhuine → duine	76	76 duine ghnóthacha	76 dhuine ghnóthacha	9	9.3.12	153	3	-
 	lenition	mhéadar → méadar	95	95 méadar chearnacha	95 mhéadar chearnacha	9	9.3.12	153	3	-
 	lenition	bhailesean → bailesean	a	a bailesean	a bhailesean	8	8.3.1	133	2	flagged:CLAOCHLU
@@ -2000,27 +1998,6 @@ wrong	h-	hard → ard	chomh	Bhí an crann crónghiúise chomh ard le foirgneamh 
 	lenition	bheith → beith	a	Measfar é a beith arna thoghadh faoin Acht seo.	Measfar é a bheith arna thoghadh faoin Acht seo.	8	8.3.9	137	12	flagged:NEAMHCHOIT
 	lenition	bheith → beith	a	D'fhéadfadh adharcáin céadchosaigh a beith chomh fada lena chorp.	D'fhéadfadh adharcáin céadchosaigh a bheith chomh fada lena chorp.	10	10.2.8	179	37	flagged:NEAMHCHOIT
 	lenition	bheith → beith	a	Is breá le Caoimhe a beith ag seinm ceoil.	Is breá le Caoimhe a bheith ag seinm ceoil.	10	10.2.7	177	21	flagged:NEAMHCHOIT
-	lenition	bhfaca → bfaca	a	Cá ndeachaigh an fear a bfaca mé a mhac ag dul isteach san fhoirgneamh?	Cá ndeachaigh an fear a bhfaca mé a mhac ag dul isteach san fhoirgneamh?	11	11.7.2(b)	213	24	flagged:DROCHMHOIRF
-	lenition	bhfaca → bfaca	a	Nach í sin an bhean a bfaca an fear í?	Nach í sin an bhean a bhfaca an fear í?	11	11.6.1(b)(iii)	211	22	flagged:DROCHMHOIRF
-	lenition	bhfaighinn → bfaighinn	a	Fuair mé é in áit a mheas mé a bfaighinn é	Fuair mé é in áit a mheas mé a bhfaighinn é	11	11.4.3	209	31	flagged:DROCHMHOIRF
-	lenition	bhfeirm → bfeirm	a	Tá neart le déanamh ar a bfeirm siadsan.	Tá neart le déanamh ar a bhfeirm siadsan.	8	8.3.2	133	25	flagged:DROCHMHOIRF
-	lenition	bhfoilseofar → bfoilseofar	a	An bhfuil a fhios agat cén tráth a bfoilseofar é?	An bhfuil a fhios agat cén tráth a bhfoilseofar é?	11	11.3.1(g)	208	35	flagged:DROCHMHOIRF
-	lenition	bhforáiltear → bforáiltear	a	Ceadófar achomhairc a dhéanamh, ach amháin mar a bforáiltear a mhalairt.	Ceadófar achomhairc a dhéanamh, ach amháin mar a bhforáiltear a mhalairt.	11	11.3.1(i)	208	49	flagged:DROCHMHOIRF
-	lenition	bhfuair → bfuair	a	Sin é an múinteoir a bfuair mé litir uaidh.	Sin é an múinteoir a bhfuair mé litir uaidh.	11	11.6.1(b)(iii)	211	21	flagged:DROCHMHOIRF
-	lenition	bhfuil → bfuil	a	An é FSS a bfuil freagracht air as cúrsaí sláinte?	An é FSS a bhfuil freagracht air as cúrsaí sláinte?	3	3.2.2	42	11	flagged:MICHEART
-	lenition	bhfuil → bfuil	a	Nach iad sin na CINanna a bfuil dea-cháil orthu?	Nach iad sin na CINanna a bhfuil dea-cháil orthu?	3	3.2.3	43	26	flagged:MICHEART
-	lenition	bhfuil → bfuil	a	Tugadh aitheantas do ÍMAT mar chóras cánach a bfuil ag éirí go maith leis.	Tugadh aitheantas do ÍMAT mar chóras cánach a bhfuil ag éirí go maith leis.	3	3.2.1	41	46	flagged:MICHEART
-	lenition	bhfuil → bfuil	a	Cén chaoi a bfuil tú, a athair beag?	Cén chaoi a bhfuil tú, a athair beag?	4	4.3.3	59	12	flagged:MICHEART
-	lenition	bhfuil → bfuil	a	Cén chaoi a bfuil tú?	Cén chaoi a bhfuil tú?	6	6.1.1(d)	107	12	flagged:MICHEART
-	lenition	bhfuil → bfuil	a	Cé aige a bfuil na ticéid?	Cé aige a bhfuil na ticéid?	8	8.5.5	140	10	flagged:MICHEART
-	lenition	bhfuil → bfuil	a	Céard faoi a bfuil sibh ag caint?	Céard faoi a bhfuil sibh ag caint?	8	8.5.5	140	13	flagged:MICHEART
-	lenition	bhfuil → bfuil	a	an áit a bfuil sibh in bhur gcónaí	an áit a bhfuil sibh in bhur gcónaí	10	10.6.4	189	9	flagged:MICHEART
-	lenition	bhfuil → bfuil	a	Cén chaoi a bfuil tú?	Cén chaoi a bhfuil tú?	11	11.3.1(h)	208	12	flagged:MICHEART
-	lenition	bhfuil → bfuil	a	Faigheann sí gach a bfuil ag teastáil.	Faigheann sí gach a bhfuil ag teastáil.	11	11.9	218	20	flagged:MICHEART
-	lenition	bhfuil → bfuil	a	Ní maith liom an tslí a bfuil sé á chur i bhfeidhm.	Ní maith liom an tslí a bhfuil sé á chur i bhfeidhm.	11	11.9	218	24	flagged:MICHEART
-	lenition	bhfuil → bfuil	a	Sin an dóigh a bfuil sé anois.	Sin an dóigh a bhfuil sé anois.	11	11.9	218	15	flagged:MICHEART
-	lenition	bhfuil → bfuil	a	Tabhair sin don bhuachaill a bfuil slaghdán air.	Tabhair sin don bhuachaill a bhfuil slaghdán air.	11	11.1.5	203	29	flagged:MICHEART
-	lenition	bhfuilimid → bfuilimid	a	Sin é an ní a bfuilimid chun é a dhíol.	Sin é an ní a bhfuilimid chun é a dhíol.	11	11.6.1(b)(i)	210	14	flagged:DROCHMHOIRF
 	lenition	bhí → bí	a	Ba iad na hailtirí a bí i mbun an scrúdaithe.	Ba iad na hailtirí a bhí i mbun an scrúdaithe.	1	1.5.1	11	21	flagged:SEIMHIU
 	lenition	bhí → bí	a	Cé a bí a dhéanamh cáineadh?	Cé a bhí a dhéanamh cáineadh?	3	3.3.4	47	5	flagged:SEIMHIU
 	lenition	bhí → bí	a	Cé a bí a dhéanamh díscaoileadh?	Cé a bhí a dhéanamh díscaoileadh?	3	3.3.4	47	5	flagged:SEIMHIU
@@ -2401,7 +2378,6 @@ wrong	h-	hard → ard	chomh	Bhí an crann crónghiúise chomh ard le foirgneamh 
 	lenition	thug → tug	a	Is d’iníon Úna a tug mé an leabhar.	Is d’iníon Úna a thug mé an leabhar.	10	10.2.5	173	17	flagged:CAIGHDEAN
 	lenition	thuilleadh → tuilleadh	a	a tuilleadh	a thuilleadh	8	8.3.8	137	2	-
 	lenition	thuilleamh → tuilleamh	a	Ní foláir dúinn airgead a tuilleamh fearacht aon eagras.	Ní foláir dúinn airgead a thuilleamh fearacht aon eagras.	3	3.3.10	52	26	flagged:SEIMHIU
-	lenition	bhforbairt → bforbairt	á	Tá cláir faisnéise nua á bforbairt ag TG4.	Tá cláir faisnéise nua á bhforbairt ag TG4.	10	10.2.8	179	25	flagged:DROCHMHOIRF
 	lenition	chur → cur	á	Shílfeadh duine gurb éard atá á cur i gcéill agat ná go ndearnadh d’aon ghnó é.	Shílfeadh duine gurb éard atá á chur i gcéill agat ná go ndearnadh d’aon ghnó é.	8	8.6.3	140	32	-
 	lenition	chur → cur	á	Ní maith liom an tslí a bhfuil sé á cur i bhfeidhm.	Ní maith liom an tslí a bhfuil sé á chur i bhfeidhm.	11	11.9	218	36	-
 	lenition	dhéanamh → déanamh	á	Cad atá á déanamh le doras a ghluaisteáin?	Cad atá á dhéanamh le doras a ghluaisteáin?	3	3.3.1	44	10	-
@@ -2512,58 +2488,6 @@ wrong	h-	hard → ard	chomh	Bhí an crann crónghiúise chomh ard le foirgneamh 
 	lenition	bheirt → beirt	an	an beirt fhear chróga	an bheirt fhear chróga	9	9.4.3	159	3	flagged:SEIMHIU
 	lenition	bheirt → beirt	an	an beirt scoláirí chumasacha	an bheirt scoláirí chumasacha	9	9.8	169	3	flagged:SEIMHIU
 	lenition	bheirt → beirt	an	An bhfaca tú an beirt?	An bhfaca tú an bheirt?	9	9.4.2	154	16	flagged:SEIMHIU
-	lenition	bhfaca → bfaca	An	An bfaca tú an cóta mná sin?	An bhfaca tú an cóta mná sin?	3	3.1.9	40	3	flagged:DROCHMHOIRF
-	lenition	bhfaca → bfaca	An	An bfaca tú an t-eitleán mór sin?	An bhfaca tú an t-eitleán mór sin?	3	3.1.2	37	3	flagged:DROCHMHOIRF
-	lenition	bhfaca → bfaca	An	An bfaca tú a carr sise?	An bhfaca tú a carr sise?	8	8.3.2	133	3	flagged:DROCHMHOIRF
-	lenition	bhfaca → bfaca	An	An bfaca tú clár na dtorthaí aréir?	An bhfaca tú clár na dtorthaí aréir?	8	8.2.3	131	3	flagged:DROCHMHOIRF
-	lenition	bhfaca → bfaca	An	An bfaca tú mo chinnse?	An bhfaca tú mo chinnse?	8	8.3.4	135	3	flagged:DROCHMHOIRF
-	lenition	bhfaca → bfaca	An	An bfaca tú mo mhálasa?	An bhfaca tú mo mhálasa?	8	8.3.1	133	3	flagged:DROCHMHOIRF
-	lenition	bhfaca → bfaca	An	An bfaca tú an bheirt?	An bhfaca tú an bheirt?	9	9.4.2	154	3	flagged:DROCHMHOIRF
-	lenition	bhfaca → bfaca	An	An bfaca tú an gluaisteán a thiomáineann sí?	An bhfaca tú an gluaisteán a thiomáineann sí?	10	10.4.1	186	3	flagged:DROCHMHOIRF
-	lenition	bhfaca → bfaca	An	An bfaca tú carr Phóil Mhic Cearáin?	An bhfaca tú carr Phóil Mhic Cearáin?	10	10.2.11	182	3	flagged:DROCHMHOIRF
-	lenition	bhfaca → bfaca	An	An bfaca tú eireaball an tsionnaigh?	An bhfaca tú eireaball an tsionnaigh?	10	10.10.1	192	3	flagged:DROCHMHOIRF
-	lenition	bhfaca → bfaca	An	An bfaca tú an cóta nua a fuair mé?	An bhfaca tú an cóta nua a fuair mé?	11	11.7.1(a)	213	3	flagged:DROCHMHOIRF
-	lenition	bhfarraige → bfarraige	an	thar an bfarraige chiúin	thar an bhfarraige chiúin	1	1.4.1	8	8	flagged:DROCHMHOIRF
-	lenition	bhfasach → bfasach	an	leis an bfasach cruinn	leis an bhfasach cruinn	1	1.4.1	8	8	flagged:DROCHMHOIRF
-	lenition	bhfear → bfear	an	ag an bfear maith	ag an bhfear maith	1	1.4.1	8	6	flagged:DROCHMHOIRF
-	lenition	bhfear → bfear	an	ag an bfear beag	ag an bhfear beag	4	4.7	64	6	flagged:DROCHMHOIRF
-	lenition	bhfear → bfear	an	ar an bfear beag	ar an bhfear beag	4	4.2.4	58	6	flagged:DROCHMHOIRF
-	lenition	bhfear → bfear	an	Labhair leis an bfear sin is uncail leat.	Labhair leis an bhfear sin is uncail leat.	7	7.2.3	122	16	flagged:DROCHMHOIRF
-	lenition	bhfeiceann → bfeiceann	An	An bfeiceann tú an pháirc úd thall?	An bhfeiceann tú an pháirc úd thall?	4	4.10	67	3	flagged:DROCHMHOIRF
-	lenition	bhfeiceann → bfeiceann	An	An bfeiceann tú an fear amach?	An bhfeiceann tú an fear amach?	6	6.1.1(j)	108	3	flagged:DROCHMHOIRF
-	lenition	bhféile → bféile	an	Cuireadh tús leis an bféile seachtaine le hócáid i dteach an Mhéara.	Cuireadh tús leis an bhféile seachtaine le hócáid i dteach an Mhéara.	10	10.2.7	178	21	flagged:DROCHMHOIRF
-	lenition	bhfoireann → bfoireann	an	Tá siad ag tabhairt aghaidh ar an bfoireann eile anois.	Tá siad ag tabhairt aghaidh ar an bhfoireann eile anois.	3	3.3.5	48	34	flagged:DROCHMHOIRF
-	lenition	bhfoireann → bfoireann	an	Bhí fóram ann trínar ghnách leis an bfoireann ceisteanna a ardú.	Bhí fóram ann trínar ghnách leis an bhfoireann ceisteanna a ardú.	7	7.3.2	127	36	flagged:DROCHMHOIRF
-	lenition	bhfuair → bfuair	An	An bfuair tú cuid den airgead?	An bhfuair tú cuid den airgead?	3	3.1.10	40	3	flagged:DROCHMHOIRF
-	lenition	bhfuair → bfuair	An	An bfuair sé barraíocht bia?	An bhfuair sé barraíocht bia?	10	10.2.7	176	3	flagged:DROCHMHOIRF
-	lenition	bhfuair → bfuair	An	An bfuair tú aon bheart sa phost?	An bhfuair tú aon bheart sa phost?	10	10.2.3	172	3	flagged:DROCHMHOIRF
-	lenition	bhfuil → bfuil	An	An bfuil leigheas ar an titimeas?	An bhfuil leigheas ar an titimeas?	1	1.1.5(m)	5	3	flagged:MICHEART
-	lenition	bhfuil → bfuil	An	An bfuil an cur chuige bunaithe ar an Ionstraim Eorpach Aonair?	An bhfuil an cur chuige bunaithe ar an Ionstraim Eorpach Aonair?	3	3.2.1	42	3	flagged:MICHEART
-	lenition	bhfuil → bfuil	An	An bfuil an fhoráil sin faoi réir aon chomhaontuithe fostaíochta?	An bhfuil an fhoráil sin faoi réir aon chomhaontuithe fostaíochta?	3	3.3.10	52	3	flagged:MICHEART
-	lenition	bhfuil → bfuil	An	An bfuil an tArd-Rúnaí ag dréachtú an ordaithe?	An bhfuil an tArd-Rúnaí ag dréachtú an ordaithe?	3	3.3.4	48	3	flagged:MICHEART
-	lenition	bhfuil → bfuil	An	An bfuil sé chun iomáint le Corcaigh?	An bhfuil sé chun iomáint le Corcaigh?	3	3.3.3	46	3	flagged:MICHEART
-	lenition	bhfuil → bfuil	An	An bfuil sí ag imirt peile leis na comharsana?	An bhfuil sí ag imirt peile leis na comharsana?	3	3.3.5	49	3	flagged:MICHEART
-	lenition	bhfuil → bfuil	An	An bfuil sí ag imirt peile?	An bhfuil sí ag imirt peile?	3	3.3.5	49	3	flagged:MICHEART
-	lenition	bhfuil → bfuil	An	An bfuil sí ag réiteach aon straitéis chun déileáil leis?	An bhfuil sí ag réiteach aon straitéis chun déileáil leis?	3	3.3.9	51	3	flagged:MICHEART
-	lenition	bhfuil → bfuil	An	An bfuil siad ag geallúint an airgid dúinn?	An bhfuil siad ag geallúint an airgid dúinn?	3	3.3.2	45	3	flagged:MICHEART
-	lenition	bhfuil → bfuil	An	An bfuil siad ag tógáil aon fhoirgnimh faoi láthair?	An bhfuil siad ag tógáil aon fhoirgnimh faoi láthair?	3	3.3.9	51	3	flagged:MICHEART
-	lenition	bhfuil → bfuil	An	An bfuil tú ag iarraidh éirí?	An bhfuil tú ag iarraidh éirí?	3	3.3.4	47	3	flagged:MICHEART
-	lenition	bhfuil → bfuil	An	An bfuil tú ag iarraidh pósadh?	An bhfuil tú ag iarraidh pósadh?	3	3.3.4	47	3	flagged:MICHEART
-	lenition	bhfuil → bfuil	An	An bfuil tú ag iarraidh suí?	An bhfuil tú ag iarraidh suí?	3	3.3.4	47	3	flagged:MICHEART
-	lenition	bhfuil → bfuil	An	An bfuil Tuarascáil Bhliantúil 2015 réidh?	An bhfuil Tuarascáil Bhliantúil 2015 réidh?	3	3.1.8	39	3	flagged:MICHEART
-	lenition	bhfuil → bfuil	An	An bfuil an bhean sin saibhir?	An bhfuil an bhean sin saibhir?	4	4.11	67	3	flagged:MICHEART
-	lenition	bhfuil → bfuil	An	An bfuil tú ag dul amach don oíche?	An bhfuil tú ag dul amach don oíche?	6	Tábla 6A	110	3	flagged:MICHEART
-	lenition	bhfuil → bfuil	An	An bfuil tú ag dul isteach sa teach?	An bhfuil tú ag dul isteach sa teach?	6	Tábla 6A	110	3	flagged:MICHEART
-	lenition	bhfuil → bfuil	An	An bfuil tú ag dul siar anocht?	An bhfuil tú ag dul siar anocht?	6	Tábla 6B	110	3	flagged:MICHEART
-	lenition	bhfuil → bfuil	An	An bfuil an té arb eol dó an freagra sa seomra?	An bhfuil an té arb eol dó an freagra sa seomra?	7	7.2.4	123	3	flagged:MICHEART
-	lenition	bhfuil → bfuil	An	An bfuil an obair á déanamh agaibh?	An bhfuil an obair á déanamh agaibh?	8	8.3.5	135	3	flagged:MICHEART
-	lenition	bhfuil → bfuil	An	An bfuil siúd amhlaidh?	An bhfuil siúd amhlaidh?	8	8.6.1	140	3	flagged:MICHEART
-	lenition	bhfuil → bfuil	An	An bfuil an ordóg coise do do chrá?	An bhfuil an ordóg coise do do chrá?	10	10.2.7	177	3	flagged:MICHEART
-	lenition	bhfuil → bfuil	An	An bfuil aon saill sa bhia sin?	An bhfuil aon saill sa bhia sin?	10	10.10.2	192	3	flagged:MICHEART
-	lenition	bhfuil → bfuil	An	An bfuil a fhios agat cén tráth a bhfoilseofar é?	An bhfuil a fhios agat cén tráth a bhfoilseofar é?	11	11.3.1(g)	208	3	flagged:MICHEART
-	lenition	bhfuil → bfuil	An	An bfuil a fhios agat cén tráth a fhoilseofar é?	An bhfuil a fhios agat cén tráth a fhoilseofar é?	11	11.2.1(e)	204	3	flagged:MICHEART
-	lenition	bhfuil → bfuil	An	An bfuil aon duine nár tháinig abhaile ón gceolchoirm fós?	An bhfuil aon duine nár tháinig abhaile ón gceolchoirm fós?	11	11.6.2(a)(ii)	212	3	flagged:MICHEART
-	lenition	bhfuinneog → bfuinneog	an	tríd an bfuinneog ghorm	tríd an bhfuinneog ghorm	1	1.4.1	8	8	flagged:DROCHMHOIRF
 	lenition	bhia → bia	an	Tá praghas an bia ghann ag ardú gach lá.	Tá praghas an bhia ghann ag ardú gach lá.	4	4.4.1	61	14	flagged:SEIMHIU
 	lenition	Bhille → Bille	an	um an Bille fhada	um an Bhille fhada	1	1.7.3	16	6	flagged:URU
 	lenition	bhó → bó	an	an bó álainn	an bhó álainn	4	4.7	64	3	flagged:SEIMHIU
@@ -2913,7 +2837,6 @@ wrong	h-	hard → ard	chomh	Bhí an crann crónghiúise chomh ard le foirgneamh 
 	lenition	fhearr → fearr	Arbh	Arbh fearr é mar atá sé?	Arbh fhearr é mar atá sé?	7	7.2.1	117	5	flagged:SEIMHIU
 	lenition	fhiú → fiú	arbh	Léigh sí gach leabhar arbh fiú trácht air.	Léigh sí gach leabhar arbh fhiú trácht air.	7	7.2.4	123	27	flagged:SEIMHIU
 	lenition	fhiú → fiú	arbh	Níor tharla aon ní arbh fiú trácht air.	Níor tharla aon ní arbh fhiú trácht air.	11	11.8.3	215	24	flagged:SEIMHIU
-	lenition	bhfoilsiú → bfoilsiú	arna	doiciméid arna bfoilsiú	doiciméid arna bhfoilsiú	8	8.3.9	137	15	flagged:DROCHMHOIRF
 	lenition	thoghadh → toghadh	arna	Measfar é a bheith arna toghadh faoin Acht seo.	Measfar é a bheith arna thoghadh faoin Acht seo.	8	8.3.9	137	24	-
 	lenition	bheith → beith	as	as beith	as bheith	5	Tábla 5P	91	3	flagged:NEAMHCHOIT
 	lenition	thú → tú	as	Cárb as tú?	Cárb as thú?	8	8.5.4	139	8	-
@@ -3073,28 +2996,6 @@ wrong	h-	hard → ard	chomh	Bhí an crann crónghiúise chomh ard le foirgneamh 
 	lenition	chéanna → céanna	bpáirc	as an bpáirc céanna	as an bpáirc chéanna	1	1.4.1	8	13	flagged:SEIMHIU
 	lenition	cheacht → ceacht	bun	Chuir sé réalta órga ag bun ceacht gach linbh.	Chuir sé réalta órga ag bun cheacht gach linbh.	3	3.3.1	44	28	-
 	lenition	fhoireann → foireann	bus	Bhí bus foireann Chorcaí ann.	Bhí bus fhoireann Chorcaí ann.	3	3.3.1	44	8	-
-	lenition	bhfacamar → bfacamar	Cá	Cá bfacamar cheana é?	Cá bhfacamar cheana é?	5	5.4.5(a)	88	3	flagged:DROCHMHOIRF
-	lenition	bhfios → bfios	Cá	Cá bfios dom?	Cá bhfios dom?	10	10.6.5	190	3	flagged:DROCHMHOIRF
-	lenition	bhfuair → bfuair	Cá	Cá bfuair tú an t-airgead?	Cá bhfuair tú an t-airgead?	10	10.9.1	192	3	flagged:DROCHMHOIRF
-	lenition	bhfuil → bfuil	Cá	Cá bfuil an Príomh-Oifigeach Feidhmiúcháin?	Cá bhfuil an Príomh-Oifigeach Feidhmiúcháin?	1	1.1.5(a)	1	3	flagged:MICHEART
-	lenition	bhfuil → bfuil	Cá	Cá bfuil an t-ionad diúscartha crann Nollag?	Cá bhfuil an t-ionad diúscartha crann Nollag?	3	3.3.12	53	3	flagged:MICHEART
-	lenition	bhfuil → bfuil	Cá	Cá bfuil an tIonad Nuálaíochta Gnó?	Cá bhfuil an tIonad Nuálaíochta Gnó?	3	3.3.12	53	3	flagged:MICHEART
-	lenition	bhfuil → bfuil	Cá	Cá bfuil an uimhir PSP a tugadh duit?	Cá bhfuil an uimhir PSP a tugadh duit?	3	3.2.3	43	3	flagged:MICHEART
-	lenition	bhfuil → bfuil	Cá	Cá bfuil bainisteoir an óstáin?	Cá bhfuil bainisteoir an óstáin?	3	3.3.1	44	3	flagged:MICHEART
-	lenition	bhfuil → bfuil	Cá	Cá bfuil príomhoifig Bóthar?	Cá bhfuil príomhoifig Bóthar?	3	3.3.2	46	3	flagged:MICHEART
-	lenition	bhfuil → bfuil	Cá	Cá bfuil tiománaí Thraein 20?	Cá bhfuil tiománaí Thraein 20?	3	3.3.1	44	3	flagged:MICHEART
-	lenition	bhfuil → bfuil	Cá	Cá bfuil athair an fhir chóir?	Cá bhfuil athair an fhir chóir?	4	4.5.1	63	3	flagged:MICHEART
-	lenition	bhfuil → bfuil	Cá	Cá bfuil athair na mná cáiliúla?	Cá bhfuil athair na mná cáiliúla?	4	4.5.1	63	3	flagged:MICHEART
-	lenition	bhfuil → bfuil	Cá	Cá bfuil na fir cháiliúla agus na mná dathúla?	Cá bhfuil na fir cháiliúla agus na mná dathúla?	4	4.5.2	63	3	flagged:MICHEART
-	lenition	bhfuil → bfuil	Cá	Cá bfuil na peileadóirí clúiteacha?	Cá bhfuil na peileadóirí clúiteacha?	4	4.4.3	62	3	flagged:MICHEART
-	lenition	bhfuil → bfuil	cá	cá bfuil	cá bhfuil	6	6.1.1(d)	107	3	flagged:MICHEART
-	lenition	bhfuil → bfuil	Cá	Cá bfuil na daoine nár mhaith leo labhairt?	Cá bhfuil na daoine nár mhaith leo labhairt?	7	7.2.4	123	3	flagged:MICHEART
-	lenition	bhfuil → bfuil	Cá	Cá bfuil a cóipleabhar siúd?	Cá bhfuil a cóipleabhar siúd?	8	8.6.1	140	3	flagged:MICHEART
-	lenition	bhfuil → bfuil	Cá	Cá bfuil bhur gcuidse?	Cá bhfuil bhur gcuidse?	8	8.3.4	135	3	flagged:MICHEART
-	lenition	bhfuil → bfuil	Cá	Cá bfuil tú ag dul?	Cá bhfuil tú ag dul?	8	8.5.1	139	3	flagged:MICHEART
-	lenition	bhfuil → bfuil	Cá	Cá bfuil bhur dtríú haiste don tionscadal?	Cá bhfuil bhur dtríú haiste don tionscadal?	10	10.7	190	3	flagged:MICHEART
-	lenition	bhfuil → bfuil	Cá	Cá bfuil an bhean ar bronnadh céim uirthi?	Cá bhfuil an bhean ar bronnadh céim uirthi?	11	11.6.1(b)(ii)	211	3	flagged:MICHEART
-	lenition	bhfuil → bfuil	Cá	Cá bfuil an madra a fuair sí?	Cá bhfuil an madra a fuair sí?	11	11.1.4	203	3	flagged:MICHEART
 	lenition	fhad → fad	Cá	Cá fad a bhí sibh ann?	Cá fhad a bhí sibh ann?	11	11.9	217	3	flagged:SEIMHIU
 	lenition	mhéad → méad	Cá	Cá méad stát atá in SAM?	Cá mhéad stát atá in SAM?	10	10.6.4	189	3	flagged:SEIMHIU
 	lenition	mhéad → méad	Cá	Cá méad leabhar atá agat?	Cá mhéad leabhar atá agat?	11	11.9	217	3	flagged:SEIMHIU
@@ -3281,11 +3182,6 @@ wrong	h-	hard → ard	chomh	Bhí an crann crónghiúise chomh ard le foirgneamh 
 	lenition	ghnó → gnó	d’aon	Shílfeadh duine gurb éard atá á chur i gcéill agat ná go ndearnadh d’aon gnó é.	Shílfeadh duine gurb éard atá á chur i gcéill agat ná go ndearnadh d’aon ghnó é.	8	8.6.3	140	73	flagged:SEIMHIU
 	lenition	Bhus → Bus	d’fhoireann	Tugadh ardmholadh d’fhoireann Bus 16.	Tugadh ardmholadh d’fhoireann Bhus 16.	3	3.1.2	38	30	-
 	lenition	bhaile → baile	d’obair	Ar chríochnaigh tú d’obair baile?	Ar chríochnaigh tú d’obair bhaile?	10	10.2.7	175	27	flagged:WEAKSEIMHIUGEN
-	lenition	bhfaca → bfaca	dá	Is í an t-imreoir sacair is gasta dá bfaca mé riamh í.	Is í an t-imreoir sacair is gasta dá bhfaca mé riamh í.	3	3.1.6	39	37	flagged:DROCHMHOIRF
-	lenition	bhfaighinn → bfaighinn	dá	Ba bheag an chabhair dom é dá bfaighinn in am é fiú.	Ba bheag an chabhair dom é dá bhfaighinn in am é fiú.	7	7.2.1	117	30	flagged:DROCHMHOIRF
-	lenition	bhféadfadh → bféadfadh	dá	Sin í an bhean a rachadh a hiníon go dtí an cluiche dá bféadfadh sí.	Sin í an bhean a rachadh a hiníon go dtí an cluiche dá bhféadfadh sí.	11	11.6.1(b)(i)	210	55	flagged:DROCHMHOIRF
-	lenition	bhféadfadh → bféadfadh	dá	Sin í an bhean a rachadh go dtí an cluiche dá bféadfadh sí.	Sin í an bhean a rachadh go dtí an cluiche dá bhféadfadh sí.	11	11.6.1(a)(i)	210	46	flagged:DROCHMHOIRF
-	lenition	bhfuil → bfuil	dá	Deirtear gurb iad a gcácaí siúd na cácaí is deise dá bfuil ann.	Deirtear gurb iad a gcácaí siúd na cácaí is deise dá bhfuil ann.	10	10.6.2	188	53	flagged:MICHEART
 	lenition	bhliain → bliain	dá	tréimhse an dá bliain déag fhada	tréimhse an dá bhliain déag fhada	9	9.3.7	150	15	flagged:SEIMHIU
 	lenition	bhó → bó	dá	luach an dá bó bhána	luach an dá bhó bhána	10	10.3.1	183	12	flagged:SEIMHIU
 	lenition	bhord → bord	dá	an dá bord is tríocha	an dá bhord is tríocha	9	9.3.10	152	6	flagged:SEIMHIU
@@ -3387,7 +3283,6 @@ wrong	h-	hard → ard	chomh	Bhí an crann crónghiúise chomh ard le foirgneamh 
 	lenition	thapa → tapa	déag	cultacha aon imreoir déag tapa	cultacha aon imreoir déag thapa	9	9.4.3	159	26	-
 	lenition	throma → troma	déag	ag oscailt an aon fhuinneog déag troma	ag oscailt an aon fhuinneog déag throma	9	9.3.7	150	33	-
 	lenition	chineálta → cineálta	deartháir	ón deartháir cineálta	ón deartháir chineálta	1	1.7.6	18	13	-
-	lenition	bhfuinneog → bfuinneog	deich	na deich bfuinneog	na deich bhfuinneog	9	9.3.5	149	9	flagged:DROCHMHOIRF
 	lenition	mhór → mór	deighilt	roimh an deighilt mór	roimh an deighilt mhór	1	1.7.6	18	18	flagged:SEIMHIU
 	lenition	thiar → tiar	deireadh	Ar deireadh tiar thall, fuair sé iad.	Ar deireadh thiar thall, fuair sé iad.	8	8.2.5	132	12	flagged:CAIGHDEAN
 	lenition	dhoras → doras	deisiú	Tá an meicneoir ag deisiú doras a ghluaisteáin.	Tá an meicneoir ag deisiú dhoras a ghluaisteáin.	3	3.3.1	44	26	-
@@ -3408,9 +3303,6 @@ wrong	h-	hard → ard	chomh	Bhí an crann crónghiúise chomh ard le foirgneamh 
 	lenition	fhuar → fuar	deoch	sa deoch fuar	sa deoch fhuar	1	1.7.6	18	9	flagged:SEIMHIU
 	lenition	bhád → bád	dhá	dhá bád	dhá bhád	9	9.3.1	145	4	flagged:SEIMHIU
 	lenition	bhád → bád	dhá	dhá bád déag	dhá bhád déag	9	9.3.1	145	4	flagged:SEIMHIU
-	lenition	bhfeirm → bfeirm	dhá	a dhá bfeirm	a dhá bhfeirm	8	8.3.3	134	6	flagged:DROCHMHOIRF
-	lenition	bhfeirm → bfeirm	dhá	ár dhá bfeirm	ár dhá bhfeirm	8	8.3.3	134	7	flagged:DROCHMHOIRF
-	lenition	bhfeirm → bfeirm	dhá	bhur dhá bfeirm	bhur dhá bhfeirm	8	8.3.3	134	9	flagged:DROCHMHOIRF
 	lenition	bhilliún → billiún	dhá	dhá billiún	dhá bhilliún	9	9.2.2	143	4	flagged:SEIMHIU
 	lenition	bhliain → bliain	dhá	dhá bliain	dhá bhliain	9	9.3.2	146	4	flagged:SEIMHIU
 	lenition	bhó → bó	dhá	dhá bó bhána	dhá bhó bhána	10	10.3.1	183	4	flagged:SEIMHIU
@@ -3503,7 +3395,6 @@ wrong	h-	hard → ard	chomh	Bhí an crann crónghiúise chomh ard le foirgneamh 
 	lenition	bhean → bean	don	don bean bheag	don bhean bheag	4	4.7	64	4	flagged:SEIMHIU
 	lenition	bhean → bean	don	don bean ghairmiúil	don bhean ghairmiúil	4	4.7	64	4	flagged:SEIMHIU
 	lenition	bheirt → beirt	don	don beirt óga	don bheirt óga	9	9.4.2	155	4	flagged:SEIMHIU
-	lenition	bhfear → bfear	don	don bfear	don bhfear	1	1.4.4	10	4	flagged:DROCHMHOIRF
 	lenition	bhliain → bliain	don	Cuireadh iniúchadh i gcrích don bliain dar chríoch an 8 Márta 1998.	Cuireadh iniúchadh i gcrích don bhliain dar chríoch an 8 Márta 1998.	7	7.3.2	127	32	flagged:SEIMHIU
 	lenition	bhuachaill → buachaill	don	Tabhair sin don buachaill a bhfuil slaghdán air.	Tabhair sin don bhuachaill a bhfuil slaghdán air.	11	11.1.5	203	16	flagged:SEIMHIU
 	lenition	chailín → cailín	don	Síle is ainm don cailín sin.	Síle is ainm don chailín sin.	4	4.10	67	17	flagged:SEIMHIU
@@ -3561,11 +3452,8 @@ wrong	h-	hard → ard	chomh	Bhí an crann crónghiúise chomh ard le foirgneamh 
 	lenition	ghéarchéim → géarchéim	faoi	Labhair sé faoi géarchéim an séú haois déag.	Labhair sé faoi ghéarchéim an séú haois déag.	10	10.10.2	192	16	flagged:SEIMHIU
 	lenition	ghlas → glas	faoi	Ní mór doirse an dá theach bheaga a chur faoi glas.	Ní mór doirse an dá theach bheaga a chur faoi ghlas.	10	10.3.1	183	46	flagged:SEIMHIU
 	lenition	Mhuire → Muire	faoi	Tá leabhar faoi Muire, Máthair Dé, scríofa aige.	Tá leabhar faoi Mhuire, Máthair Dé, scríofa aige.	10	10.2.10	181	16	-
-	lenition	bhfilíocht → bfilíocht	faoin	An rud is deacra faoin bfilíocht, a léamh mar is cóir.	An rud is deacra faoin bhfilíocht, a léamh mar is cóir.	4	4.8.1	66	23	flagged:DROCHMHOIRF
-	lenition	bhfógra → bfógra	faoin	faoin bfógra práinneach	faoin bhfógra práinneach	1	1.4.1	8	6	flagged:DROCHMHOIRF
 	lenition	fhógra → fógra	faoin	faoin fógra phráinneach	faoin fhógra phráinneach	1	1.7.3	16	6	flagged:URU
 	lenition	ghrian → grian	faoin	faoin grian bhreá	faoin ghrian bhreá	1	1.7.3	16	6	flagged:URU
-	lenition	bhfuil → bfuil	faoina	Cuir ríomhphost chugam faoina bfuil socraithe agat.	Cuir ríomhphost chugam faoina bhfuil socraithe agat.	8	8.3.8	137	30	flagged:MICHEART
 	lenition	mhac → mac	faoina	Labhair sé faoina mac.	Labhair sé faoina mhac.	8	8.3.8	136	18	-
 	lenition	chomhaltaí → comhaltaí	faoinar	Liostaíodh na coinníollacha faoinar comhaltaí iad na daoine sin.	Liostaíodh na coinníollacha faoinar chomhaltaí iad na daoine sin.	7	7.3.2	127	36	-
 	lenition	fhéidir → féidir	faoinarbh	Luadh an dáta faoinarbh féidir litir a chur faoi bhráid an Aire.	Luadh an dáta faoinarbh fhéidir litir a chur faoi bhráid an Aire.	7	7.3.2	127	24	flagged:SEIMHIU
@@ -3678,44 +3566,6 @@ wrong	h-	hard → ard	chomh	Bhí an crann crónghiúise chomh ard le foirgneamh 
 	lenition	chróga → cróga	girseach	56 girseach cróga	56 girseach chróga	9	9.4.5	160	12	flagged:SEIMHIU
 	lenition	cheirtlise → ceirtlise	gloine	Fan agus ól gloine ceirtlise linn!	Fan agus ól gloine cheirtlise linn!	10	10.2.7	175	19	-
 	lenition	thar → tar	gníomhú	Tá an dlíodóir ag gníomhú tar ceann eagraíocht áitiúil.	Tá an dlíodóir ag gníomhú thar ceann eagraíocht áitiúil.	3	3.3.10	52	26	-
-	lenition	bhfaca → bfaca	go	Sílim go bfaca mé iníon na mná sin ar an teilifís aréir.	Sílim go bhfaca mé iníon na mná sin ar an teilifís aréir.	11	11.3.1(e)	207	9	flagged:DROCHMHOIRF
-	lenition	bhfaca → bfaca	go	Sin í an bhean a sílim go bfaca mé a hiníon ar an teilifís aréir.	Sin í an bhean a sílim go bhfaca mé a hiníon ar an teilifís aréir.	11	11.3.1(e)	207	26	flagged:DROCHMHOIRF
-	lenition	bhfaighe → bfaighe	go	go bfaighe mé	go bhfaighe mé	5	Tábla 5S	94	3	flagged:DROCHMHOIRF
-	lenition	bhfaighe → bfaighe	go	go bfaighe sé	go bhfaighe sé	5	Tábla 5S	94	3	flagged:DROCHMHOIRF
-	lenition	bhfaighe → bfaighe	go	go bfaighe sí	go bhfaighe sí	5	Tábla 5S	94	3	flagged:DROCHMHOIRF
-	lenition	bhfaighe → bfaighe	go	go bfaighe siad	go bhfaighe siad	5	Tábla 5S	94	3	flagged:DROCHMHOIRF
-	lenition	bhfaighe → bfaighe	go	go bfaighe sibh	go bhfaighe sibh	5	Tábla 5S	94	3	flagged:DROCHMHOIRF
-	lenition	bhfaighe → bfaighe	go	go bfaighe tú	go bhfaighe tú	5	Tábla 5S	94	3	flagged:DROCHMHOIRF
-	lenition	bhfaighimid → bfaighimid	go	go bfaighimid	go bhfaighimid	5	Tábla 5S	94	3	flagged:DROCHMHOIRF
-	lenition	bhfaightear → bfaightear	go	go bfaightear	go bhfaightear	5	Tábla 5S	94	3	flagged:DROCHMHOIRF
-	lenition	bhfása → bfása	go	Beidh tú ann nó go bfása coincleach ort	Beidh tú ann nó go bhfása coincleach ort	5	5.1.5(a)	69	19	flagged:DROCHMHOIRF
-	lenition	bhfásfaidh → bfásfaidh	go	Beidh tú ann nó go bfásfaidh coincleach ort	Beidh tú ann nó go bhfásfaidh coincleach ort	5	5.1.5(a)	69	19	flagged:DROCHMHOIRF
-	lenition	bhféadfaidh → bféadfaidh	go	Abair leis go bféadfaidh sé imeacht.	Abair leis go bhféadfaidh sé imeacht.	10	10.8.2	191	14	flagged:DROCHMHOIRF
-	lenition	bhfeice → bfeice	go	Féach é go bfeice tú	Féach é go bhfeice tú	5	5.1.5(a)	69	11	flagged:DROCHMHOIRF
-	lenition	bhfeice → bfeice	go	go bfeice mé	go bhfeice mé	5	Tábla 5T	95	3	flagged:DROCHMHOIRF
-	lenition	bhfeice → bfeice	go	go bfeice sé	go bhfeice sé	5	Tábla 5T	95	3	flagged:DROCHMHOIRF
-	lenition	bhfeice → bfeice	go	go bfeice sí	go bhfeice sí	5	Tábla 5T	95	3	flagged:DROCHMHOIRF
-	lenition	bhfeice → bfeice	go	go bfeice siad	go bhfeice siad	5	Tábla 5T	95	3	flagged:DROCHMHOIRF
-	lenition	bhfeice → bfeice	go	go bfeice sibh	go bhfeice sibh	5	Tábla 5T	95	3	flagged:DROCHMHOIRF
-	lenition	bhfeice → bfeice	go	go bfeice tú	go bhfeice tú	5	Tábla 5T	95	3	flagged:DROCHMHOIRF
-	lenition	bhfeicfidh → bfeicfidh	go	Féach é go bfeicfidh tú	Féach é go bhfeicfidh tú	5	5.1.5(a)	69	11	flagged:DROCHMHOIRF
-	lenition	bhfeicfimid → bfeicfimid	go	Nára fada go bfeicfimid a chéile arís.	Nára fada go bhfeicfimid a chéile arís.	7	7.4	130	13	flagged:DROCHMHOIRF
-	lenition	bhfeicimid → bfeicimid	go	go bfeicimid	go bhfeicimid	5	Tábla 5T	95	3	flagged:DROCHMHOIRF
-	lenition	bhfeictear → bfeictear	go	go bfeictear	go bhfeictear	5	Tábla 5T	95	3	flagged:DROCHMHOIRF
-	lenition	bhfios → bfios	go	go bfios dom	go bhfios dom	10	10.6.4	189	3	flagged:DROCHMHOIRF
-	lenition	bhfuil → bfuil	go	Dúradh go bfuil cobhsaíocht fhorais chreidmheasa an Stáit ríthábhachtach.	Dúradh go bhfuil cobhsaíocht fhorais chreidmheasa an Stáit ríthábhachtach.	3	3.3.1	44	10	flagged:MICHEART
-	lenition	bhfuil → bfuil	go	Is léir go bfuil na mic léinn ag baint taitneamh as an oíche.	Is léir go bhfuil na mic léinn ag baint taitneamh as an oíche.	3	3.3.5	48	11	flagged:MICHEART
-	lenition	bhfuil → bfuil	go	Ní léir dom go bfuil siad ag déanamh aon iarracht.	Ní léir dom go bhfuil siad ag déanamh aon iarracht.	3	3.3.9	51	15	flagged:MICHEART
-	lenition	bhfuil → bfuil	go	go bfuil mé	go bhfuil mé	5	Tábla 5P	91	3	flagged:MICHEART
-	lenition	bhfuil → bfuil	go	go bfuil sé	go bhfuil sé	5	Tábla 5P	91	3	flagged:MICHEART
-	lenition	bhfuil → bfuil	go	go bfuil sí	go bhfuil sí	5	Tábla 5P	91	3	flagged:MICHEART
-	lenition	bhfuil → bfuil	go	go bfuil siad	go bhfuil siad	5	Tábla 5P	91	3	flagged:MICHEART
-	lenition	bhfuil → bfuil	go	go bfuil sibh	go bhfuil sibh	5	Tábla 5P	91	3	flagged:MICHEART
-	lenition	bhfuil → bfuil	go	go bfuil tú	go bhfuil tú	5	Tábla 5P	91	3	flagged:MICHEART
-	lenition	bhfuil → bfuil	go	Deir sé go bfuil na leabhair ghramadaí uile léite aige.	Deir sé go bhfuil na leabhair ghramadaí uile léite aige.	10	10.2.8	179	11	flagged:MICHEART
-	lenition	bhfuilim → bfuilim	go	go bfuilim	go bhfuilim	5	Tábla 5P	91	3	flagged:DROCHMHOIRF
-	lenition	bhfuilimid → bfuilimid	go	go bfuilimid	go bhfuilimid	5	Tábla 5P	91	3	flagged:DROCHMHOIRF
-	lenition	bhfuiltear → bfuiltear	go	go bfuiltear	go bhfuiltear	5	Tábla 5P	91	3	flagged:DROCHMHOIRF
 	lenition	mhóra → móra	goirt	na goirt móra	na goirt mhóra	4	4.2.5	58	9	flagged:SEIMHIU
 	lenition	Bhí → Bí	gúna.	Cheannaigh sí an gúna. Bí mé á iarraidh.	Cheannaigh sí an gúna. Bhí mé á iarraidh.	11	11.2.1(c)	204	23	flagged:BACHOIR
 	lenition	Bhí → Bí	gúna.	Cheannaigh sí an gúna. Bí mé ag iarraidh é a fháil.	Cheannaigh sí an gúna. Bhí mé ag iarraidh é a fháil.	11	11.3.1(b)	205	23	flagged:BACHOIR
@@ -3740,32 +3590,11 @@ wrong	h-	hard → ard	chomh	Bhí an crann crónghiúise chomh ard le foirgneamh 
 	lenition	mhná → mná	haon	hata na haon mná amháin	hata na haon mhná amháin	9	9.4.3	158	13	flagged:SEIMHIU
 	lenition	gheala → geala	héisc	na héisc geala	na héisc gheala	4	4.2.5	58	9	flagged:SEIMHIU
 	lenition	chun → cun	híomhánna	Cliceáil faoi dhó ar na híomhánna cun iad a mhéadú.	Cliceáil faoi dhó ar na híomhánna chun iad a mhéadú.	10	10.11.1	193	34	flagged:CAIGHDEAN
-	lenition	bhfuinneog → bfuinneog	hocht	na hocht bfuinneog	na hocht bhfuinneog	9	9.3.5	149	9	flagged:DROCHMHOIRF
-	lenition	bhfuinneog → bfuinneog	hocht	na hocht bfuinneog déag	na hocht bhfuinneog déag	9	9.3.5	149	9	flagged:DROCHMHOIRF
 	lenition	dheasa → deasa	hoifigigh	chuig na hoifigigh deasa	chuig na hoifigigh dheasa	1	1.6.2	14	19	flagged:SEIMHIU
 	lenition	thithíochta → tithíochta	hoifigigh	Bhí cruinniú aici le hoifigigh tithíochta as Meiriceá.	Bhí cruinniú aici le hoifigigh thithíochta as Meiriceá.	10	10.2.8	179	31	flagged:WEAKSEIMHIUGEN
 	lenition	ghaofara → gaofara	hoileáin	ar na hoileáin gaofara	ar na hoileáin ghaofara	1	1.6.2	14	15	flagged:SEIMHIU
 	lenition	chairde → cairde	huair	ní huair cairde í	ní huair chairde í	10	10.11.8	201	9	other:NIAITCH
 	lenition	cháiliúla → cáiliúla	húdair	na húdair cáiliúla	na húdair cháiliúla	4	4.2.5	58	10	flagged:SEIMHIU
-	lenition	bhfabhar → bfabhar	i	Bhí gach duine i bfabhar an fheachtais thionsclaíoch.	Bhí gach duine i bhfabhar an fheachtais thionsclaíoch.	4	4.4.1	60	17	flagged:DROCHMHOIRF
-	lenition	bhfad → bfad	i	Ní fhanann sé i bfad tar éis dinnéir.	Ní fhanann sé i bhfad tar éis dinnéir.	3	3.3.2	45	16	flagged:DROCHMHOIRF
-	lenition	bhfad → bfad	i	Nár fhana sé i bfad.	Nár fhana sé i bhfad.	5	5.1.5(b)	70	15	flagged:DROCHMHOIRF
-	lenition	bhfad → bfad	i	Tá na scáileáin gutháin nua i bfad níos mó ná mar a bhíodh.	Tá na scáileáin gutháin nua i bhfad níos mó ná mar a bhíodh.	10	10.2.8	180	30	flagged:DROCHMHOIRF
-	lenition	bhfeidhm → bfeidhm	i	ag moladh an teacht i bfeidhm	ag moladh an teacht i bhfeidhm	3	3.3.1	45	22	flagged:DROCHMHOIRF
-	lenition	bhfeidhm → bfeidhm	i	i bhfianaise teacht i bfeidhm	i bhfianaise teacht i bhfeidhm	3	3.3.3	47	22	flagged:DROCHMHOIRF
-	lenition	bhfeidhm → bfeidhm	i	Tá an ráta céanna CBL i bfeidhm le fada.	Tá an ráta céanna CBL i bhfeidhm le fada.	3	3.2.3	43	24	flagged:DROCHMHOIRF
-	lenition	bhfeidhm → bfeidhm	i	Tá an Roinn ag cur beartais i bfeidhm.	Tá an Roinn ag cur beartais i bhfeidhm.	3	3.3.5	48	30	flagged:DROCHMHOIRF
-	lenition	bhfeidhm → bfeidhm	i	Tá ráta ard CBL i bfeidhm.	Tá ráta ard CBL i bhfeidhm.	3	3.2.3	43	18	flagged:DROCHMHOIRF
-	lenition	bhfeidhm → bfeidhm	i	Cuirfear an córas is uathoibríche i bfeidhm.	Cuirfear an córas is uathoibríche i bhfeidhm.	4	4.8.1	66	36	flagged:DROCHMHOIRF
-	lenition	bhfeidhm → bfeidhm	i	Ba ar theacht i bfeidhm an Achta a tharla sé	Ba ar theacht i bhfeidhm an Achta a tharla sé	7	7.2.1	116	16	flagged:DROCHMHOIRF
-	lenition	bhfeidhm → bfeidhm	i	Ní maith liom an tslí a bhfuil sé á chur i bfeidhm.	Ní maith liom an tslí a bhfuil sé á chur i bhfeidhm.	11	11.9	218	43	flagged:DROCHMHOIRF
-	lenition	bhfeighil → bfeighil	i	Tá an Múinteoir Ailbhe i bfeighil ar rang a sé i mbliana.	Tá an Múinteoir Ailbhe i bhfeighil ar rang a sé i mbliana.	1	1.1.5(c)	2	25	flagged:DROCHMHOIRF
-	lenition	bhfianaise → bfianaise	i	i bfianaise an tabhairt suas	i bhfianaise an tabhairt suas	3	3.3.1	45	2	flagged:DROCHMHOIRF
-	lenition	bhfianaise → bfianaise	i	i bfianaise mo chur chuige	i bhfianaise mo chur chuige	3	3.3.1	45	2	flagged:DROCHMHOIRF
-	lenition	bhfianaise → bfianaise	i	i bfianaise teacht i bhfeidhm	i bhfianaise teacht i bhfeidhm	3	3.3.3	47	2	flagged:DROCHMHOIRF
-	lenition	bhfianaise → bfianaise	i	Tá an scéal á fhiosrú arís i bfianaise páipéir a aimsíodh.	Tá an scéal á fhiosrú arís i bhfianaise páipéir a aimsíodh.	3	3.3.10	52	29	flagged:DROCHMHOIRF
-	lenition	bhfoirm → bfoirm	i	Beidh siad i scríbhinn nó i bfoirm ónar féidir taifead scríofa a tháirgeadh.	Beidh siad i scríbhinn nó i bhfoirm ónar féidir taifead scríofa a tháirgeadh.	7	7.3.2	126	28	flagged:DROCHMHOIRF
-	lenition	bhfolach → bfolach	i	Ar chuir sé i bfolach é?	Ar chuir sé i bhfolach é?	10	10.4.2	187	14	flagged:DROCHMHOIRF
 	lenition	thar → tar	í	Dhíbir siad í tar tír amach.	Dhíbir siad í thar tír amach.	10	10.2.5	175	14	-
 	lenition	bheadh → beadh	í,	Dá mba fhreastalaí í, beadh sí ag obair ar an deireadh seachtaine.	Dá mba fhreastalaí í, bheadh sí ag obair ar an deireadh seachtaine.	7	7.3.5	129	22	flagged:SEIMHIU
 	lenition	chomh → comh	iad	Ní hamháin gur saoire na geansaithe sin ach is fearr iad comh maith.	Ní hamháin gur saoire na geansaithe sin ach is fearr iad chomh maith.	10	10.12.2	195	57	flagged:CAIGHDEAN
@@ -3927,7 +3756,6 @@ wrong	h-	hard → ard	chomh	Bhí an crann crónghiúise chomh ard le foirgneamh 
 	lenition	bheirt → beirt	moltaí	moltaí beirt mhisniúla	moltaí bheirt mhisniúla	9	9.4.2	155	7	-
 	lenition	Thamhlachta → Tamhlachta	muintir	Tá an fhéile á heagrú i gcomhar le muintir Tamhlachta.	Tá an fhéile á heagrú i gcomhar le muintir Thamhlachta.	3	3.1.2	38	43	-
 	lenition	Chairib → Cairib	Muir	I Muir Cairib atá na Bahámaí.	I Muir Chairib atá na Bahámaí.	1	1.1.5(i)	4	7	-
-	lenition	bhfuil → bfuil	mura	Ná hosclaígí an doras mura bfuil a fhios agaibh cé atá ann.	Ná hosclaígí an doras mura bhfuil a fhios agaibh cé atá ann.	10	10.14.1	196	27	flagged:MICHEART
 	lenition	chomhalta → comhalta	Murar	Murar comhalta cláraithe é, ní raibh aon seans aige.	Murar chomhalta cláraithe é, ní raibh aon seans aige.	7	7.3.4	129	6	flagged:SEIMHIU
 	lenition	mharaigh → maraigh	Murar	Murar maraigh sé é chuaigh sé gairid dó.	Murar mharaigh sé é chuaigh sé gairid dó.	10	10.4.2	187	6	flagged:SEIMHIU
 	lenition	shíntiúsóir → síntiúsóir	Murar	Murar síntiúsóir cláraithe í, ní bhfaigheadh sí an iris sa phost.	Murar shíntiúsóir cláraithe í, ní bhfaigheadh sí an iris sa phost.	7	7.3.4	129	6	flagged:SEIMHIU
@@ -3946,13 +3774,6 @@ wrong	h-	hard → ard	chomh	Bhí an crann crónghiúise chomh ard le foirgneamh 
 	lenition	ghaofara → gaofara	n-oíche	68 n-oíche gaofara	68 n-oíche ghaofara	9	9.3.12	153	11	-
 	lenition	fhoilsithe → foilsithe	n-údar	8 n-údar foilsithe	8 n-údar fhoilsithe	9	9.8	169	9	-
 	lenition	dhearga → dearga	n-úll	Cár cheannaigh tú na hocht n-úll dearga sin?	Cár cheannaigh tú na hocht n-úll dhearga sin?	10	10.12.3	195	33	-
-	lenition	bhfear → bfear	na	bás na bfear misniúil	bás na bhfear misniúil	4	4.7	65	7	flagged:DROCHMHOIRF
-	lenition	bhfear → bfear	na	caipíní na bfear beag	caipíní na bhfear beag	4	4.7	65	11	flagged:DROCHMHOIRF
-	lenition	bhfear → bfear	na	clanna na bfear beag	clanna na bhfear beag	4	4.2.5	58	10	flagged:DROCHMHOIRF
-	lenition	bhfilí → bfilí	na	Is maith liom dánta na bfilí móra.	Is maith liom dánta na bhfilí móra.	4	4.3.2	59	23	flagged:DROCHMHOIRF
-	lenition	bhforálacha → bforálacha	na	éifeacht na bforálacha forlíontacha	éifeacht na bhforálacha forlíontacha	4	4.2.5	58	12	flagged:DROCHMHOIRF
-	lenition	bhfuinneog → bfuinneog	na	leaca na bfuinneog	leaca na bhfuinneog	1	1.6.3	15	9	flagged:DROCHMHOIRF
-	lenition	bhfuinneog → bfuinneog	na	méid na bfuinneog cearnach	méid na bhfuinneog cearnach	4	4.2.5	58	8	flagged:DROCHMHOIRF
 	lenition	chéad → céad	na	tús na céad seachtaine	tús na chéad seachtaine	1	1.1.1	1	7	flagged:SEIMHIU
 	lenition	chéad → céad	na	buiséad na céad dánlainne nua-aoisí	buiséad na chéad dánlainne nua-aoisí	9	9.8	169	11	flagged:SEIMHIU
 	lenition	chéad → céad	na	clann na céad mhná	clann na chéad mhná	9	9.5.4	162	9	flagged:SEIMHIU
@@ -3975,14 +3796,7 @@ wrong	h-	hard → ard	chomh	Bhí an crann crónghiúise chomh ard le foirgneamh 
 	lenition	chéad → céad	na	tús na céad chaibidle	tús na chéad chaibidle	9	9.5.4	163	7	flagged:SEIMHIU
 	lenition	chéad → céad	na	tús na céad cheithre bliana	tús na chéad cheithre bliana	9	9.5.4	162	7	flagged:SEIMHIU
 	lenition	chéad → céad	na	na céad chéimeanna	na chéad chéimeanna	10	10.3.2	184	3	flagged:SEIMHIU
-	lenition	bhfaca → bfaca	nach	Sin í an bhean nach bfaca an dochtúir í.	Sin í an bhean nach bhfaca an dochtúir í.	11	11.6.2(a)(iii)	212	20	flagged:DROCHMHOIRF
-	lenition	bhfuair → bfuair	nach	Sin é an múinteoir nach bfuair mé litir uaidh.	Sin é an múinteoir nach bhfuair mé litir uaidh.	11	11.6.2(a)(iii)	212	24	flagged:DROCHMHOIRF
-	lenition	bhfuil → bfuil	nach	Má deir sí nach bfuil suim aici ann, ná bí buartha faoi.	Má deir sí nach bhfuil suim aici ann, ná bí buartha faoi.	10	10.4.1	186	16	flagged:MICHEART
-	lenition	bhfuil → bfuil	nach	Beidh feidhm ag an socrú cibé acu atá sé sásta nó nach bfuil.	Beidh feidhm ag an socrú cibé acu atá sé sásta nó nach bhfuil.	11	11.9	217	55	flagged:MICHEART
 	lenition	thú → tú	náire	Mo náire tú	Mo náire thú	8	8.2.2	131	9	-
-	lenition	bhfuinneog → bfuinneog	naoi	na naoi bfuinneog	na naoi bhfuinneog	9	9.3.5	149	8	flagged:DROCHMHOIRF
-	lenition	bhfuinneog → bfuinneog	naoi	na naoi bfuinneog déag	na naoi bhfuinneog déag	9	9.3.5	149	8	flagged:DROCHMHOIRF
-	lenition	bhfuinneog → bfuinneog	naoi	naoi bfuinneog mhóra	naoi bhfuinneog mhóra	9	9.3.3	147	5	flagged:DROCHMHOIRF
 	lenition	bhó → bó	nár	Níor ceannaíodh bó nár bó mhaith í.	Níor ceannaíodh bó nár bhó mhaith í.	7	7.2.3	122	23	flagged:SEIMHIU
 	lenition	bhó → bó	nár	Níor ceannaíodh bó nár bó mhaith.	Níor ceannaíodh bó nár bhó mhaith.	7	7.2.3	122	23	flagged:SEIMHIU
 	lenition	bhris → bris	nár	Sin é an gaothscáth nár bris an buachaill.	Sin é an gaothscáth nár bhris an buachaill.	11	11.7.3(b)	214	24	flagged:SEIMHIU
@@ -4030,30 +3844,6 @@ wrong	h-	hard → ard	chomh	Bhí an crann crónghiúise chomh ard le foirgneamh 
 	lenition	bhainfidh → bainfidh	ní	Mura gcuirfidh tú, ní bainfidh tú.	Mura gcuirfidh tú, ní bhainfidh tú.	5	5.1.5(a)	69	22	flagged:SEIMHIU
 	lenition	bheadh → beadh	Ní	Ní beadh an bua againn gan tú.	Ní bheadh an bua againn gan tú.	8	8.2.3	131	3	flagged:SEIMHIU
 	lenition	bheidh → beidh	ní	A mháthair bheag, ní beidh deireadh go deo le do chuid oibre.	A mháthair bheag, ní bheidh deireadh go deo le do chuid oibre.	4	4.3.3	59	21	flagged:SEIMHIU
-	lenition	bhfaigheadh → bfaigheadh	ní	ní bfaigheadh sé	ní bhfaigheadh sé	5	Tábla 5S	94	3	flagged:DROCHMHOIRF
-	lenition	bhfaigheadh → bfaigheadh	ní	ní bfaigheadh sí	ní bhfaigheadh sí	5	Tábla 5S	94	3	flagged:DROCHMHOIRF
-	lenition	bhfaigheadh → bfaigheadh	ní	ní bfaigheadh sibh	ní bhfaigheadh sibh	5	Tábla 5S	94	3	flagged:DROCHMHOIRF
-	lenition	bhfaigheadh → bfaigheadh	ní	Murar shíntiúsóir cláraithe í, ní bfaigheadh sí an iris sa phost.	Murar shíntiúsóir cláraithe í, ní bhfaigheadh sí an iris sa phost.	7	7.3.4	129	34	flagged:DROCHMHOIRF
-	lenition	bhfaighfeá → bfaighfeá	ní	ní bfaighfeá	ní bhfaighfeá	5	Tábla 5S	94	3	flagged:DROCHMHOIRF
-	lenition	bhfaighfeá → bfaighfeá	Ní	Ní bfaighfeá san ollmhargadh sin é.	Ní bhfaighfeá san ollmhargadh sin é.	10	10.8.2	191	3	flagged:DROCHMHOIRF
-	lenition	bhfaighfear → bfaighfear	ní	ní bfaighfear	ní bhfaighfear	5	Tábla 5S	94	3	flagged:DROCHMHOIRF
-	lenition	bhfaighfí → bfaighfí	ní	ní bfaighfí	ní bhfaighfí	5	Tábla 5S	94	3	flagged:DROCHMHOIRF
-	lenition	bhfaighidh → bfaighidh	ní	ní bfaighidh mé	ní bhfaighidh mé	5	Tábla 5S	94	3	flagged:DROCHMHOIRF
-	lenition	bhfaighidh → bfaighidh	ní	ní bfaighidh sé	ní bhfaighidh sé	5	Tábla 5S	94	3	flagged:DROCHMHOIRF
-	lenition	bhfaighidh → bfaighidh	ní	ní bfaighidh sí	ní bhfaighidh sí	5	Tábla 5S	94	3	flagged:DROCHMHOIRF
-	lenition	bhfaighidh → bfaighidh	ní	ní bfaighidh siad	ní bhfaighidh siad	5	Tábla 5S	94	3	flagged:DROCHMHOIRF
-	lenition	bhfaighidh → bfaighidh	ní	ní bfaighidh sibh	ní bhfaighidh sibh	5	Tábla 5S	94	3	flagged:DROCHMHOIRF
-	lenition	bhfaighidh → bfaighidh	ní	ní bfaighidh tú	ní bhfaighidh tú	5	Tábla 5S	94	3	flagged:DROCHMHOIRF
-	lenition	bhfaighidh → bfaighidh	ní	Mura n-iarrfaidh tú é ní bfaighidh tú é.	Mura n-iarrfaidh tú é ní bhfaighidh tú é.	10	10.8.2	191	25	flagged:DROCHMHOIRF
-	lenition	bhfaighidís → bfaighidís	ní	ní bfaighidís	ní bhfaighidís	5	Tábla 5S	94	3	flagged:DROCHMHOIRF
-	lenition	bhfaighimid → bfaighimid	ní	ní bfaighimid	ní bhfaighimid	5	Tábla 5S	94	3	flagged:DROCHMHOIRF
-	lenition	bhfaighimis → bfaighimis	ní	ní bfaighimis	ní bhfaighimis	5	Tábla 5S	94	3	flagged:DROCHMHOIRF
-	lenition	bhfaighinn → bfaighinn	ní	ní bfaighinn	ní bhfaighinn	5	Tábla 5S	94	3	flagged:DROCHMHOIRF
-	lenition	bhfaighinn → bfaighinn	Ní	Ní bfaighinn aon chabhair uathu	Ní bhfaighinn aon chabhair uathu	10	10.4.2	187	3	flagged:DROCHMHOIRF
-	lenition	bhfuair → bfuair	Ní	Ní bfuair sé an t-airgead fós.	Ní bhfuair sé an t-airgead fós.	5	5.4.5(a)	88	3	flagged:DROCHMHOIRF
-	lenition	bhfuair → bfuair	Ní	Ní bfuair siad a gcuidsean.	Ní bhfuair siad a gcuidsean.	8	8.3.4	135	3	flagged:DROCHMHOIRF
-	lenition	bhfuair → bfuair	Ní	Ní bfuair mé aon chaife ar maidin.	Ní bhfuair mé aon chaife ar maidin.	10	10.8.2	191	3	flagged:DROCHMHOIRF
-	lenition	bhfuair → bfuair	Ní	Ní bfuair tú ansin iad	Ní bhfuair tú ansin iad	10	10.4.2	187	3	flagged:DROCHMHOIRF
 	lenition	bhíodh → bíodh	Ní	Ní bíodh sí ag imirt murarbh áil léi féin é.	Ní bhíodh sí ag imirt murarbh áil léi féin é.	7	7.3.4	129	3	flagged:SEIMHIU
 	lenition	bhíonn → bíonn	Ní	Ní bíonn sé anseo ach go hannamh.	Ní bhíonn sé anseo ach go hannamh.	10	10.12.1	195	3	flagged:SEIMHIU
 	lenition	cheadófar → ceadófar	Ní	Ní ceadófar d’aon duine nach ball é nó í fanacht sa seomra.	Ní cheadófar d’aon duine nach ball é nó í fanacht sa seomra.	7	7.2.3	122	3	flagged:SEIMHIU
@@ -4158,7 +3948,6 @@ wrong	h-	hard → ard	chomh	Bhí an crann crónghiúise chomh ard le foirgneamh 
 	lenition	bheirt → beirt	obair	obair beirt saineolaithe	obair bheirt saineolaithe	9	9.4.3	156	6	-
 	lenition	chrua → crua	obair	don obair crua	don obair chrua	1	1.7.5	18	10	flagged:SEIMHIU
 	lenition	thábhachtach → tábhachtach	ócáid	Is ócáid tábhachtach í; beidh an tUachtarán féin ann.	Is ócáid thábhachtach í; beidh an tUachtarán féin ann.	6	6.1.1(g)	108	9	flagged:SEIMHIU
-	lenition	bhfuinneog → bfuinneog	ocht	ocht bfuinneog déag mhóra	ocht bhfuinneog déag mhóra	9	9.3.3	147	5	flagged:DROCHMHOIRF
 	lenition	dhíograisigh → díograisigh	ochtair	meitheal ochtair díograisigh	meitheal ochtair dhíograisigh	9	9.4.2	156	17	flagged:SEIMHIU
 	lenition	thar → tar	óg	Rachaidh cuid den aos óg tar sáile i gcónaí.	Rachaidh cuid den aos óg thar sáile i gcónaí.	3	3.1.11	41	25	-
 	lenition	chliste → cliste	ógbhean	fairis an ógbhean cliste	fairis an ógbhean chliste	1	1.7.5	18	18	-
@@ -4176,10 +3965,8 @@ wrong	h-	hard → ard	chomh	Bhí an crann crónghiúise chomh ard le foirgneamh 
 	lenition	mhúinte → múinte	oifigeach	fairis an oifigeach múinte	fairis an oifigeach mhúinte	1	1.7.5	18	20	-
 	lenition	bhainisteoir → bainisteoir	oifigí	Tá oifigí bainisteoir an óstáin san fhoirgneamh sin.	Tá oifigí bhainisteoir an óstáin san fhoirgneamh sin.	3	3.3.1	44	10	-
 	lenition	bhán → bán	olann	ar an olann bán	ar an olann bhán	1	1.7.5	18	12	flagged:SEIMHIU
-	lenition	bhfear → bfear	ón	Ceannaím éadaí ón bfear sin.	Ceannaím éadaí ón bhfear sin.	11	11.3.1(c)	206	18	flagged:DROCHMHOIRF
 	lenition	chaisleán → caisleán	ón	ón caisleán fhuar	ón chaisleán fhuar	1	1.7.3	16	3	flagged:URU
 	lenition	chathair → cathair	ón	ón cathair mhór	ón chathair mhór	1	1.7.3	16	3	flagged:URU
-	lenition	bhfuair → bfuair	óna	Is é sin an chuideachta óna bfuair mé mo théacsleabhair.	Is é sin an chuideachta óna bhfuair mé mo théacsleabhair.	10	10.8.1	191	28	flagged:DROCHMHOIRF
 	lenition	dhíbeartach → díbeartach	ónar	Chuaigh sé ar ais go dtí an tír ónar díbeartach é.	Chuaigh sé ar ais go dtí an tír ónar dhíbeartach é.	7	7.3.2	127	37	-
 	lenition	shléibhtiúil → sléibhtiúil	Ostair	chuig an Ostair sléibhtiúil	chuig an Ostair shléibhtiúil	1	1.7.5	18	16	flagged:SEIMHIU
 	lenition	fhlaithiúil → flaithiúil	óstóir	a óstóir flaithiúil	a óstóir fhlaithiúil	4	4.7	64	9	-
@@ -4301,10 +4088,6 @@ wrong	h-	hard → ard	chomh	Bhí an crann crónghiúise chomh ard le foirgneamh 
 	lenition	theach → teach	sé	sé teach tábhairne dhéag	sé theach tábhairne dhéag	9	9.8	169	3	flagged:SEIMHIU
 	lenition	thú → tú	sé	Níor dhearmad sé tú riamh.	Níor dhearmad sé thú riamh.	8	8.2.2	131	17	flagged:SEIMHIU
 	lenition	thuas → tuas	sé	Tá sé tuas staighre.	Tá sé thuas staighre.	6	Tábla 6A	110	6	flagged:CAIGHDEAN
-	lenition	bhfichid → bfichid	seacht	seacht bfichid déag	seacht bhfichid déag	9	9.3.2	147	7	flagged:DROCHMHOIRF
-	lenition	bhfuinneog → bfuinneog	seacht	na seacht bfuinneog	na seacht bhfuinneog	9	9.3.5	149	10	flagged:DROCHMHOIRF
-	lenition	bhfuinneog → bfuinneog	seacht	na seacht bfuinneog déag	na seacht bhfuinneog déag	9	9.3.5	149	10	flagged:DROCHMHOIRF
-	lenition	bhfuinneog → bfuinneog	seacht	seacht bfuinneog mhóra	seacht bhfuinneog mhóra	9	9.3.3	147	7	flagged:DROCHMHOIRF
 	lenition	chugainn → cugainn	Seo	Seo cugainn an bhean isteach.	Seo chugainn an bhean isteach.	6	6.1.1(j)	108	4	-
 	lenition	chugainn → cugainn	seo	Cuirfear tús le seacht gclár faisnéise nua Dé Luain seo cugainn.	Cuirfear tús le seacht gclár faisnéise nua Dé Luain seo chugainn.	10	10.6.3	188	56	-
 	lenition	thábhachtacha → tábhachtacha	shuimiúla	ailt shuimiúla tábhachtacha fhada	ailt shuimiúla thábhachtacha fhada	4	4.2.1	57	15	-
@@ -4335,10 +4118,6 @@ wrong	h-	hard → ard	chomh	Bhí an crann crónghiúise chomh ard le foirgneamh 
 	lenition	pheile → peile	staid	Sin í an bhean a chuaigh go dtí an staid peile.	Sin í an bhean a chuaigh go dtí an staid pheile.	11	11.6.1(a)(i)	210	41	flagged:WEAKSEIMHIUGEN
 	lenition	chun → cun	straitéis	An bhfuil sí ag réiteach aon straitéis cun déileáil leis?	An bhfuil sí ag réiteach aon straitéis chun déileáil leis?	3	3.3.9	51	39	flagged:CAIGHDEAN
 	lenition	ghéar → géar	súil	Tá siad ag coinneáil súil géar ar na himeachtaí.	Tá siad ag coinneáil súil ghéar ar na himeachtaí.	3	3.3.9	51	26	flagged:SEIMHIU
-	lenition	bhfeicfí → bfeicfí	sula	Tháinig sí isteach sula bfeicfí í.	Tháinig sí isteach sula bhfeicfí í.	5	5.1.5(b)	70	24	flagged:DROCHMHOIRF
-	lenition	bhfeictí → bfeictí	sula	Thagadh sí isteach sula bfeictí í.	Thagadh sí isteach sula bhfeictí í.	5	5.1.5(b)	70	24	flagged:DROCHMHOIRF
-	lenition	bhfeictí → bfeictí	sula	Tháinig sí isteach sula bfeictí í.	Tháinig sí isteach sula bhfeictí í.	5	5.1.5(b)	70	24	flagged:DROCHMHOIRF
-	lenition	bhfeictí → bfeictí	sula	Thiocfadh sí isteach sula bfeictí í.	Thiocfadh sí isteach sula bhfeictí í.	5	5.1.5(b)	70	26	flagged:DROCHMHOIRF
 	lenition	shroich → sroich	sular	Bhí na milseáin ba dheise ite sular sroich mé an chóisir.	Bhí na milseáin ba dheise ite sular shroich mé an chóisir.	7	7.1.1	114	36	flagged:SEIMHIU
 	lenition	tháinig → táinig	sular	Bhí mise anseo sular táinig Seán.	Bhí mise anseo sular tháinig Seán.	10	10.4.2	187	21	flagged:CAIGHDEAN
 	lenition	thosaigh → tosaigh	sular	Chaith sé tréimhse thar sáile sular tosaigh sé ag obair anseo.	Chaith sé tréimhse thar sáile sular thosaigh sé ag obair anseo.	10	10.2.5	175	36	flagged:SEIMHIU
