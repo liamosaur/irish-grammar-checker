@@ -7,6 +7,7 @@
 import { IRREGULAR_FORMS, irregularPast, irregularPhrase } from './irregular.ts';
 import type { GramadoirData, GrammarError, MorphRuleJson, RuleJson } from './types.ts';
 import { keepMinority, markDatives } from './datives.ts';
+import { FoldIndex, foldFada } from './fold-index.ts';
 import { flattenTable } from './lexicon.ts';
 import { rowsWith } from './rows.ts';
 import { applyRules, compileRule, type CompiledRule } from './rules.ts';
@@ -27,21 +28,6 @@ const RE_ASCII_UPPER = /[A-Z]/g;
  * accented capital (É) does not match its lower-case form (é). Verified against the Perl original.
  */
 const foldAscii = (s: string): string => s.replace(RE_ASCII_UPPER, (c) => String.fromCharCode(c.charCodeAt(0) + 32));
-
-const FADA_CODES = [...'áéíóú'].map((c) => c.charCodeAt(0));
-/**
- * Lower case without fadas (fadaNearMisses). A character loop: it runs over every word of the word list
- * when the fada index is built, and is about four times faster than a replace with a callback.
- */
-const foldFada = (s: string): string => {
-  const l = s.toLowerCase();
-  let out = '', last = 0;
-  for (let i = 0; i < l.length; i++) {
-    const v = FADA_CODES.indexOf(l.charCodeAt(i));
-    if (v >= 0) { out += l.slice(last, i) + 'aeiou'[v]; last = i + 1; }
-  }
-  return last ? out + l.slice(last) : l;
-};
 
 const mylc = (s: string): string => {
   let out = '';
@@ -211,8 +197,7 @@ export class Gramadoir {
   // spelling suggestions (built lazily)
   private alphabetCache: string[] | null = null;
   private foldedAlphabetCache: string[] | null = null;
-  private foldIndex: Map<string, string[]>[] | null = null;
-  private fadaIndex: Map<string, string[]>[] | null = null;
+  private foldCache: FoldIndex[] | null = null;
   private firstPartCache: Map<string, boolean> | null = null;
   /** Set while tagAsCompound tags the parts of a word: a part is not read as prefix + unlenited root. */
   private inCompound = false;
@@ -589,11 +574,11 @@ export class Gramadoir {
 
     const base = caseless ? foldAscii(word) : word;
     const alphabet = caseless ? this.foldedAlphabet() : this.alphabet();
+    const index = caseless ? this.foldIndexes()[t] : null;
     const lookup = (e: string, r: number) => {
       if (tier.has(e)) note(e, r);
       if (caseless) {
-        const hits = this.foldIndexFor(t).get(e);
-        if (hits) for (const h of hits) note(h, r);
+        for (const h of index!.like(e)) if (foldAscii(h) === e) note(h, r);
       }
     };
 
@@ -615,40 +600,25 @@ export class Gramadoir {
       .map(([w]) => w);
   }
 
-  private alphabet(): string[] {
-    if (!this.alphabetCache) {
-      // Every character of every word (UTF-16 code units, then joined back into characters below).
-      const seen = new Set<number>();
-      for (const tier of this.focail) for (const w of tier.keys()) for (let i = 0; i < w.length; i++) seen.add(w.charCodeAt(i));
-      const astral = [...seen].some((c) => c >= 0xd800 && c <= 0xdfff); // a surrogate pair: read whole characters
-      const chars = new Set<string>();
-      if (astral) for (const tier of this.focail) for (const w of tier.keys()) for (const ch of w) chars.add(ch);
-      else for (const c of seen) chars.add(String.fromCharCode(c));
-      this.alphabetCache = [...chars].sort();
+  /** Per tier of the word list, its words by their form without case and fadas; made with the alphabet, in one pass. */
+  private foldIndexes(): FoldIndex[] {
+    if (!this.foldCache) {
+      const seen = new Uint8Array(256);
+      this.foldCache = this.focail.map((tier) => new FoldIndex(tier.keys(), tier.size, seen));
+      this.alphabetCache = [...seen.keys()].filter((c) => seen[c]).map((c) => String.fromCharCode(c));
     }
-    return this.alphabetCache;
+    return this.foldCache;
+  }
+
+  /** Every character the words of the word list use, in order. */
+  private alphabet(): string[] {
+    if (!this.alphabetCache) this.foldIndexes();
+    return this.alphabetCache!;
   }
 
   private foldedAlphabet(): string[] {
     if (!this.foldedAlphabetCache) this.foldedAlphabetCache = [...new Set(this.alphabet().map((c) => foldAscii(c)))].sort();
     return this.foldedAlphabetCache;
-  }
-
-  /** Per tier: case-folded form -> the lexicon words with ASCII capitals that fold to it (small: ~30k of 500k). */
-  private foldIndexFor(t: number): Map<string, string[]> {
-    if (!this.foldIndex) {
-      this.foldIndex = this.focail.map((tier) => {
-        const m = new Map<string, string[]>();
-        for (const w of tier.keys()) {
-          const f = foldAscii(w);
-          if (f === w) continue; // nothing to fold: found directly in the tier
-          const list = m.get(f);
-          if (list) list.push(w); else m.set(f, [w]);
-        }
-        return m;
-      });
-    }
-    return this.foldIndex[t];
   }
 
   /**
@@ -658,29 +628,16 @@ export class Gramadoir {
    */
   fadaNearMisses(word: string): string[] {
     if (Array.from(word).length < 4 || !/[a-záéíóú]/.test(word)) return [];
-    // Per tier: folded form -> the words with a fada or a capital that fold to it. A word that folds to
-    // itself is not listed: the lookup finds it in the tier.
-    if (!this.fadaIndex) {
-      this.fadaIndex = this.focail.map((tier) => {
-        const m = new Map<string, string[]>();
-        for (const w of tier.keys()) {
-          const f = foldFada(w);
-          if (f === w) continue;
-          const list = m.get(f);
-          if (list) list.push(w); else m.set(f, [w]);
-        }
-        return m;
-      });
-    }
+    const indexes = this.foldIndexes();
     const b = foldFada(word);
     const letters = 'abcdefghijklmnopqrstuvwxyz';
-    for (let t = 0; t < this.fadaIndex.length; t++) {
-      const index = this.fadaIndex[t], tier = this.focail[t];
+    for (let t = 0; t < indexes.length; t++) {
+      const index = indexes[t], tier = this.focail[t];
       const rank = new Map<string, number>();
       const consider = (w: string, r: number) => { if (w !== word && (!rank.has(w) || rank.get(w)! > r)) rank.set(w, r); };
       const look = (e: string, r: number) => {
         if (tier.has(e)) consider(e, r);
-        for (const w of index.get(e) ?? []) consider(w, r);
+        for (const w of index.like(e)) consider(w, r);
       };
       look(b, 0);
       for (let i = 0; i < b.length - 1; i++) look(b.slice(0, i) + b[i + 1] + b[i] + b.slice(i + 2), 1);
