@@ -6,6 +6,7 @@
 // case, gender and number. The rules are those of An Caighdeán Oifigiúil (2017), chapter 1
 // (tables 1A, 1F, 1G, 1I); see articleForm() below.
 import { type CheckedError, decodeEntities, ruleOf } from './annotate.ts';
+import { rowsWith } from '../src/rows.ts';
 import { eclipse, hPrefix, lenite, matchCase, tPrefix, uneclipse, unHPrefix, unlenite, unTPrefix } from './corrections.ts';
 
 export interface FormsData {
@@ -63,18 +64,19 @@ export function articleForm(w: string, role: Role, gender: string): string {
   }
 }
 
-export class Forms {
-  private nGen: Index = new Map(); // noun nominative singular -> genitive singular
-  private nGenPl: Index = new Map(); // nominative plural -> genitive plural
-  private nNomFromGen: Index = new Map(); // genitive singular -> nominative singular
-  private nNomPlFromGenPl: Index = new Map(); // genitive plural -> nominative plural
-  private nNomBothFromGen: Index = new Map(); // genitive singular -> nominative singular, then plural
-  private nPl: Index = new Map(); // nominative singular -> nominative plural
-  private nSg: Index = new Map(); // nominative plural -> nominative singular
-  private gender = new Map<string, string>(); // genitive singular form -> "m" | "f"
-  private aGenMasc: Index = new Map(); // adjective (singular or plural nominative) -> masculine genitive
-  private aGenFem: Index = new Map();
-  private aPl: Index = new Map(); // adjective singular -> plural
+/** The forms that go together, by word, for the rows given. */
+class Indexes {
+  nGen: Index = new Map(); // noun nominative singular -> genitive singular
+  nGenPl: Index = new Map(); // nominative plural -> genitive plural
+  nNomFromGen: Index = new Map(); // genitive singular -> nominative singular
+  nNomPlFromGenPl: Index = new Map(); // genitive plural -> nominative plural
+  nNomBothFromGen: Index = new Map(); // genitive singular -> nominative singular, then plural
+  nPl: Index = new Map(); // nominative singular -> nominative plural
+  nSg: Index = new Map(); // nominative plural -> nominative singular
+  gender = new Map<string, string>(); // genitive singular form -> "m" | "f"
+  aGenMasc: Index = new Map(); // adjective (singular or plural nominative) -> masculine genitive
+  aGenFem: Index = new Map();
+  aPl: Index = new Map(); // adjective singular -> plural
 
   constructor(data: FormsData) {
     for (const row of data.n) {
@@ -97,6 +99,26 @@ export class Forms {
       add(this.aPl, nsg, npl, 'adj');
     }
   }
+}
+
+export class Forms {
+  private data: FormsData;
+  private found = new Map<string, Indexes>();
+
+  constructor(data: FormsData) {
+    this.data = data;
+  }
+
+  /** The indexes for the rows `word` (in lower case) is in: only its own entries in them are complete. */
+  private of(word: string): Indexes {
+    let hit = this.found.get(word);
+    if (!hit) {
+      hit = new Indexes({ n: rowsWith(this.data.n, word), a: rowsWith(this.data.a, word) });
+      if (this.found.size >= 2000) this.found.clear();
+      this.found.set(word, hit);
+    }
+    return hit;
+  }
 
   /**
    * Replacements for the last word of `flagged` that the rule asks for, or [] if there are none to
@@ -111,26 +133,26 @@ export class Forms {
     const prev = tokens.length > 1 ? tokens[tokens.length - 2] : undefined;
     if (!last) return [];
     const afterNa = prev?.toLowerCase() === 'na';
-    let lookups: Index[];
+    let lookups: Exclude<keyof Indexes, 'gender'>[];
     switch (rule) {
       case 'GENITIVE': {
         // An adjective after a feminine or masculine genitive noun takes that noun's form.
-        const g = prev ? this.gender.get(prev.toLowerCase()) : undefined;
-        lookups = g ? [g === 'f' ? this.aGenFem : this.aGenMasc, this.nGen, this.nGenPl] : [this.nGen, this.nGenPl];
+        const g = prev ? this.of(prev.toLowerCase()).gender.get(prev.toLowerCase()) : undefined;
+        lookups = g ? [g === 'f' ? 'aGenFem' : 'aGenMasc', 'nGen', 'nGenPl'] : ['nGen', 'nGenPl'];
         break;
       }
       // the hint for a noun after another noun (cóta mná; eochair an chairr): the genitive singular,
       // with the mutation the noun already has (redo below) or, after the article, the article's
-      case 'WEAKGENITIVE': lookups = [this.nGen]; break;
+      case 'WEAKGENITIVE': lookups = ['nGen']; break;
       case 'NOGENITIVE': case 'WEAKNOGENITIVE': 
         // na with eclipsis is the genitive plural (na gcomharsan), so that is looked up first
-        lookups = !afterNa ? [this.nNomFromGen, this.nNomPlFromGenPl]
-          : uneclipse(last) !== null ? [this.nNomPlFromGenPl, this.nNomBothFromGen]
-          : [this.nNomBothFromGen, this.nNomPlFromGenPl];
+        lookups = !afterNa ? ['nNomFromGen', 'nNomPlFromGenPl']
+          : uneclipse(last) !== null ? ['nNomPlFromGenPl', 'nNomBothFromGen']
+          : ['nNomBothFromGen', 'nNomPlFromGenPl'];
         break;
-      case 'UATHA': lookups = [this.nSg]; break;
-      case 'IOLRA': lookups = [this.nPl]; break;
-      case 'AIDIOLRA': lookups = [this.aPl]; break;
+      case 'UATHA': lookups = ['nSg']; break;
+      case 'IOLRA': lookups = ['nPl']; break;
+      case 'AIDIOLRA': lookups = ['aPl']; break;
       default: return [];
     }
     // Straight after the article the noun's first letter is fixed by the case (see articleForm).
@@ -139,8 +161,10 @@ export class Forms {
     for (const [undo, redo] of [[(w: string) => w, (w: string) => w] as const, ...MUTATIONS]) {
       const base = undo(last);
       if (base === null) continue;
-      for (const index of lookups) {
-        const hits = index.get(base.toLowerCase());
+      const key = base.toLowerCase();
+      const indexes = this.of(key);
+      for (const name of lookups) {
+        const hits = indexes[name].get(key);
         if (!hits) continue;
         const out: string[] = [];
         for (const h of hits.values()) {

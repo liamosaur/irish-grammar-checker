@@ -8,6 +8,7 @@ import { IRREGULAR_FORMS, irregularPast, irregularPhrase } from './irregular.ts'
 import type { GramadoirData, GrammarError, MorphRuleJson, RuleJson } from './types.ts';
 import { keepMinority, markDatives } from './datives.ts';
 import { flattenTable } from './lexicon.ts';
+import { rowsWith } from './rows.ts';
 import { applyRules, compileRule, type CompiledRule } from './rules.ts';
 
 const BD = '\u0001';
@@ -203,8 +204,6 @@ export class Gramadoir {
   private giorr: CompiledRule[];
   private rialacha: CompiledRule[];
   private unigram: CompiledRule[];
-  /** Genitive singulars (lower case) whose every noun in BuNaMo has a plural spelt differently. */
-  private genitiveNotPlural = new Set<string>();
   /** All-capitals words accepted as abbreviations (the abbreviations option): no rule flags a phrase containing one. */
   private abbreviationWords = new Set<string>();
   private opts: Required<GramadoirOptions>;
@@ -243,17 +242,7 @@ export class Gramadoir {
     this.giorr = data.rules.giorr.map(compileRule);
     this.rialacha = data.rules.rialacha.map(vn).map(compileRule);
     this.unigram = data.rules.unigram.map(compileRule);
-    // cineál: cineáil, cineálacha. Not when another noun's genitive is spelt the same and has no
-    // plural, or the same plural (fear: fir, fir).
-    const maybePlural = new Set<string>();
     this.nouns = data.nouns ?? [];
-    for (const row of this.nouns) {
-      const [, gsg = '', npl = ''] = row.split('|');
-      const gs = gsg.split(',').filter(Boolean).map((w) => w.toLowerCase());
-      const pl = npl.split(',').filter(Boolean).map((w) => w.toLowerCase());
-      for (const g of gs) (pl.length && !pl.includes(g) ? this.genitiveNotPlural : maybePlural).add(g);
-    }
-    for (const g of maybePlural) this.genitiveNotPlural.delete(g);
   }
 
   // ---------------------------------------------------------------- sentences
@@ -1008,6 +997,16 @@ export class Gramadoir {
 
   /** BuNaMo's nouns (GramadoirData.nouns). */
   private nouns: string[];
+  /**
+   * The word (lower case) is a genitive singular whose every noun in BuNaMo has a plural spelt
+   * differently (cineál: cineáil, cineálacha). Not when another noun's genitive is spelt the same and
+   * has no plural, or the same plural (fear: fir, fir).
+   */
+  private genitiveNotPlural(w: string): boolean {
+    const forms = (field = '') => field.toLowerCase().split(',').filter(Boolean);
+    const plurals = rowsWith(this.nouns, w).map((row) => row.split('|')).filter((f) => forms(f[1]).includes(w)).map((f) => forms(f[2]));
+    return plurals.length > 0 && plurals.every((pl) => pl.length > 0 && !pl.includes(w));
+  }
   /** The word is the genitive of a noun spelt differently (tí: teach). Looked up only when asked: rare. */
   private otherGenitive(w: string): boolean {
     return this.nouns.some((row) => {
@@ -1227,7 +1226,7 @@ export class Gramadoir {
           const before = (words.pop() ?? '').toLowerCase();
           if (/[eéií][^aeiouáéíóú]+$/i.test(last) && /<N pl="n" gnt="y" gnd="m"/.test(this.tagOneWordClean(last))
             && !/^(an|den|don|sa|san|insan|faoin|ón)$/.test(before)
-            && !unmutatedForms(last).some((w) => this.genitiveNotPlural.has(w))) {
+            && !unmutatedForms(last).some((w) => this.genitiveNotPlural(w))) {
             // After na (the plural article; a singular genitive takes an) a masculine noun is plural, and
             // so is one followed by an adjective that has only a plural reading (bonneagair úrscothacha):
             // no hint either way (Liam, 2026-12-21).
