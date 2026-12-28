@@ -282,6 +282,9 @@ const cases: Case[] = [
   { section: '10.2.7', text: 'Is fuath le Máire.', rule: 'WEAKNOSUBJECT', words: 'Is fuath le Máire', fixed: null },
   { section: '10.2.7', text: 'Is maith le mo mháthair.', rule: 'WEAKNOSUBJECT', words: 'Is maith le mo mháthair', fixed: null },
   { section: '10.2.7', text: 'Is fuath leis an bhfear.', rule: 'WEAKNOSUBJECT', words: 'Is fuath leis an bhfear', fixed: null },
+  // an indefinite noun and a genitive: no subject, not a missing lenition (Liam, 2026-12-27: this hint, no fix)
+  { section: '10.2.7', text: 'Is fuath le bean capaill.', rule: 'WEAKNOSUBJECT', words: 'Is fuath le bean capaill', fixed: null, reviewed: true },
+  { section: '10.2.7', text: 'Is fuath le fear capaill.', rule: 'WEAKNOSUBJECT', words: 'Is fuath le fear capaill', fixed: null, reviewed: true },
   // obair is a noun after cuid, and takes the genitive (the sentence is made up)
   { section: '1.5.1(a)', text: 'Tá a chuid obair déanta.', rule: 'WEAKGENITIVE', words: 'chuid obair', fixed: null },
   // a short object pronoun after a prepositional pronoun or time adverb (a hint: usage, not CO17)
@@ -549,6 +552,8 @@ const clean: { text: string; note: string; reviewed?: boolean }[] = [
   // verdict on the one flag each had; reviewed only where he confirmed the whole sentence
   { text: 'Cé leis an bia seo?', note: 'Tatoeba 871753: Cé leis (whose): an bia is the subject, not after the preposition (CLAOCHLU); Liam: correct', reviewed: true },
   { text: 'An saoránaigh Mheiriceá sibh?', note: 'Tatoeba 9965188: An is the copula question form, not the article (PREFIXTS); Liam: that flag is wrong' },
+  { text: 'Is maith le Máire capaill.', note: 'Tatoeba 7705878: after a copula phrase with le and a name, capaill is the subject, not a genitive (WEAKSEIMHIUGEN); Liam, 2026-12-27: correct', reviewed: true },
+  { text: 'Is maith le mo mháthair capaill.', note: 'Liam, 2026-12-27: correct, the same after a definite noun (WEAKSEIMHIUGEN)', reviewed: true },
   { text: 'Tá sé sé bliana d\'aois.', note: 'Irish Sentence Bank: the pronoun sé and the number sé (DUBAILTE); Liam: that flag is wrong' },
   { text: 'Caithfidh tú tú féin a réiteach don scrúdú.', note: 'Irish Sentence Bank: subject tú and reflexive tú féin (DUBAILTE); Liam: that flag is wrong' },
   { text: 'Fógrófar torthaí an chomórtais amárach.', note: 'Irish Sentence Bank: amárach is an adverb of time, not an adjective (GENITIVE); Liam: that flag is wrong' },

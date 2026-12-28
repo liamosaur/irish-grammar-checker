@@ -736,6 +736,21 @@ n[Dd]eire:IONADAI{ndeireadh}
   <N>ANYTHING</N> <E><NFCS>NONCOMPOUND</NFCS> <NG>UNLENITED</NG></E>:OK
   <S>GENPREPS</S> <E><NFCS>NONCOMPOUND</NFCS> <NG>UNLENITED</NG></E>:OK
   <S>GENPREPS</S> <D>ANYTHING</D> <E><NFCS>NONCOMPOUND</NFCS> <NG>UNLENITED</NG></E>:OK
+# After a copula phrase with le and a definite noun (a name, or a noun with a possessive or the
+# article), the next noun is the subject, not a genitive (Is maith le Máire capaill; CO17 10.2.7: Is
+# breá le Caoimhe a bheith ag seinm ceoil). b' and the word after it are one word to the tagger.
+  <V cop="y">ANYTHING</V> <[AN]>COPPREDVN</[AN]> <S>le</S> <E><NFCS>[A-ZÁÉÍÓÚ]ANYTHING</NFCS> <NG>UNLENITED</NG></E>:OK
+  <V cop="y">ANYTHING</V> <[AN]>COPPREDVN</[AN]> <S>le</S> <D>(mo|do|bhur)</D> <E><NFCS>NONCOMPOUND</NFCS> <NG>UNLENITED</NG></E>:OK
+  <V cop="y">ANYTHING</V> <[AN]>COPPREDVN</[AN]> <D>(lena|lenár)</D> <E><NFCS>NONCOMPOUND</NFCS> <NG>UNLENITED</NG></E>:OK
+  <V cop="y">ANYTHING</V> <[AN]>COPPREDVN</[AN]> <S>leis</S> <T>an</T> <E><NFCS>NONCOMPOUND</NFCS> <NG>UNLENITED</NG></E>:OK
+  <[AN]>[Bb]'COPPREDVN</[AN]> <S>le</S> <E><NFCS>[A-ZÁÉÍÓÚ]ANYTHING</NFCS> <NG>UNLENITED</NG></E>:OK
+  <[AN]>[Bb]'COPPREDVN</[AN]> <S>le</S> <D>(mo|do|bhur)</D> <E><NFCS>NONCOMPOUND</NFCS> <NG>UNLENITED</NG></E>:OK
+  <[AN]>[Bb]'COPPREDVN</[AN]> <D>(lena|lenár)</D> <E><NFCS>NONCOMPOUND</NFCS> <NG>UNLENITED</NG></E>:OK
+  <[AN]>[Bb]'COPPREDVN</[AN]> <S>leis</S> <T>an</T> <E><NFCS>NONCOMPOUND</NFCS> <NG>UNLENITED</NG></E>:OK
+# An indefinite noun and a genitive that end such a sentence (Is fuath le bean capaill): what is
+# missing is the subject, not the lenition (WEAKNOSUBJECT, further on; Liam, 2026-12-27).
+  CLAUSESTART <V cop="y">COPMAIN</V> <[AN]>COPSUBJPRED</[AN]> <S>le</S> <E><NFCS>[a-záéíóú]ANYTHING</NFCS> <NG>UNLENITED</NG></E> SENTENCEEND:OK
+  CLAUSESTART <[AN]>[Bb]'COPSUBJPRED</[AN]> <S>le</S> <E><NFCS>[a-záéíóú]ANYTHING</NFCS> <NG>UNLENITED</NG></E> SENTENCEEND:OK
 # CO17 3.1.4: not before Gaillimhe or Alban, which need the article (cathair na Gaillimhe): that
 # rule comes further on
   <E><NFCS>NONCOMPOUND</NFCS> <NG>(Gaillimhe|Alban)</NG></E>:OK
@@ -1557,6 +1572,10 @@ CLAUSESTART <V cop="y">COPMAIN</V> <[AN]>COPSUBJPRED</[AN]> <S>le</S> <[NY]>ANYT
 CLAUSESTART <V cop="y">COPMAIN</V> <[AN]>COPSUBJPRED</[AN]> <S>le</S> <N>ANYTHING</N> <A>LENITED</A> SENTENCEEND:WEAKNOSUBJECT @copula-subject
 CLAUSESTART <V cop="y">COPMAIN</V> <[AN]>COPSUBJPRED</[AN]> <S>le</S> <NCP>ANYTHING</NCP> <A pl="y" gnt="n">ANYTHING</A> SENTENCEEND:WEAKNOSUBJECT @copula-subject
 CLAUSESTART <V cop="y">COPMAIN</V> <[AN]>COPSUBJPRED</[AN]> leis [Aa]n <NCS>ECLIPSED</NCS> SENTENCEEND:WEAKNOSUBJECT @copula-subject
+# An indefinite singular noun and what looks like its genitive (not after a name: see above).
+#. Is fuath le bean capaill.
+CLAUSESTART <V cop="y">COPMAIN</V> <[AN]>COPSUBJPRED</[AN]> <S>le</S> <NCS>[a-záéíóú]ANYTHING</NCS> <NG>UNLENITED</NG> SENTENCEEND:WEAKNOSUBJECT @copula-subject
+CLAUSESTART <[AN]>[Bb]'COPSUBJPRED</[AN]> <S>le</S> <NCS>[a-záéíóú]ANYTHING</NCS> <NG>UNLENITED</NG> SENTENCEEND:WEAKNOSUBJECT @copula-subject
 # b' and the word after it are one word to the tagger (B'fhearr le Máire).
 CLAUSESTART <[AN]>[Bb]'COPSUBJPRED</[AN]> <S>le</S> <[NY]>ANYTHING</[NY]> SENTENCEEND:WEAKNOSUBJECT @copula-subject
 CLAUSESTART <[AN]>[Bb]'COPSUBJPRED</[AN]> <S>le</S> <D>ANYTHING</D> <N>ANYTHING</N> SENTENCEEND:WEAKNOSUBJECT @copula-subject

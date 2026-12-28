@@ -180,6 +180,7 @@ number and, where Tatoeba records one, its contributor:
 - *Cé leis an bia seo?*: sentence 871753 (no contributor recorded)
 - *An saoránaigh Mheiriceá sibh?*: sentence 9965188 (no contributor recorded)
 - *Thit Peter i ngrá leis an cailín.*: sentence 3120370 (no contributor recorded)
+- *Is maith le Máire capaill.*: sentence 7705878 (no contributor recorded)
 
 ## Sources consulted but not included
 
