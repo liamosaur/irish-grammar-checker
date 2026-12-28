@@ -7,6 +7,7 @@
 import { IRREGULAR_FORMS, irregularPast, irregularPhrase } from './irregular.ts';
 import type { GramadoirData, GrammarError, MorphRuleJson, RuleJson } from './types.ts';
 import { keepMinority, markDatives } from './datives.ts';
+import { flattenTable } from './lexicon.ts';
 import { applyRules, compileRule, type CompiledRule } from './rules.ts';
 
 const BD = '\u0001';
@@ -236,7 +237,7 @@ export class Gramadoir {
     this.puremorph = this.morph.filter((m) => m.src.level === -1);
     this.inflect = this.morph.filter((m) => m.src.level === -2);
     this.messages = data.messages;
-    const vn = withWordLists(data.verbalNouns ?? [], pastStems(this.focail, this.pos));
+    const vn = withWordLists(data.verbalNouns ?? [], pastStems(data.lexicon, this.pos));
     this.aonchiall = data.rules.aonchiall.map(vn).map(compileRule);
     this.comhshuite = data.rules.comhshuite.map(compileRule);
     this.giorr = data.rules.giorr.map(compileRule);
@@ -1315,15 +1316,20 @@ export function genitiveAfterAn(word: string): boolean {
  * The regular past tense forms without their lenition (buail, fág, ceannaigh, from bhuail, fhág,
  * cheannaigh): after níor, cár, dár and the like such a word is a past tense missing its h, not
  * another tense after the wrong particle.
+ *
+ * This runs over the whole word list at load, so it reads the site's flat arrays (packWordList)
+ * as they are: going through the Maps made from them takes about four times as long.
  */
-function pastStems(tiers: Map<string, string>[], pos: Map<string, string>): string[] {
+function pastStems(tiers: GramadoirData['lexicon'], pos: Map<string, string>): string[] {
   const past = [...pos].find(([, tag]) => tag === '<V p="y" t="caite">')?.[0];
   if (past === undefined) return [];
   const out = new Set<string>();
   for (const tier of tiers) {
-    for (const [word, codes] of tier) {
-      // lenited words only (h second); this runs over the whole word list at load
-      if (word.charCodeAt(1) !== 104 || !codes.includes(past) || !/^([bcdfgmpt]h|sh)/.test(word)) continue;
+    const flat = Array.isArray(tier) ? tier : flattenTable(tier);
+    for (let i = 0; i < flat.length; i += 2) {
+      const word = flat[i];
+      // lenited words only (h second)
+      if (word.charCodeAt(1) !== 104 || !flat[i + 1].includes(past) || !/^([bcdfgmpt]h|sh)/.test(word)) continue;
       const plain = word[0] + word.slice(2);
       if (!IRREGULAR_FORMS.has(plain)) out.add(plain);
     }
