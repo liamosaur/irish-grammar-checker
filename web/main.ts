@@ -4,6 +4,7 @@ import { APP_NAME, WARN_CHARS } from './config.ts';
 import { applyCorrection, OR_JOINED, type Plan, planReplacement, proposals, QUOTES_REPLACEMENT, quotedOptions, quotedParts, sliceRange } from './corrections.ts';
 import { EXAMPLES } from './examples.ts';
 import { unreadableCount } from './fold.ts';
+import { lookupUrl } from './lookup.ts';
 import { reasonFor } from './reasons.ts';
 import { applyStrings, currentLocale, localeIsComplete, setRich, t, tn } from './strings.ts';
 import type { WorkerRequest, WorkerResponse } from './worker.ts';
@@ -401,6 +402,19 @@ function listItem(v: ErrorView): HTMLLIElement {
     text.append(formatMessage(why.text, undefined, OR_JOINED.has(v.rule))); // Irish words in an English text are written /like this/
     p.append(label, text);
     if (why.co17) p.append(' ', t('why.ref', { section: why.co17 }));
+    li.append(p);
+  }
+  // 4. For an unknown word, a link to look it up in a dictionary.
+  const url = lookupUrl(v.rule, v.words);
+  if (url) {
+    const p = document.createElement('p');
+    p.className = 'lookup';
+    const a = document.createElement('a');
+    a.href = url;
+    a.target = '_blank';
+    a.rel = 'noopener noreferrer';
+    a.append(formatMessage(t('lookup.link', { word: v.words })));
+    p.append(a);
     li.append(p);
   }
   return li;

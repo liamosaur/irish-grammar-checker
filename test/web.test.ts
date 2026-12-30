@@ -9,6 +9,7 @@ import { analyse } from '../web/annotate.ts';
 import { chunkText } from '../web/chunk.ts';
 import { EXAMPLES } from '../web/examples.ts';
 import { foldForEngine } from '../web/fold.ts';
+import { lookupUrl } from '../web/lookup.ts';
 
 const root = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
 const golden = (n: string): string => JSON.parse(fs.readFileSync(path.join(root, 'test', 'golden', `${n}.json`), 'utf8')).text;
@@ -99,6 +100,16 @@ describe('web UI helpers (current data)', () => {
       assert.ok(golden(fixture).includes(ex.text), 'example text must be copied from the fixture');
     });
   }
+});
+
+describe('dictionary link', () => {
+  it('is offered for unknown words only, with the word safely in the address', () => {
+    for (const rule of ['MOLADH', 'GRAM', 'ANAITHNID'])
+      assert.equal(lookupUrl(rule, 'gCabhan'), 'https://www.teanglann.ie/en/fgb/gCabhan');
+    assert.equal(lookupUrl('SEIMHIU', 'bean'), null);
+    assert.equal(lookupUrl('MOLADH', 'd\u2019\u00e9'), "https://www.teanglann.ie/en/fgb/d'%C3%A9");
+    assert.equal(lookupUrl('MOLADH', 'a/b?c#d'), 'https://www.teanglann.ie/en/fgb/a%2Fb%3Fc%23d');
+  });
 });
 
 describe('interface text status', () => {

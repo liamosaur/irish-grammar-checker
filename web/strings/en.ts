@@ -65,6 +65,7 @@ export const en = {
   /* unreviewed */ 'sugg.apply': 'Replace with {word}',
   /* unreviewed */ 'sugg.label': 'Did you mean',
   /* reviewed */ 'sugg.none': 'No suggested spelling could be found.',
+  /* unreviewed */ 'lookup.link': 'Look up /{word}/ on teanglann.ie',
   /* unreviewed */ 'why.label': 'Why:',
   /* reviewed */ 'why.ref': '(CO17 {section})',
 
