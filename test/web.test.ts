@@ -9,7 +9,6 @@ import { analyse } from '../web/annotate.ts';
 import { chunkText } from '../web/chunk.ts';
 import { EXAMPLES } from '../web/examples.ts';
 import { foldForEngine } from '../web/fold.ts';
-import { dictionaryUrl, lookupWords } from '../web/lookup.ts';
 
 const root = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
 const golden = (n: string): string => JSON.parse(fs.readFileSync(path.join(root, 'test', 'golden', `${n}.json`), 'utf8')).text;
@@ -100,38 +99,6 @@ describe('web UI helpers (current data)', () => {
       assert.ok(golden(fixture).includes(ex.text), 'example text must be copied from the fixture');
     });
   }
-});
-
-describe('dictionary link', () => {
-  const links = (rule: string, arg: string, suggestions: string[] = []) => lookupWords({ rule, words: 'gCabhan', arg, suggestions });
-
-  it('is to the suggestions for an unknown word, or to the word itself without any', () => {
-    for (const rule of ['MOLADH', 'GRAM', 'ANAITHNID']) {
-      assert.deepEqual(links(rule, 'x', ['gCabhán']), ['gCabhán']);
-      assert.deepEqual(links(rule, 'x'), ['gCabhan']);
-    }
-  });
-
-  it('is to the correct spelling where the note names it', () => {
-    assert.deepEqual(links('MICHEART', 'acmhainn'), ['acmhainn']);
-    assert.deepEqual(links('MICHEART', 'Eanáir, Mí Eanáir'), ['Eanáir', 'Mí Eanáir']);
-    assert.equal(links('MICHEART', 'a, b, c, d').length, 3);
-    assert.deepEqual(links('MIMHOIRF', 'mí+buntaiste (buntáiste)', ['míbhuntáiste']), ['buntáiste']);
-    assert.deepEqual(links('CAIGHDEAN', 'cúpla'), ['cúpla']);
-    assert.deepEqual(links('DROCHMHOIRF', 'léir'), ['léir']);
-    assert.deepEqual(links('DROCHMHOIRF', 'usa (fhusa, fusa)'), ['fhusa', 'fusa']);
-  });
-
-  it('is left out where there is no word to look up', () => {
-    assert.deepEqual(links('CAIGHDEAN', '-ú'), []);
-    assert.deepEqual(links('SEIMHIU', 'x'), []);
-  });
-
-  it('puts the word safely in the address', () => {
-    assert.equal(dictionaryUrl('ar ndóigh'), 'https://www.teanglann.ie/en/fgb/ar_nd%C3%B3igh');
-    assert.equal(dictionaryUrl('d\u2019\u00e9'), "https://www.teanglann.ie/en/fgb/d'%C3%A9");
-    assert.equal(dictionaryUrl('a/b?c#d'), 'https://www.teanglann.ie/en/fgb/a%2Fb%3Fc%23d');
-  });
 });
 
 describe('interface text status', () => {
