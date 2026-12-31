@@ -6,7 +6,7 @@
 
 import { IRREGULAR_FORMS, irregularPast, irregularPhrase } from './irregular.ts';
 import type { GramadoirData, GrammarError, MorphRuleJson, RuleJson } from './types.ts';
-import { keepMinority, markDatives } from './datives.ts';
+import { markDatives, settleMarks } from './datives.ts';
 import { FoldIndex, foldFada } from './fold-index.ts';
 import { flattenTable } from './lexicon.ts';
 import { rowsWith } from './rows.ts';
@@ -68,10 +68,12 @@ export interface GramadoirOptions {
    */
   fixSpelling?: boolean;
   /**
-   * Mark the dative singulars that follow the system (CO17 1.7) the text uses less: CORASSEIMHIU,
-   * CORASLARNACH (src/datives.ts). Off by default, as it is not in the Perl library.
+   * Note a text that mixes the two systems of the dative singular (CO17 1.7): CORASSEIMHIU,
+   * CORASLARNACH, CORASMIX (src/datives.ts). Off by default, as it is not in the Perl library. With 'marks',
+   * every phrase that shows a system is returned, for a text checked in pieces: pass the errors of
+   * all the pieces, in order, to settleDatives.
    */
-  datives?: boolean;
+  datives?: boolean | 'marks';
   /**
    * For a word whose only fault is a hyphen after a prefix (fo-ráiteas), give the word without it
    * (foráiteas) as the correction, not the root (ráiteas); and for the prefix t written without its
@@ -1220,7 +1222,15 @@ export class Gramadoir {
         });
       }
     }
-    return this.opts.datives ? keepMinority(errors, (id) => this.localizeMe(id)) : errors;
+    return this.opts.datives === true ? this.settleDatives(errors) : errors;
+  }
+
+  /**
+   * For a text checked in pieces with `datives: 'marks'`: the errors of the whole text, with its
+   * marks settled into at most one note on the dative systems.
+   */
+  settleDatives<E extends GrammarError>(errors: E[]): E[] {
+    return settleMarks(errors, (id) => this.localizeMe(id));
   }
 }
 

@@ -145,7 +145,7 @@ const yieldToEvents = () => new Promise<void>((r) => setTimeout(r, 0));
 async function runCheck(id: number, text: string): Promise<void> {
   try {
     const chunks = chunkText(foldForEngine(text), 0);
-    const errors: CheckedError[] = [];
+    const marked: CheckedError[] = [];
     let lastPost = 0;
     for (let i = 0; i < chunks.length; i++) {
       if (cancelId === id) { post({ type: 'cancelled', id }); return; }
@@ -154,7 +154,7 @@ async function runCheck(id: number, text: string): Promise<void> {
       if (found) chunkCache.delete(ch.text); // refresh LRU position
       else found = engine!.grammaticalErrors(ch.text);
       chunkCache.set(ch.text, found);
-      for (const e of found) errors.push({ ...e, fromy: e.fromy + ch.line, toy: e.toy + ch.line });
+      for (const e of found) marked.push({ ...e, fromy: e.fromy + ch.line, toy: e.toy + ch.line });
       const now = performance.now();
       if (now - lastPost > 80) {
         lastPost = now;
@@ -163,6 +163,7 @@ async function runCheck(id: number, text: string): Promise<void> {
       }
     }
     while (chunkCache.size > CACHE_LIMIT) chunkCache.delete(chunkCache.keys().next().value as string);
+    const errors = engine!.settleDatives(marked); // the dative systems are counted over the whole text
     if (forms) addFixes(errors, forms);
     post({ type: 'result', id, errors });
   } catch (e) {
@@ -196,7 +197,7 @@ self.onmessage = (ev: MessageEvent<WorkerRequest>) => {
       verbalNouns: [...verbalNouns, ...verbalNounsExtra], // BuNaMo's (ODbL, a separate file) and ours
       nouns: formsData.n, // BuNaMo's noun forms, for the plural hint
       rules: { aonchiall, comhshuite, giorr, rialacha, unigram },
-    }, { fixSpelling: true, datives: true }); // suggest similar words for unknown words; mark a mix of dative systems
+    }, { fixSpelling: true, datives: 'marks' }); // suggest similar words for unknown words; mark the dative systems (settled in runCheck)
     post({ type: 'ready' });
     for (const req of queue.splice(0)) void runCheck(req.id, req.text);
   } catch (e) {

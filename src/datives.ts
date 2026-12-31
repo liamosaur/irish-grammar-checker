@@ -2,18 +2,21 @@
 // Lárnach (ar an mbord, ar an suíochán, ar an eitleán dubh) and Córas an tSéimhithe
 // (ar an bhord, ar an tsuíochán, ar an eitleán dhubh). Both are standard, but 1.7.1
 // advises keeping to one ("Moltar cloí le córas amháin ... gan na córais a mheascadh").
-// A sentence can't show a mix, so the engine marks each phrase that shows a system and
-// keeps only the marks of the system the text uses less (with a tie, the one that comes
-// second). Eclipsis after den/don/sa (1.4 N.B.) counts with An Córas Lárnach: the book
-// allows it alongside that system.
+// A sentence can't show a mix, so the engine marks each phrase that shows a system and,
+// over the whole text (Gramadoir.settleDatives when it is checked in pieces), settles them
+// into at most one note (settleMarks).
+// Eclipsis after den/don/sa (1.4 N.B.) counts with An Córas Lárnach: the book allows it
+// alongside that system.
 import type { GrammarError } from './types.ts';
 
 /** S: Córas an tSéimhithe; L: An Córas Lárnach (or the eclipsis of 1.4 N.B.). */
 type System = 'S' | 'L';
 
-/** The rule id of a phrase's mark before the count, and of a kept one after it. */
+/** The rule id of a phrase's mark before the count, and of the odd one out after it. */
 const MARK = 'CORAS';
 const KEPT: Record<System, string> = { S: 'CORASSEIMHIU', L: 'CORASLARNACH' };
+/** The rule id of the one warning for a text that shows both systems more than once. */
+const MIX = 'CORASMIX';
 
 const ARTPREP = /^(ag|ar|as|chuig|fairis|ionsar|leis|roimh|thar|tríd|um)$/i;
 const FUSED = /^(den|don|sa|san|faoin|ón)$/i;
@@ -34,9 +37,16 @@ function bySystemNoun(prep: string, masc: boolean, noun: string): System | null 
   return null;
 }
 
+/**
+ * Tagged as adjectives, but the same in both systems: the words of direction (an taobh thoir), the
+ * demonstratives (den chineál seo) and the cardinal numbers.
+ */
+const INVARIABLE = /^(thoir|theas|thiar|thuaidh|seo|sin|siúd|dhá|trí|ceithre|cúig|sé|seacht|deich|céad)$/;
+
 /** The system an adjective after a masculine noun shows, if any (1.4.3-4, 1.7.5-6). */
 function bySystemAdjective(adj: string): System | null {
   const w = adj.toLowerCase();
+  if (INVARIABLE.test(w)) return null;
   if (/^([bcdfgmpt]h|sh)/.test(w)) return 'S'; // ar an eitleán dhubh (lenited after n too)
   if (/^([bcdfgmpt]|s[aeiouáéíóúlnr])/.test(w)) return 'L'; // ar an eitleán dubh
   return null;
@@ -62,19 +72,28 @@ export function markDatives(s: string): string {
 }
 
 /**
- * Keeps the marks of the system the text uses less (or, with a tie, of the one that comes
- * second), renamed to that system's message; drops the others.
+ * Settles the marks of a whole text. At most one is kept:
+ * - a system shown by one phrase only: that phrase, with its system's message (one of each: the second);
+ * - both systems shown more than once: one warning for the text (CORASMIX), at the first phrase that
+ *   departs from the system the text began with; it quotes the text's first phrase.
  */
-export function keepMinority(errors: GrammarError[], localize: (id: string) => string): GrammarError[] {
+export function settleMarks<E extends GrammarError>(errors: E[], localize: (id: string) => string): E[] {
   const sysOf = (e: GrammarError) => new RegExp(`/${MARK}\\{([SL])\\}$`).exec(e.ruleId)?.[1] as System | undefined;
-  const marks = errors.map(sysOf).filter((x): x is System => !!x);
-  const s = marks.filter((x) => x === 'S').length;
-  const l = marks.length - s;
-  const minority: System | null = !s || !l ? null : s < l ? 'S' : l < s ? 'L' : marks[0] === 'S' ? 'L' : 'S';
+  const marks = errors.filter(sysOf);
+  const change = marks.find((e) => sysOf(e) !== sysOf(marks[0]));
+  let kept = change;
+  let id = '';
+  if (change) {
+    const later = marks.filter((e) => sysOf(e) === sysOf(change)).length;
+    const first = marks.length - later;
+    if (later > 1 && first > 1) id = `${MIX}{${marks[0].errortext.replace(/ /g, '_')}}`;
+    else {
+      if (later > 1) kept = marks[0]; // the text's first phrase is the odd one out
+      id = KEPT[sysOf(kept!)!];
+    }
+  }
   return errors.flatMap((e) => {
-    const sys = sysOf(e);
-    if (!sys) return [e];
-    if (sys !== minority) return [];
-    return [{ ...e, ruleId: e.ruleId.replace(/[^/]*$/, KEPT[sys]), msg: localize(KEPT[sys]) }];
+    if (!sysOf(e)) return [e];
+    return e === kept ? [{ ...e, ruleId: e.ruleId.replace(/[^/]*$/, () => id), msg: localize(id) }] : [];
   });
 }

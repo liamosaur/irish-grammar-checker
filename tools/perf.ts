@@ -75,12 +75,13 @@ async function side(dir: string) {
       grams: d.grams, nocombo: d.nocombo, messages: d.messages,
       verbalNouns: [...d['verbal-nouns'], ...d['verbal-nouns-extra']], nouns: d.forms.n,
       rules: { aonchiall: d['rules/aonchiall'], comhshuite: d['rules/comhshuite'], giorr: d['rules/giorr'], rialacha: d['rules/rialacha'], unigram: d['rules/unigram'] },
-    }, { fixSpelling: true, datives: true });
+    }, { fixSpelling: true, datives: 'marks' });
     return { engine, forms };
   };
   /** As web/worker.ts checks. */
   const check = ({ engine, forms }: ReturnType<typeof build>, text: string) => {
-    const errors = chunkText(foldForEngine(text), 0).flatMap((c: { text: string }) => engine.grammaticalErrors(c.text));
+    const marked = chunkText(foldForEngine(text), 0).flatMap((c: { text: string }) => engine.grammaticalErrors(c.text));
+    const errors = engine.settleDatives ? engine.settleDatives(marked) : marked; // an older tree has no settleDatives
     addFixes(errors, forms);
   };
   const size = () => Object.values(files).reduce((n, v) => n + gzipSync(v).length, 0) / 1024;
