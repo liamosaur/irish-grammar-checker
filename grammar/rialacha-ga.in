@@ -653,8 +653,8 @@ n[Dd]eire:IONADAI{ndeireadh}
 # pronoun after it shows it is the verb (Ní dearna mé; Cad ina thaobh a dearna tú sin?)
 # Before the adjective rules: sé after dearna is tagged as the number too (An dearna sé ...?),
 # so it is matched as a plain word.
-[Nn]í <N>dearna</N> ([Mm]é|[Tt]ú|[Ss]é|[Ss]í|[Ss]iad|[Ss]inn|[Mm]uid|[Ss]ibh):SEIMHIU
-([Aa]|[Nn]ach|[Gg]o|[Aa]n|[Mm]ura|[Ss]ula) <N>dearna</N> ([Mm]é|[Tt]ú|[Ss]é|[Ss]í|[Ss]iad|[Ss]inn|[Mm]uid|[Ss]ibh):URU
+[Nn]í <N>dearna</N> ([Mm]é|[Tt]ú|[Ss]é|[Ss]í|[Ss]iad|[Ss]inn|[Mm]uid|[Ss]ibh):SEIMHIU @verb-after-particle
+([Aa]|[Nn]ach|[Gg]o|[Aa]n|[Mm]ura|[Ss]ula) <N>dearna</N> ([Mm]é|[Tt]ú|[Ss]é|[Ss]í|[Ss]iad|[Ss]inn|[Mm]uid|[Ss]ibh):URU @verb-eclipsis
 # CB p.16 #9.a  (needs shallow parse) -- subsumes CB p.17 #9.gh after <S>
 #. Tá sé riachtanach ar mhaithe le feidhmiú an phlean a bheidh ceaptha ag an eagraíocht ceannasach.
 <NFCS>NONCOMPOUND</NFCS> <A pl="n" gnt="n">UNLENITED</A>:SEIMHIU @adj-fem
@@ -694,7 +694,7 @@ n[Dd]eire:IONADAI{ndeireadh}
 # noun. The exception requires an adjective after
 # the adverb, so sách or cuibheasach used as an adjective is still checked.
   <E><NFCS>NONCOMPOUND</NFCS> <A pl="n" gnt="n">(cuibheasach|iontach|measartha|réasúnta|sách)</A></E> <A>ANYTHING</A>:OK
-<NFCS>NONCOMPOUND</NFCS> <A>ANYTHING</A> <A pl="n" gnt="n">UNLENITED</A>:SEIMHIU
+<NFCS>NONCOMPOUND</NFCS> <A>ANYTHING</A> <A pl="n" gnt="n">UNLENITED</A>:SEIMHIU @adj-fem
   <NFCS>NONCOMPOUND</NFCS> <A>UNBOUNDADJ</A> <A pl="n" gnt="n">UNLENITED</A>:OK
 # The adverb lenited is accepted here so that the error is not reported as
 # lenition missing on the adjective; the rule below reports it instead.
@@ -1040,7 +1040,7 @@ DECADE <NP>ANYTHING</NP>:UATHA @singular-after-number
 # the same for m and s, which take lenition only (an fear a mhol an obair; a sheol sé). Only the
 # past: there a is always the direct relative (the indirect is ar); in other tenses a may be the
 # indirect relative, which eclipses and leaves m and s unchanged (na daoine a molann siad)
-<U>[Aa]</U> <V p="y" t="caite">([Mm][^hH']ANYTHING|UNLENITEDS)</V>:SEIMHIU
+<U>[Aa]</U> <V p="y" t="caite">([Mm][^hH']ANYTHING|UNLENITEDS)</V>:SEIMHIU @verb-after-a-ma
 #  catch now for better message than rule that follows
 #  "Cén fáth a bhí tú" would give "BACHOIR{ar}" otherwise
 <H>[Aa]</H> <V>IRREGINDEP</V>:IRREGFORM @verb-irregular
@@ -1137,7 +1137,7 @@ AFTERHEADNOUN [Aa]r <VPAST>LENITED</VPAST> <T>[Aa]n</T> <NCS>ANYTHING</NCS> CLAU
   <G>[Aa]</G> <VPAST>PASTNORFORMLEN</VPAST>:OK
 # CB p.16 #7 (N), p.18 #10 (A)
 #. Bhíodar ag rá ar an aonach gur agamsa a bhí na huain ab fearr.
-<V cop="y">[Aa]b</V> UNLENITEDF:SEIMHIU
+<V cop="y">[Aa]b</V> UNLENITEDF:SEIMHIU @copula-lenition
 <V cop="y">[Aa]b</V> INITIALBAPOST:NIBEE
 <V cop="y">[Aa]b</V> NONVOWELNONF:BACHOIR{ba}
 # CB p.14 Note
@@ -1396,7 +1396,7 @@ AFTERHEADNOUN <T>[Aa]n</T> <N pl="n" gnt="n" gnd="m">INITIALVOWEL</N> VNLATER:PR
 #. Ní bheidh aon buntáiste againn orthu sin.
 h?[Aa]on <N>UNLENITEDBCFGMP</N>:SEIMHIU @aon-lenition
 h?[Aa]on <N>LENITEDDST</N>:NISEIMHIU
-<N pl="n" gnt="n" gnd="m">t-aon</N> <N>UNLENITEDBCFGMP</N>:SEIMHIU
+<N pl="n" gnt="n" gnd="m">t-aon</N> <N>UNLENITEDBCFGMP</N>:SEIMHIU @aon-lenition
 <N pl="n" gnt="n" gnd="m">t-aon</N> <N>LENITEDDST</N>:NISEIMHIU
 # corpus rule; compare MacL00 p.115 on including "cheann" after "aon"
 # no "haon" b/c of "a haon a chlog", etc.
@@ -1515,7 +1515,7 @@ h?[Aa]on <N>LENITEDDST</N>:NISEIMHIU
 <V cop="y">[Aa]rbh</V> NONVOWELNONF:BACHOIR{ar}
 # CB p.16 #7 (N), p.18 #10 (A)
 #. Níl aon ní arbh fiú a shantú seachas í.
-<V cop="y">[Aa]rbh</V> UNLENITEDF:SEIMHIU
+<V cop="y">[Aa]rbh</V> UNLENITEDF:SEIMHIU @copula-lenition
 # Dinneen headword
 <[SD]>ANYTHING</[SD]> <A>h?[Aa]rrachtach</A>:IONADAI{arracht}
 # CB p.83
@@ -1619,7 +1619,7 @@ CLAUSESTART <[AN]>[Bb]'COPSUBJPRED</[AN]> <S>le</S> <[NY]>ANYTHING</[NY]> <T>ANY
 #. D'fhan beirt buachaill sa champa.
 # CO17 10.2.7(b), (c), (e): dís, like beirt, lenites what follows (dís fhear,
 # dís bhreithiúna).
-<N pl="n" gnt="n" gnd="f">(m?[Bb]h?eirt|n?[Dd]h?ís)</N> <N>UNLENITED</N>:SEIMHIU
+<N pl="n" gnt="n" gnd="f">(m?[Bb]h?eirt|n?[Dd]h?ís)</N> <N>UNLENITED</N>:SEIMHIU @beirt-noun
   <N pl="n" gnt="n" gnd="f">(m?[Bb]h?eirt|n?[Dd]h?ís)</N> <N>INITIALDST</N>:OK
 # CB p.79 #13.a; but see Liz Warren's email Dec 2008
 # CO17 9.4.3(a): a noun after a personal number is in the genitive plural, which for a
@@ -1633,7 +1633,7 @@ CLAUSESTART <[AN]>[Bb]'COPSUBJPRED</[AN]> <S>le</S> <[NY]>ANYTHING</[NY]> <T>ANY
 <V p="y" t="ord">[Bb]heir</V>:IONADAI{rug}
 # CB p.16 #9.d
 #. D'fhan beirt bhuachaill cancrach sa champa.
-<N>[Bb]h?eirte?</N> <N>ANYTHING</N> <A>UNLENITED</A>:SEIMHIU
+<N>[Bb]h?eirte?</N> <N>ANYTHING</N> <A>UNLENITED</A>:SEIMHIU @beirt-adj
 # CO17 9.3.4(b): not after a special plural form ending in a vowel or a broad consonant (naoi mbliana fada).
   <N>[Bb]h?eirte?</N> <N>SPECIALPLURAL</N> <A>ANYTHING</A>:OK
 #. Mothóidh Pobal Osraí an bheirt laoch sin uathu (OK).
@@ -1710,7 +1710,7 @@ CLAUSESTART <[AN]>[Bb]'COPSUBJPRED</[AN]> <S>le</S> <[NY]>ANYTHING</[NY]> <T>ANY
 # CB p.22 #7.c, p.132 #4; unlike "<Q>An</Q>" this one eclipses vowels too
 #. Cá cuireann tú do thréad ar féarach?
 #. Cá úsáidfear an mhóin?
-<Q>[Cc]á</Q> <V>UNECLIPSED</V>:URU
+<Q>[Cc]á</Q> <V>UNECLIPSED</V>:URU @verb-eclipsis
 <Q>[Cc]ad</Q> <P>é</P> <VNOTCOP>ANYTHING</VNOTCOP>:BACHOIR{cad é a}
   <Q>[Cc]ad</Q> <P>é</P> <VNOTCOP>JUSTATA</VNOTCOP>:OK
 # CO17 1.1.5(i)B(ii): an Congó takes the article, the exception among masculine names in -ó;
@@ -1737,7 +1737,7 @@ CLAUSESTART <[AN]>[Bb]'COPSUBJPRED</[AN]> <S>le</S> <[NY]>ANYTHING</[NY]> <T>ANY
 # CB p.19 #13, p.132 #5
 #. Cár bhfág tú eisean?
 #. Cár fágadh eisean (OK)?
-<Q>[Cc]ár</Q> <VNOPAUT>UNLENITED</VNOPAUT>:SEIMHIU
+<Q>[Cc]ár</Q> <VNOPAUT>UNLENITED</VNOPAUT>:SEIMHIU @verb-after-particle
 # CB p.114 (present tense also? p.113 typo? OF81 not applied to initial "f")
 <V cop="y">[Cc]ár</V> INITIALVOWEL:BACHOIR{cárb, cárbh}
 <V cop="y">[Cc]ár</V> LENITEDF:BACHOIR{cárbh}
@@ -1745,7 +1745,7 @@ CLAUSESTART <[AN]>[Bb]'COPSUBJPRED</[AN]> <S>le</S> <[NY]>ANYTHING</[NY]> <T>ANY
 <V cop="y">[Cc]árb</V> INITIALCONSONANT:BACHOIR{cár}
 <V cop="y">[Cc]árbh</V> INITIALBAPOST:NIBEE
 <V cop="y">[Cc]árbh</V> NONVOWELNONF:BACHOIR{cár}
-<V cop="y">[Cc]árbh</V> UNLENITEDF:SEIMHIU
+<V cop="y">[Cc]árbh</V> UNLENITEDF:SEIMHIU @copula-lenition
 # Di04
 <N pl="n" gnt="n" gnd="m">g?[Cc]h?arnán</N> <N pl="n" gnt="y" gnd="m">caisil</N>:CAIGHDEAN{cornán caisil}
 # unlenited "cas" is almost always correct; never in corpus after "an"
@@ -1804,7 +1804,7 @@ CLAUSESTART <[AN]>[Bb]'COPSUBJPRED</[AN]> <S>le</S> <[NY]>ANYTHING</[NY]> <T>ANY
 # corpus; version of the "chéad+UNLENITED" rule below, but spelled "céad"
 # when "a" means "her".
 #. D'fhoilsigh sí a céad cnuasach filíochta i 1995.
-<D>[Aa]</D> <A pl="n" gnt="n">céad</A> <N>UNLENITEDBCFGMP</N>:SEIMHIU
+<D>[Aa]</D> <A pl="n" gnt="n">céad</A> <N>UNLENITEDBCFGMP</N>:SEIMHIU @aon-lenition
 <D>[Aa]</D> <A pl="n" gnt="n">céad</A> <N>LENITEDDST</N>:NISEIMHIU
 <S>[Oo]s</S> <N pl="n" gnt="n" gnd="m">[Cc]eann</N>:CAIGHDEAN{os cionn}
 <N pl="y" gnt="n" gnd="m">[Cc]eanna</N>:IONADAI{céanna}
@@ -1848,11 +1848,11 @@ g?[Cc]h?eathair:INPHRASE{a ceathair, faoi cheathair}
   <A pl="n" gnt="n">g?[Cc]h?eithre</A> <N>([Bb]liana|[Cc]inn|[Cc]loigne|[Cc]uarta|[Ff]ichid|[Pp]ingine|[Ss]eachtaine|[Tt]roithe)</N>:OK
 <A pl="n" gnt="n">g?[Cc]eithre</A> <N>([Bb]hliana|[Cc]hinn|[Cc]hloigne|[Cc]huarta|[Ff]hichid|[Pp]hingine|[Ss]heachtaine|[Tt]hroithe)</N>:NISEIMHIU
 <A pl="n" gnt="n">[Cc]heithre</A> <N>([Bb]hliana|[Cc]hinn|[Cc]hloigne|[Cc]huarta|[Ff]hichid|[Pp]hingine|[Ss]heachtaine|[Tt]hroithe)</N>:NIDARASEIMHIU
-<A pl="n" gnt="n">g?[Cc]h?eithre</A> <N>ANYTHING</N> <A>UNLENITED</A>:SEIMHIU
+<A pl="n" gnt="n">g?[Cc]h?eithre</A> <N>ANYTHING</N> <A>UNLENITED</A>:SEIMHIU @adj-number
 # CO17 9.3.4(b): not after a special plural form ending in a vowel or a broad consonant (naoi mbliana fada).
   <A pl="n" gnt="n">g?[Cc]h?eithre</A> <N>SPECIALPLURAL</N> <A>ANYTHING</A>:OK
   <A pl="n" gnt="n">g?[Cc]h?eithre</A> <N>ANYTHING</N> <A>UNBOUNDADJ</A>:OK
-<A pl="n" gnt="n">g?[Cc]h?eithre</A> <N>ANYTHING</N> <N pl="n" gnt="n">[Dd]h?éag</N> <A>UNLENITED</A>:SEIMHIU
+<A pl="n" gnt="n">g?[Cc]h?eithre</A> <N>ANYTHING</N> <N pl="n" gnt="n">[Dd]h?éag</N> <A>UNLENITED</A>:SEIMHIU @adj-number
 # CO17 9.3.4(b): not after a special plural form ending in a vowel or a broad consonant (naoi mbliana fada).
   <A pl="n" gnt="n">g?[Cc]h?eithre</A> <N>SPECIALPLURAL</N> <N pl="n" gnt="n">[Dd]h?éag</N> <A>ANYTHING</A>:OK
   <A pl="n" gnt="n">g?[Cc]h?eithre</A> <N>ANYTHING</N> <N pl="n" gnt="n">[Dd]h?éag</N> <A>UNBOUNDADJ</A>:OK
@@ -2052,11 +2052,11 @@ g?[Cc]h?úig <NS>UNLENITED</NS>:SEIMHIU @number-lenition
   g?[Cc]h?úig <N>([Bb]liana|[Cc]inn|[Cc]loigne|[Cc]uarta|[Ff]ichid|[Pp]ingine|[Ss]eachtaine|[Tt]roithe)</N>:OK
 g?[Cc]úig <N>([Bb]hliana|[Cc]hinn|[Cc]hloigne|[Cc]huarta|[Ff]hichid|[Pp]hingine|[Ss]heachtaine|[Tt]hroithe)</N>:NISEIMHIU
 [Cc]húig <N>([Bb]hliana|[Cc]hinn|[Cc]hloigne|[Cc]huarta|[Ff]hichid|[Pp]hingine|[Ss]heachtaine|[Tt]hroithe)</N>:NIDARASEIMHIU
-g?[Cc]h?úig <N>ANYTHING</N> <A>UNLENITED</A>:SEIMHIU
+g?[Cc]h?úig <N>ANYTHING</N> <A>UNLENITED</A>:SEIMHIU @adj-number
 # CO17 9.3.4(b): not after a special plural form ending in a vowel or a broad consonant (naoi mbliana fada).
   g?[Cc]h?úig <N>SPECIALPLURAL</N> <A>ANYTHING</A>:OK
   g?[Cc]h?úig <N>ANYTHING</N> <A>UNBOUNDADJ</A>:OK
-g?[Cc]h?úig <N>ANYTHING</N> <N pl="n" gnt="n">[Dd]h?éag</N> <A>UNLENITED</A>:SEIMHIU
+g?[Cc]h?úig <N>ANYTHING</N> <N pl="n" gnt="n">[Dd]h?éag</N> <A>UNLENITED</A>:SEIMHIU @adj-number
 # CO17 9.3.4(b): not after a special plural form ending in a vowel or a broad consonant (naoi mbliana fada).
   g?[Cc]h?úig <N>SPECIALPLURAL</N> <N pl="n" gnt="n">[Dd]h?éag</N> <A>ANYTHING</A>:OK
   g?[Cc]h?úig <N>ANYTHING</N> <N pl="n" gnt="n">[Dd]h?éag</N> <A>UNBOUNDADJ</A>:OK
@@ -2135,7 +2135,7 @@ g?[Cc]h?úig <NP>ANYTHING</NP>:UATHA @singular-after-number
 # exception in case of mistagged indir rel
   <[^C]>ANYTHING</[^C]> <E><C>[Dd]á</C> <VNOTCOND>ANYTHING</VNOTCOND></E>:OK
 # CB p.22 #7.h, p.132 #6 "if", but also p.132 #4 since it's de/do+a sometimes
-<C>[Dd]á</C> <V>UNECLIPSED</V>:URU
+<C>[Dd]á</C> <V>UNECLIPSED</V>:URU @verb-eclipsis
 # Tobar na G. corpus - common enough to help standardizer 
 <A pl="y" gnt="n">[Dd]h?alla</A> <N pl="n" gnt="n" gnd="f">mullóg</N>:CAIGHDEAN{dallamullóg}
 <N pl="n" gnt="n" gnd="m">n?[Dd]h?all</N> <T>na</T> <N pl="y" gnt="y" gnd="f">mullóg</N>:CAIGHDEAN{dallamullóg}
@@ -2165,7 +2165,7 @@ g?[Cc]h?úig <NP>ANYTHING</NP>:UATHA @singular-after-number
 <V cop="y">[Dd]arb</V> INITIALCONSONANT:BACHOIR{dar}
 <V cop="y">[Dd]arbh</V> INITIALBAPOST:NIBEE
 <V cop="y">[Dd]arbh</V> NONVOWELNONF:BACHOIR{dar}
-<V cop="y">[Dd]arbh</V> UNLENITEDF:SEIMHIU
+<V cop="y">[Dd]arbh</V> UNLENITEDF:SEIMHIU @copula-lenition
 # CB p.14 Note; but it is hard to disambiguate from past copula "dar"
 # which DOES lenite...
 # Dearbhaím é dar chuthach m'éada i gcoinne na gciníocha eile.
@@ -2174,7 +2174,7 @@ g?[Cc]h?úig <NP>ANYTHING</NP>:UATHA @singular-after-number
 <D>[Dd]ár</D> <A pl="n" gnt="n">dhá</A> <N>UNECLIPSED</N>:URU
 # CB p.84 #8
 #. Sa dara bliain déag dár braighdeanas, tháinig fear ar a theitheadh.
-<D>[Dd]ár</D> UNECLIPSED:URU
+<D>[Dd]ár</D> UNECLIPSED:URU @poss-plural-eclipsis
   <D>[Dd]ár</D> <A pl="n" gnt="n">[Dd]há</A>:OK
 # CB p.132 #4
 [Dd]ár <VNOTPAST>ANYTHING</VNOTPAST>:BACHOIR{dá}
@@ -2182,7 +2182,7 @@ g?[Cc]h?úig <NP>ANYTHING</NP>:UATHA @singular-after-number
 # CB p.133 #12.a
 [Dd]ár <VPAST>PASTNORFORMLEN</VPAST>:BACHOIR{dá}
 # CB p.132 #5 (unlenited "~ dúirt" trapped by previous rule)
-[Dd]ár <VNOPAUT>UNLENITED</VNOPAUT>:SEIMHIU
+[Dd]ár <VNOPAUT>UNLENITED</VNOPAUT>:SEIMHIU @verb-after-particle
 # CB p.79 #13.a; but see Liz Warren's email Dec 2008
 # CO17 9.4.3(a): a noun after a personal number is in the genitive plural, which for a
 # weak plural is the same as the nominative plural (triúr bádóirí). So only a plural
@@ -2307,7 +2307,7 @@ n?[Dd]h?eich <N pl="n" gnt="n" gnd="f">n-uair</N>:BACHOIR{n-uaire}
 # NGBC p.184, CB p.76 #8.a
 n?[Dd]h?eich <NP>ANYTHING</NP>:UATHA @singular-after-number
   n?[Dd]h?eich <NP>(mbliana|gcinn|gcloigne|bhfichid|n-uaire|n-orlaí|dtroithe)</NP>:OK
-n?[Dd]h?eich <N>ANYTHING</N> <A>UNLENITED</A>:SEIMHIU
+n?[Dd]h?eich <N>ANYTHING</N> <A>UNLENITED</A>:SEIMHIU @adj-number
 # CO17 9.3.4(b): not after a special plural form ending in a vowel or a broad consonant (naoi mbliana fada).
   n?[Dd]h?eich <N>SPECIALPLURAL</N> <A>ANYTHING</A>:OK
   n?[Dd]h?eich <N>ANYTHING</N> <A>UNBOUNDADJ</A>:OK
@@ -2365,7 +2365,7 @@ n?[Dd]h?eich <N>ANYTHING</N> <A>UNLENITED</A>:SEIMHIU
 # CO17 9.3.4(b): not after a special plural form ending in a vowel or a broad consonant (naoi mbliana fada).
   <A pl="n" gnt="n">[Dd]h?á</A> <N>SPECIALPLURAL</N> <A>ANYTHING</A>:OK
   <A pl="n" gnt="n">[Dd]h?á</A> <N>ANYTHING</N> <A>UNBOUNDADJ</A>:OK
-<A pl="n" gnt="n">[Dd]h?á</A> <N>ANYTHING</N> <N pl="n" gnt="n">[Dd]h?éag</N> <A>UNLENITED</A>:SEIMHIU
+<A pl="n" gnt="n">[Dd]h?á</A> <N>ANYTHING</N> <N pl="n" gnt="n">[Dd]h?éag</N> <A>UNLENITED</A>:SEIMHIU @adj-number
 # CO17 9.3.4(b): not after a special plural form ending in a vowel or a broad consonant (naoi mbliana fada).
   <A pl="n" gnt="n">[Dd]h?á</A> <N>SPECIALPLURAL</N> <N pl="n" gnt="n">[Dd]h?éag</N> <A>ANYTHING</A>:OK
   <A pl="n" gnt="n">[Dd]h?á</A> <N>ANYTHING</N> <N pl="n" gnt="n">[Dd]h?éag</N> <A>UNBOUNDADJ</A>:OK
@@ -2615,12 +2615,12 @@ dhó:IONADAI{dó}
 <V cop="y">[Ff]aoinarb</V> INITIALCONSONANT:BACHOIR{faoinar}
 <V cop="y">[Ff]aoinarbh</V> INITIALBAPOST:NIBEE
 <V cop="y">[Ff]aoinarbh</V> NONVOWELNONF:BACHOIR{faoinar}
-<V cop="y">[Ff]aoinarbh</V> UNLENITEDF:SEIMHIU
+<V cop="y">[Ff]aoinarbh</V> UNLENITEDF:SEIMHIU @copula-lenition
 # CB p.84 #8 keep before following
 <D>[Ff]aoinár</D> <A pl="n" gnt="n">dhá</A> <N>UNECLIPSED</N>:URU
 # CB p.84 #8
 #. Ní bheidh gearán ag duine ar bith faoin gciste fial atá faoinár cúram.
-<D>[Ff]aoinár</D> UNECLIPSED:URU
+<D>[Ff]aoinár</D> UNECLIPSED:URU @poss-plural-eclipsis
   <D>[Ff]aoinár</D> <A pl="n" gnt="n">[Dd]há</A>:OK
 <N pl="n" gnt="n" gnd="m">[Ff]h?aradh</N> <T>na</T> <N pl="n" gnt="y" gnd="f">fáilte</N>:CAIGHDEAN{fearadh na fáilte}
 # corpus; see exception above to SEIMHIU rule after feminine nouns
@@ -2650,7 +2650,7 @@ dhó:IONADAI{dó}
   <S>FUSEDPREP</S> <E><N pl="n" gnt="n" gnd="f">ANYTHING</N></E>:OK
   <E><N pl="n" gnt="n" gnd="f">ANYTHING</N></E> <T>ANYTHING</T> <NG>ANYTHING</NG>:OK
 # Frainc is also tagged as a name: after the article it lacks lenition, otherwise the article
-<T>[Aa]n</T> <Y>Frainc</Y>:SEIMHIU
+<T>[Aa]n</T> <Y>Frainc</Y>:SEIMHIU @art-fem
 <S>FUSEDPREP</S> <Y>Frainc</Y>:SEIMHIU
 <Y>Frainc</Y>:NEEDART
 <N pl="n" gnt="y" gnd="f">(bhFraince|Fh?raince|bhFionlainne|Fh?ionlainne)</N>:NEEDART
@@ -2792,7 +2792,7 @@ dhó:IONADAI{dó}
 # exception so that we get clearer error msg "dependent form needed"
   [Gg]o <V>JUSTTA</V>:OK
 <S>[Gg]o</S> <N pl="n" gnt="n" gnd="f">fuil</N>:URU
-<S>[Gg]o</S> <N pl="n" gnt="y" gnd="m">tí</N>:URU
+<S>[Gg]o</S> <N pl="n" gnt="y" gnd="m">tí</N>:URU @go-dti
 # ... and reports them uneclipsed.
 <S>[Gg]o</S> <N>([Cc]uimhin|[Dd]íth|[Ff]ios)</N>:URU
 [Gg]o INITIALBAPOST:URU
@@ -2845,7 +2845,7 @@ dhó:IONADAI{dó}
 <C>[Gg]ur</C> <VPAST>PASTNORFORMLEN</VPAST>:BACHOIR{go}
 # CB p.19 #13, p.132 #5
 #. An ea nach cás leat gur bhfág mo dheirfiúr an freastal fúmsa i m'aonar?
-<C>[Gg]ur</C> <VNOPAUT>UNLENITED</VNOPAUT>:SEIMHIU
+<C>[Gg]ur</C> <VNOPAUT>UNLENITED</VNOPAUT>:SEIMHIU @verb-after-particle
 # CB p.113-114 (says "Nevertheless, gur is often used...")
 # <V cop="y">[Gg]ur</V> INITIALVOWEL:BACHOIR{gurb, gurbh}
 <V cop="y">[Gg]ur</V> LENITEDF:BACHOIR{gurbh}
@@ -2860,7 +2860,7 @@ dhó:IONADAI{dó}
 <V cop="y">[Gg]urbh</V> NONVOWELNONF:BACHOIR{gur}
 # CB p.16 #7 (N), p.18 #10 (A)
 #. B'fhéidir gurbh fearr é seo duit ná leamhnacht na bó ba mhilse i gcontae Chill Mhantáin.
-<V cop="y">[Gg]urbh</V> UNLENITEDF:SEIMHIU
+<V cop="y">[Gg]urbh</V> UNLENITEDF:SEIMHIU @copula-lenition
 # HHHHHHHHHHHHHHHHH
 # FTP81
 <T>[Aa]n</T> <N pl="n" gnt="n" gnd=".">(Háítí|Hondúras)</N>:BADART
@@ -3021,7 +3021,7 @@ dhó:IONADAI{dó}
 <V cop="y">[Ii]narb</V> INITIALCONSONANT:BACHOIR{inar}
 <V cop="y">[Ii]narbh</V> INITIALBAPOST:NIBEE
 <V cop="y">[Ii]narbh</V> NONVOWELNONF:BACHOIR{inar}
-<V cop="y">[Ii]narbh</V> UNLENITEDF:SEIMHIU
+<V cop="y">[Ii]narbh</V> UNLENITEDF:SEIMHIU @copula-lenition
 # CB p.84 #8 keep before following
 <D>[Ii]nár</D> <A pl="n" gnt="n">dhá</A> <N>UNECLIPSED</N>:URU
 # CB p.84 #8
@@ -3191,12 +3191,12 @@ dhó:IONADAI{dó}
 <V cop="y">[Ll]enarb</V> INITIALCONSONANT:BACHOIR{lenar}
 <V cop="y">[Ll]enarbh</V> INITIALBAPOST:NIBEE
 <V cop="y">[Ll]enarbh</V> NONVOWELNONF:BACHOIR{lenar}
-<V cop="y">[Ll]enarbh</V> UNLENITEDF:SEIMHIU
+<V cop="y">[Ll]enarbh</V> UNLENITEDF:SEIMHIU @copula-lenition
 # CB p.84 #8 keep before following
 <D>[Ll]enár</D> <A pl="n" gnt="n">dhá</A> <N>UNECLIPSED</N>:URU
 # CB p.84 #8
 #. Is linne í ar ndóigh agus lenár clann.
-<D>[Ll]enár</D> UNECLIPSED:URU
+<D>[Ll]enár</D> UNECLIPSED:URU @poss-plural-eclipsis
   <D>[Ll]enár</D> <A pl="n" gnt="n">[Dd]há</A>:OK
 # P. Ó Mianáin - MU44
 <D>[Aa]</D> <R>[Ll]eoga</R>:BACHOIR{leoga}
@@ -3254,7 +3254,7 @@ dhó:IONADAI{dó}
 #   out erroneous usages correctly
 # CB p.13 #4.a
 #. Roghnaítear an bhliain 1961 mar pointe tosaigh don anailís.
-<S>[Mm]ar</S> <N>UNLENITED</N>:SEIMHIU
+<S>[Mm]ar</S> <N>UNLENITED</N>:SEIMHIU @prep-lenition
 # CB p.22 #8.a, also CB p.134 #1.a
 #. Aithnítear é mar an údarás.
 <S>[Mm]ar</S> <T>[Aa]n</T> <N pl="n" gnt="n" gnd="m">INITIALVOWEL</N>:PREFIXT
@@ -3339,7 +3339,7 @@ dhó:IONADAI{dó}
 # CB p.22 #7.f, p.132 #4
 #. Mura tagann aon duine i gcabhair orainn, rachaimid anonn chugaibh.
 #. Fiú mura éiríonn liom, beidh mé ábalta cabhrú ar bhonn deonach.
-<C>[Mm]ura</C> <V>UNECLIPSED</V>:URU
+<C>[Mm]ura</C> <V>UNECLIPSED</V>:URU @verb-eclipsis
 # CB p.113-114
 <V cop="y">[Mm]urar?</V> INITIALVOWEL:BACHOIR{murab, murarbh}
 <V cop="y">[Mm]urar</V> LENITEDF:BACHOIR{murarbh}
@@ -3367,11 +3367,11 @@ dhó:IONADAI{dó}
 <C>[Mm]urar</C> <VPAST>PASTNORFORMLEN</VPAST>:BACHOIR{mura}
 # CB p.19 #13, p.132 #5
 #. Murar gcruthaigh mise lá agus oíche... teilgim uaim sliocht Iacóib.
-<C>[Mm]urar</C> <VNOPAUT>UNLENITED</VNOPAUT>:SEIMHIU
+<C>[Mm]urar</C> <VNOPAUT>UNLENITED</VNOPAUT>:SEIMHIU @verb-after-particle
 # CB p.114
 <V cop="y">[Mm]urarbh</V> INITIALBAPOST:NIBEE
 <V cop="y">[Mm]urarbh</V> NONVOWELNONF:BACHOIR{murar}
-<V cop="y">[Mm]urarbh</V> UNLENITEDF:SEIMHIU
+<V cop="y">[Mm]urarbh</V> UNLENITEDF:SEIMHIU @copula-lenition
 # NNNNNNNNNNNNN
 # CB p.21 #2.b
 #. An bhfuil aon uachtar reoite ag fear na bád?
@@ -3470,11 +3470,11 @@ dhó:IONADAI{dó}
 # NGBC p.184, CB p.76 #8.a
 <[^Y]>[Nn]aoi</[^Y]> <NP>ANYTHING</NP>:UATHA @singular-after-number
   <[^Y]>[Nn]aoi</[^Y]> <NP>(mbliana|gcinn|gcloigne|bhfichid|n-uaire|n-orlaí|dtroithe)</NP>:OK
-<[^Y]>[Nn]aoi</[^Y]> <N>ANYTHING</N> <A>UNLENITED</A>:SEIMHIU
+<[^Y]>[Nn]aoi</[^Y]> <N>ANYTHING</N> <A>UNLENITED</A>:SEIMHIU @adj-number
 # CO17 9.3.4(b): not after a special plural form ending in a vowel or a broad consonant (naoi mbliana fada).
   <[^Y]>[Nn]aoi</[^Y]> <N>SPECIALPLURAL</N> <A>ANYTHING</A>:OK
   <[^Y]>[Nn]aoi</[^Y]> <N>ANYTHING</N> <A>UNBOUNDADJ</A>:OK
-<[^Y]>[Nn]aoi</[^Y]> <N>ANYTHING</N> <N pl="n" gnt="n">[Dd]h?éag</N> <A>UNLENITED</A>:SEIMHIU
+<[^Y]>[Nn]aoi</[^Y]> <N>ANYTHING</N> <N pl="n" gnt="n">[Dd]h?éag</N> <A>UNLENITED</A>:SEIMHIU @adj-number
 # CO17 9.3.4(b): not after a special plural form ending in a vowel or a broad consonant (naoi mbliana fada).
   <[^Y]>[Nn]aoi</[^Y]> <N>SPECIALPLURAL</N> <N pl="n" gnt="n">[Dd]h?éag</N> <A>ANYTHING</A>:OK
   <[^Y]>[Nn]aoi</[^Y]> <N>ANYTHING</N> <N pl="n" gnt="n">[Dd]h?éag</N> <A>UNBOUNDADJ</A>:OK
@@ -3500,16 +3500,16 @@ dhó:IONADAI{dó}
 [Nn]ár <VPAST>PASTNORFORMLEN</VPAST>:BACHOIR{nach}
 # CB p.16 #7 (N), p.18 #10 (A), p.19 #13 (V), p.132 #5
 #. Nár breá liom claíomh a bheith agam i mo ghlac!
-[Nn]ár <[AN]>UNLENITED</[AN]>:SEIMHIU @copula-lenition
+[Nn]ár <[AN]>UNLENITED</[AN]>:SEIMHIU @copula-or-past
 # CB p.114
 <V cop="y">[Nn]ár</V> INITIALBAPOST:BACHOIR{nárbh}
 <V cop="y">[Nn]ár</V> INITIALVOWELORF:BACHOIR{nárbh}
 # CB p.133 #11, OD nár^1-4
 #. Nár bhfreagair sé thú, focal ar fhocal.
-[Nn]ár <VNOPAUT>UNLENITED</VNOPAUT>:SEIMHIU
+[Nn]ár <VNOPAUT>UNLENITED</VNOPAUT>:SEIMHIU @verb-after-particle
 # CB p.16 #7 (N), p.18 #10 (A)
 #. Feicimid gur de dheasca a n-easumhlaíochta nárbh féidir leo dul isteach ann.
-<V cop="y">[Nn]árbh</V> UNLENITEDF:SEIMHIU
+<V cop="y">[Nn]árbh</V> UNLENITEDF:SEIMHIU @copula-lenition
 # CB p.114
 <V cop="y">[Nn]árbh</V> INITIALBAPOST:NIBEE
 <V cop="y">[Nn]árbh</V> NONVOWELNONF:BACHOIR{nár}
@@ -3617,17 +3617,17 @@ dhó:IONADAI{dó}
 [Nn]íor <VPAST>PASTNORFORMLEN</VPAST>:BACHOIR{ní}
 # CB p.16 #7 (N), p.18 #10 (A), p.19 #13 (V), p.132 #5
 #. Níor gá do dheoraí riamh codladh sa tsráid; Bhí mo dhoras riamh ar leathadh.
-[Nn]íor <[AN]>UNLENITED</[AN]>:SEIMHIU
+[Nn]íor <[AN]>UNLENITED</[AN]>:SEIMHIU @copula-or-past
 # CB p.114
 <V cop="y">[Nn]íor</V> INITIALBAPOST:BACHOIR{níorbh}
 <V cop="y">[Nn]íor</V> INITIALVOWELORF:BACHOIR{níorbh}
 # CB p.132 #5
 #. "Tá," ar sise, "ach níor fuair muid aon ocras fós.
 #. Níor mbain sé leis an dream a bhí i gcogar ceilge.
-[Nn]íor <VNOPAUT>UNLENITED</VNOPAUT>:SEIMHIU
+[Nn]íor <VNOPAUT>UNLENITED</VNOPAUT>:SEIMHIU @verb-after-particle
 # CB p.16 #7 (N), p.18 #10 (A)
 #. Níorbh foláir dó éisteacht a thabhairt dom.
-<V cop="y">[Nn]íorbh</V> UNLENITEDF:SEIMHIU
+<V cop="y">[Nn]íorbh</V> UNLENITEDF:SEIMHIU @copula-lenition
 # CB p.113-114
 <V cop="y">[Nn]íorbh</V> INITIALBAPOST:NIBEE
 <V cop="y">[Nn]íorbh</V> NONVOWELNONF:BACHOIR{níor}
@@ -3647,7 +3647,7 @@ dhó:IONADAI{dó}
   <E><Y>Ó</Y> <Y>(Eanáir|Aibreán|Iúil)</Y></E>:OK
 # CB p.133 #9 (with "má"), OD ó^4.II
 #. Ach anois ó cuimhním air, bhí ardán coincréite sa pháirc.
-<C>[Óó]</C> <VNOPAUT>UNLENITED</VNOPAUT>:SEIMHIU
+<C>[Óó]</C> <VNOPAUT>UNLENITED</VNOPAUT>:SEIMHIU @verb-after-a-ma
 #. Bhuel, fan ar strae mar sin ó tá tú chomh mímhúinte sin (OK).
   <C>[Óó]</C> <V>JUSTTA</V>:OK
 #. Ní maith liom é ar chor ar bith ó fuair sé an litir sin (OK).
@@ -3720,11 +3720,11 @@ h?[Oo]cht <N pl="n" gnt="n" gnd="f">n-uair</N>:BACHOIR{n-uaire}
 # NGBC p.184, CB p.76 #8.a
 h?[Oo]cht <NP>ANYTHING</NP>:UATHA @singular-after-number
   h?[Oo]cht <NP>(mbliana|gcinn|gcloigne|bhfichid|n-uaire|n-orlaí|dtroithe)</NP>:OK
-h?[Oo]cht <N>ANYTHING</N> <A>UNLENITED</A>:SEIMHIU
+h?[Oo]cht <N>ANYTHING</N> <A>UNLENITED</A>:SEIMHIU @adj-number
 # CO17 9.3.4(b): not after a special plural form ending in a vowel or a broad consonant (naoi mbliana fada).
   h?[Oo]cht <N>SPECIALPLURAL</N> <A>ANYTHING</A>:OK
   h?[Oo]cht <N>ANYTHING</N> <A>UNBOUNDADJ</A>:OK
-h?[Oo]cht <N>ANYTHING</N> <N pl="n" gnt="n">[Dd]h?éag</N> <A>UNLENITED</A>:SEIMHIU
+h?[Oo]cht <N>ANYTHING</N> <N pl="n" gnt="n">[Dd]h?éag</N> <A>UNLENITED</A>:SEIMHIU @adj-number
 # CO17 9.3.4(b): not after a special plural form ending in a vowel or a broad consonant (naoi mbliana fada).
   h?[Oo]cht <N>SPECIALPLURAL</N> <N pl="n" gnt="n">[Dd]h?éag</N> <A>ANYTHING</A>:OK
   h?[Oo]cht <N>ANYTHING</N> <N pl="n" gnt="n">[Dd]h?éag</N> <A>UNBOUNDADJ</A>:OK
@@ -3803,12 +3803,12 @@ h?[Oo]cht <N>ANYTHING</N> <N pl="n" gnt="n">[Dd]h?éag</N> <A>UNLENITED</A>:SEIM
 <V cop="y">[Óó]narb</V> INITIALCONSONANT:BACHOIR{ónar}
 <V cop="y">[Óó]narbh</V> INITIALBAPOST:NIBEE
 <V cop="y">[Óó]narbh</V> NONVOWELNONF:BACHOIR{ónar}
-<V cop="y">[Óó]narbh</V> UNLENITEDF:SEIMHIU
+<V cop="y">[Óó]narbh</V> UNLENITEDF:SEIMHIU @copula-lenition
 # CB p.84 #8 keep before following
 <D>[Óó]nár</D> <A pl="n" gnt="n">dhá</A> <N>UNECLIPSED</N>:URU
 # CB p.84 #8
 #. Bhíodh súil in airde againn ónár túir faire.
-<D>[Óó]nár</D> UNECLIPSED:URU
+<D>[Óó]nár</D> UNECLIPSED:URU @poss-plural-eclipsis
   <D>[Óó]nár</D> <A pl="n" gnt="n">[Dd]há</A>:OK
 <N>ortha</N>:IONADAI{orthu}
   <E><N>ortha</N></E> <N>draíochta</N>:OK
@@ -3995,11 +3995,11 @@ h?[Oo]cht <N>ANYTHING</N> <N pl="n" gnt="n">[Dd]h?éag</N> <A>UNLENITED</A>:SEIM
   <A pl="n" gnt="n">[Ss]h?é</A> <N>([Bb]liana|[Cc]inn|[Cc]loigne|[Cc]uarta|[Ff]ichid|[Pp]ingine|[Ss]eachtaine|[Tt]roithe)</N>:OK
 <A pl="n" gnt="n">[Ss]é</A> <N>([Bb]hliana|[Cc]hinn|[Cc]hloigne|[Cc]huarta|[Ff]hichid|[Pp]hingine|[Ss]heachtaine|[Tt]hroithe)</N>:NISEIMHIU
 <A pl="n" gnt="n">[Ss]hé</A> <N>([Bb]hliana|[Cc]hinn|[Cc]hloigne|[Cc]huarta|[Ff]hichid|[Pp]hingine|[Ss]heachtaine|[Tt]hroithe)</N>:NIDARASEIMHIU
-<A pl="n" gnt="n">[Ss]h?é</A> <N>ANYTHING</N> <A>UNLENITED</A>:SEIMHIU
+<A pl="n" gnt="n">[Ss]h?é</A> <N>ANYTHING</N> <A>UNLENITED</A>:SEIMHIU @adj-number
 # CO17 9.3.4(b): not after a special plural form ending in a vowel or a broad consonant (naoi mbliana fada).
   <A pl="n" gnt="n">[Ss]h?é</A> <N>SPECIALPLURAL</N> <A>ANYTHING</A>:OK
   <A pl="n" gnt="n">[Ss]h?é</A> <N>ANYTHING</N> <A>UNBOUNDADJ</A>:OK
-<A pl="n" gnt="n">[Ss]h?é</A> <N>ANYTHING</N> <N pl="n" gnt="n">[Dd]h?éag</N> <A>UNLENITED</A>:SEIMHIU
+<A pl="n" gnt="n">[Ss]h?é</A> <N>ANYTHING</N> <N pl="n" gnt="n">[Dd]h?éag</N> <A>UNLENITED</A>:SEIMHIU @adj-number
 # CO17 9.3.4(b): not after a special plural form ending in a vowel or a broad consonant (naoi mbliana fada).
   <A pl="n" gnt="n">[Ss]h?é</A> <N>SPECIALPLURAL</N> <N pl="n" gnt="n">[Dd]h?éag</N> <A>ANYTHING</A>:OK
   <A pl="n" gnt="n">[Ss]h?é</A> <N>ANYTHING</N> <N pl="n" gnt="n">[Dd]h?éag</N> <A>UNBOUNDADJ</A>:OK
@@ -4048,11 +4048,11 @@ h?[Oo]cht <N>ANYTHING</N> <N pl="n" gnt="n">[Dd]h?éag</N> <A>UNLENITED</A>:SEIM
   [Ss]h?eacht <NP>(mbliana|gcinn|gcloigne|bhfichid|n-uaire|n-orlaí|dtroithe)</NP>:OK
 # idiom in OD cúram
   [Ss]h?eacht <N pl="y" gnt="n" gnd="m">gcúraimí</N>:OK
-[Ss]h?eacht <N>ANYTHING</N> <A>UNLENITED</A>:SEIMHIU
+[Ss]h?eacht <N>ANYTHING</N> <A>UNLENITED</A>:SEIMHIU @adj-number
 # CO17 9.3.4(b): not after a special plural form ending in a vowel or a broad consonant (naoi mbliana fada).
   [Ss]h?eacht <N>SPECIALPLURAL</N> <A>ANYTHING</A>:OK
   [Ss]h?eacht <N>ANYTHING</N> <A>UNBOUNDADJ</A>:OK
-[Ss]h?eacht <N>ANYTHING</N> <N pl="n" gnt="n">[Dd]h?éag</N> <A>UNLENITED</A>:SEIMHIU
+[Ss]h?eacht <N>ANYTHING</N> <N pl="n" gnt="n">[Dd]h?éag</N> <A>UNLENITED</A>:SEIMHIU @adj-number
 # CO17 9.3.4(b): not after a special plural form ending in a vowel or a broad consonant (naoi mbliana fada).
   [Ss]h?eacht <N>SPECIALPLURAL</N> <N pl="n" gnt="n">[Dd]h?éag</N> <A>ANYTHING</A>:OK
   [Ss]h?eacht <N>ANYTHING</N> <N pl="n" gnt="n">[Dd]h?éag</N> <A>UNBOUNDADJ</A>:OK
@@ -4166,7 +4166,7 @@ h?[Oo]cht <N>ANYTHING</N> <N pl="n" gnt="n">[Dd]h?éag</N> <A>UNLENITED</A>:SEIM
 <C>[Ss]ula</C> [Aa]:BACHOIR{sula}
 # CB p.22 #7.g, p.132 #4
 #. Iompróidh siad thú lena lámha sula bhuailfeá do chos in aghaidh cloiche.
-<C>[Ss]ula</C> UNECLIPSED:URU
+<C>[Ss]ula</C> UNECLIPSED:URU @verb-eclipsis
   <C>[Ss]ula</C> <R>i bhfad</R>:OK
 # CB p.132 #4
 <C>[Ss]ular</C> <VNOTPAST>ANYTHING</VNOTPAST>:BACHOIR{sula}
@@ -4175,7 +4175,7 @@ h?[Oo]cht <N>ANYTHING</N> <N pl="n" gnt="n">[Dd]h?éag</N> <A>UNLENITED</A>:SEIM
 <C>[Ss]ular</C> <VPAST>PASTNORFORMLEN</VPAST>:BACHOIR{sula}
 # CB p.19 #13, p.132 #5
 #. Ach sular sroich sé, dúirt sí: "Dúnaigí an doras air!"
-<C>[Ss]ular</C> <VNOPAUT>UNLENITED</VNOPAUT>:SEIMHIU
+<C>[Ss]ular</C> <VNOPAUT>UNLENITED</VNOPAUT>:SEIMHIU @verb-after-particle
 # CB p.113-114
 <V cop="y">[Ss]ular</V> INITIALVOWEL:BACHOIR{sularb, sularbh}
 <V cop="y">[Ss]ular</V> LENITEDF:BACHOIR{sularbh}
@@ -4183,7 +4183,7 @@ h?[Oo]cht <N>ANYTHING</N> <N pl="n" gnt="n">[Dd]h?éag</N> <A>UNLENITED</A>:SEIM
 <V cop="y">[Ss]ularb</V> INITIALCONSONANT:BACHOIR{sular}
 <V cop="y">[Ss]ularbh</V> INITIALBAPOST:NIBEE
 <V cop="y">[Ss]ularbh</V> NONVOWELNONF:BACHOIR{sular}
-<V cop="y">[Ss]ularbh</V> UNLENITEDF:SEIMHIU
+<V cop="y">[Ss]ularbh</V> UNLENITEDF:SEIMHIU @copula-lenition
 # OD77
 <N pl="n" gnt="n" gnd="m">[Ss]h?ú</N> <N>salúin</N>:CAIGHDEAN{sú talún}
 # TTTTTTTTTTTTTTTTTTTT
@@ -4298,11 +4298,11 @@ h?[Oo]cht <N>ANYTHING</N> <N pl="n" gnt="n">[Dd]h?éag</N> <A>UNLENITED</A>:SEIM
   d?[Tt]h?rí <N>([Bb]liana|[Cc]inn|[Cc]loigne|[Cc]uarta|[Ff]ichid|[Pp]ingine|[Ss]eachtaine|[Tt]roithe)</N>:OK
 d?[Tt]rí <N>([Bb]hliana|[Cc]hinn|[Cc]hloigne|[Cc]huarta|[Ff]hichid|[Pp]hingine|[Ss]heachtaine|[Tt]hroithe)</N>:NISEIMHIU
 [Tt]hrí <N>([Bb]hliana|[Cc]hinn|[Cc]hloigne|[Cc]huarta|[Ff]hichid|[Pp]hingine|[Ss]heachtaine|[Tt]hroithe)</N>:NIDARASEIMHIU
-<A pl="n" gnt="n">d?[Tt]h?rí</A> <N>ANYTHING</N> <A>UNLENITED</A>:SEIMHIU
+<A pl="n" gnt="n">d?[Tt]h?rí</A> <N>ANYTHING</N> <A>UNLENITED</A>:SEIMHIU @adj-number
 # CO17 9.3.4(b): not after a special plural form ending in a vowel or a broad consonant (naoi mbliana fada).
   <A pl="n" gnt="n">d?[Tt]h?rí</A> <N>SPECIALPLURAL</N> <A>ANYTHING</A>:OK
   <A pl="n" gnt="n">d?[Tt]h?rí</A> <N>ANYTHING</N> <A>UNBOUNDADJ</A>:OK
-d?[Tt]h?rí <N>ANYTHING</N> <N pl="n" gnt="n">[Dd]h?éag</N> <A>UNLENITED</A>:SEIMHIU
+d?[Tt]h?rí <N>ANYTHING</N> <N pl="n" gnt="n">[Dd]h?éag</N> <A>UNLENITED</A>:SEIMHIU @adj-number
 # CO17 9.3.4(b): not after a special plural form ending in a vowel or a broad consonant (naoi mbliana fada).
   d?[Tt]h?rí <N>SPECIALPLURAL</N> <N pl="n" gnt="n">[Dd]h?éag</N> <A>ANYTHING</A>:OK
   d?[Tt]h?rí <N>ANYTHING</N> <N pl="n" gnt="n">[Dd]h?éag</N> <A>UNBOUNDADJ</A>:OK
@@ -4360,12 +4360,12 @@ d?[Tt]h?rí <N>ANYTHING</N> <N pl="n" gnt="n">[Dd]h?éag</N> <A>UNLENITED</A>:SE
 <V cop="y">[Tt]rínarb</V> INITIALCONSONANT:BACHOIR{trínar}
 <V cop="y">[Tt]rínarbh</V> INITIALBAPOST:NIBEE
 <V cop="y">[Tt]rínarbh</V> NONVOWELNONF:BACHOIR{trínar}
-<V cop="y">[Tt]rínarbh</V> UNLENITEDF:SEIMHIU
+<V cop="y">[Tt]rínarbh</V> UNLENITEDF:SEIMHIU @copula-lenition
 # CB p.84 #8 keep before following
 <D>[Tt]rínár</D> <A pl="n" gnt="n">dhá</A> <N>UNECLIPSED</N>:URU
 # CB p.84 #8
 #. Mar trínár peacaí, tá do phobal ina ábhar gáire ag cách máguaird orainn.
-<D>[Tt]rínár</D> UNECLIPSED:URU
+<D>[Tt]rínár</D> UNECLIPSED:URU @poss-plural-eclipsis
   <D>[Tt]rínár</D> <A pl="n" gnt="n">[Dd]há</A>:OK
 # corpus - lenited "thríthe" appears as alt tríthi in corpus!
 <N pl="y" gnt="n" gnd="m">[Tt]h?ríthe</N>:IONADAI{tríthi}
@@ -4423,7 +4423,7 @@ d?[Tt]h?rí <N>ANYTHING</N> <N pl="n" gnt="n">[Dd]h?éag</N> <A>UNLENITED</A>:SE
 # CB p.13 #4.a, OD um for b,m,p exception, also NGBC p.32
 #. Idir dhá sholas, um tráthnóna, faoi choim na hoíche agus sa dorchadas.
 #. Straitéis Chomhphobail um bainistíocht dramhaíola (OK).
-<S>[Uu]m</S> <N>UNLENITEDCDFGST</N>:SEIMHIU
+<S>[Uu]m</S> <N>UNLENITEDCDFGST</N>:SEIMHIU @prep-lenition
 #. Bhíodh an dinnéar acu um mheán lae.
 <S>[Uu]m</S> <N>LENITEDBMP</N>:NISEIMHIU
 # CB p.17 #9.h  (feminine handled by more general rule)
@@ -4872,7 +4872,7 @@ CLAUSESTART <V p="y" t="gnáth">UNLENITED(inn|teá|tá|tí)</V>:SEIMHIU @verb-in
 # CO17 5.1.5, 5.1.8: after go, mura, sula and nach the verb is eclipsed; an unmutated verb that
 # is also a noun is read as the noun, but a subject pronoun after it shows it is the verb
 # (Mura cuire tú; Go dtaga sé)
-([Gg]o|[Mm]ura|[Ss]ula|[Nn]ach) <N>UNECLIPSED</N> <P>([Mm]é|[Tt]ú|[Ss]é|[Ss]í|[Ss]inn|[Mm]uid|[Ss]ibh|[Ss]iad)</P>:URU
+([Gg]o|[Mm]ura|[Ss]ula|[Nn]ach) <N>UNECLIPSED</N> <P>([Mm]é|[Tt]ú|[Ss]é|[Ss]í|[Ss]inn|[Mm]uid|[Ss]ibh|[Ss]iad)</P>:URU @verb-eclipsis
 # CO17 5.1.10: muid with the analytic form, or the 1st-plural ending, not both (Táimid muid)
 <V>ANYTHING(imid|amar|omar|imis)</V> <P>[Mm]uid</P>:MUID
 # CO17 5.4.5(b): abair is never lenited (ní deirim, dúirt sé, déarfainn, a déarfaidh sé)
@@ -4886,7 +4886,7 @@ CLAUSESTART <V p="y" t="gnáth">UNLENITED(inn|teá|tá|tí)</V>:SEIMHIU @verb-in
 # (Socraigh sí for Shocraigh sí; Bí mise for Bhí mise); abair and fuair are not lenited
 <V p="y" t="caite">([CcFfPpTt][^Hh']|[Bb][^HhPp']|[Dd][^HhTt']|[Gg][^HhCc']|[Mm][^HhBb']|[Ss][lnraeiouáéíóú])[a-záéíóú]*</V> <P>([Mm]é|[Ss]é|[Ss]í|[Ss]iad|[Ss]inn|[Mm]uid|[Ss]ibh|[Mm]ise|[Ss]eisean|[Ss]ise|[Ss]iadsan|[Ss]inne|[Ss]ibhse)</P>:SEIMHIU @verb-independent
   <E><V p="y" t="caite">([Dd]ú[a-záéíóú]*|[Dd]éar[a-záéíóú]*|[Dd]eir[a-záéíóú]*|[Ff]ua[a-záéíóú]*)</V> <P>ANYTHING</P></E>:OK
-CLAUSESTART [Bb]í <P>([Mm]é|[Ss]é|[Ss]í|[Ss]iad|[Ss]inn|[Mm]uid|[Ss]ibh|[Mm]ise|[Ss]eisean|[Ss]ise|[Ss]iadsan|[Ss]inne|[Ss]ibhse)</P>:SEIMHIU
+CLAUSESTART [Bb]í <P>([Mm]é|[Ss]é|[Ss]í|[Ss]iad|[Ss]inn|[Mm]uid|[Ss]ibh|[Mm]ise|[Ss]eisean|[Ss]ise|[Ss]iadsan|[Ss]inne|[Ss]ibhse)</P>:SEIMHIU @verb-independent
 # CO17 4.8.1: ní ba lenites the comparative (ní ba mhó); before a vowel or f it is ní b' (ní b'fhearr)
 <R>[Nn]í ba</R> <A>([BbCcDdGgMmPpTt][^Hh']|[Ss][lnraeiouáéíóú])ANYTHING</A>:SEIMHIU
 # CO17 10.11.2, 11.2.1(f): the set phrases as a chéile, de réir a chéile
@@ -4903,23 +4903,23 @@ CLAUSESTART [Bb]í <P>([Mm]é|[Ss]é|[Ss]í|[Ss]iad|[Ss]inn|[Mm]uid|[Ss]ibh|[Mm]
 <D>[Aa]</D> <N>UNMUTATEDse?an</N>:CLAOCHLU
 <D>[Aa]</D> <N>UNMUTATED</N> <P>([Ss]eisean|[Ss]iadsan)</P>:CLAOCHLU
 # CO17 8.5.1, 8.6.3: set phrases (mar gheall ar; d'aon ghnó)
-<C>[Mm]ar</C> <N>geall</N>:SEIMHIU
-<N>[Dd]'aon</N> <N>gnó</N>:SEIMHIU
+<C>[Mm]ar</C> <N>geall</N>:SEIMHIU @prep-lenition
+<N>[Dd]'aon</N> <N>gnó</N>:SEIMHIU @aon-lenition
 # CO17 7.2.2, 7.3.2, 3.3.2: a before a verbal noun lenites it (é a dhíol; teach a cheannach; litir a
 # chur faoi bhráid an Aire). VNPLAIN: a verbal noun that takes lenition, unlenited (src/engine.ts).
 # After an object pronoun, a noun or a prepositional pronoun (ba cheart duit a cheannach) only, so not
 # the possessive her (a díol féin).
-<P>([Éé]|[Íí]|[Ii]ad|[Mm]é|[Tt]hú|[Ss]inn|[Ss]ibh|[Mm]uid)</P> <[DSU]>[Aa]</[DSU]> <N>VNPLAIN</N>:SEIMHIU
+<P>([Éé]|[Íí]|[Ii]ad|[Mm]é|[Tt]hú|[Ss]inn|[Ss]ibh|[Mm]uid)</P> <[DSU]>[Aa]</[DSU]> <N>VNPLAIN</N>:SEIMHIU @vn-a-lenition
 <N>ANYTHING</N> <[DSU]>[Aa]</[DSU]> <N>VNPLAIN</N>:SEIMHIU @vn-a-lenition
-<O>ANYTHING</O> <[DSU]>[Aa]</[DSU]> <N>VNPLAIN</N>:SEIMHIU
-<[AR]>ANYTHING</[AR]> <[DSU]>[Aa]</[DSU]> <N>VNPLAIN</N>:SEIMHIU
+<O>ANYTHING</O> <[DSU]>[Aa]</[DSU]> <N>VNPLAIN</N>:SEIMHIU @vn-a-lenition
+<[AR]>ANYTHING</[AR]> <[DSU]>[Aa]</[DSU]> <N>VNPLAIN</N>:SEIMHIU @vn-a-lenition
 # CO17 7.3.1, 7.3.4: the past and conditional copula cár and murar lenite (Cár thairbhe duit é?;
 # Murar chomhalta cláraithe é)
-([Cc]ár|[Mm]urar) <[AN]>UNLENITED</[AN]>:SEIMHIU
+([Cc]ár|[Mm]urar) <[AN]>UNLENITED</[AN]>:SEIMHIU @copula-or-past
 # CO17 7.3.5: dá before b' eclipses it (Dá mb'fhear saibhir é)
 [Dd]á b'ANYTHING:URU
 # má lenites (Má bhí leabhar ann riamh); bí there is read as a noun
-[Mm]á [Bb]í:SEIMHIU
+[Mm]á [Bb]í:SEIMHIU @verb-after-a-ma
 # CO17 6.1.1(d): cén includes the article, which lenites a feminine noun (Cén chaoi a bhfuil tú?), but
 # not d, t (cén deoch) or s (cén tslí)
 <Q>[Cc]én</Q> <N pl="n" gnt="n" gnd="f">UNLENITEDBCFGMP</N>:SEIMHIU
