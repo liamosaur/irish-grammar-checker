@@ -9,7 +9,7 @@ It is based on a TypeScript port of [An Gramadóir](https://cadhan.com/gramadoir
 the Irish grammar checker by Kevin P. Scannell, and most of the word list is his
 work. An Gramadóir's grammar rules follow New Irish Grammar (the Christian
 Brothers, 1994); the rules here have been revised to follow An Caighdeán
-Oifigiúil (2017), and each note explains its rule. The word list is extended with the
+Oifigiúil (2017), and most notes explain the rule behind them. The word list is extended with the
 [Irish National Morphology Database](https://github.com/michmech/BuNaMo)
 (BuNaMo, © Foras na Gaeilge).
 
@@ -66,7 +66,7 @@ each served at `<branch>.grammar.irish`.
 | `web/` | the website (and the app's page); interface text is in `web/strings/en.ts` |
 | `android/` | the Android app: a Kotlin shell around the site built in app mode |
 | `data/` | the rules and word lists, generated from the original sources |
-| `grammar/` | the grammar rules, our modified copies of the original rule files, and our word-list corrections |
+| `grammar/` | the grammar rules (our modified copies of the original rule files), the messages and reasons shown with them, and our word-list and prefix corrections |
 | `tools/` | scripts that build `data/` and compare with the Perl engine (see [tools/README.md](tools/README.md)) |
 | `test/` | tests |
 
