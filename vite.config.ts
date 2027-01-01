@@ -104,12 +104,21 @@ function wordList(): Plugin {
   };
 }
 
+// The version shown at the bottom of About: the Android app's versionName, raised at each release.
+function appVersion(): string {
+  const gradle = fs.readFileSync(path.resolve('android/app/build.gradle.kts'), 'utf8');
+  const version = /versionName\s*=\s*"([^"]+)"/.exec(gradle)?.[1];
+  if (!version) throw new Error('no versionName in android/app/build.gradle.kts');
+  return version;
+}
+
 // Static site: everything (engine + data) is bundled and runs in the browser.
 // `vite build --mode app` builds the Android app's copy into dist-app/ (web/app.ts).
 export default defineConfig(({ mode }) => ({
   root: 'web',
   base: './', // works from any sub-path (GitHub Pages, Cloudflare Pages, ...)
   plugins: [wordList(), site(mode === 'app')],
+  define: { 'import.meta.env.VITE_APP_VERSION': JSON.stringify(appVersion()) },
   build: {
     outDir: mode === 'app' ? '../dist-app' : '../dist',
     emptyOutDir: true,

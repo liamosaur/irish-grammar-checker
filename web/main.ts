@@ -27,6 +27,7 @@ applyStrings();
 document.title = t('page.title');
 $('brand').textContent = APP_NAME;
 $('brand').setAttribute('aria-label', t('nav.home'));
+$('about-version').textContent = t('about.version', { version: import.meta.env.VITE_APP_VERSION });
 
 let exampleAt = Math.floor(Math.random() * EXAMPLES.length);
 $('example').addEventListener('click', () => {
