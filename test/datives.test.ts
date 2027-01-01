@@ -60,7 +60,7 @@ describe('dative systems (CO17 1.7.1)', () => {
     const text = ['ar an mbosca dearg', 'ar an suíochán fliuch', 'ar an bhosca dhearg', 'ar an tsuíochán fhliuch', 'ar an eitleán dhubh'].join('\n');
     assert.deepEqual(marks(text), ['CORASMIX [ar an bhosca]']);
     const [e] = gr.grammaticalErrors(text).filter((x) => /CORASMIX/.test(x.ruleId));
-    assert.match(e.msg, /after \/ar an mbosca\/\./);
+    assert.match(e.msg, /began with \/ar an mbosca\/ and changes/);
     assert.equal(marks([...lárnach, ...séimhiú].join('\n')).length, 1);
   });
   it('with one phrase of each, marks the second', () => {
